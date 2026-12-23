@@ -1,0 +1,2294 @@
+[
+  {
+    "text": "Puri",
+    "startMs": 0,
+    "endMs": 260,
+    "timestampMs": 130,
+    "confidence": 0.7701
+  },
+  {
+    "text": " duniya",
+    "startMs": 260,
+    "endMs": 600,
+    "timestampMs": 430,
+    "confidence": 0.7102
+  },
+  {
+    "text": " jab",
+    "startMs": 600,
+    "endMs": 800,
+    "timestampMs": 700,
+    "confidence": 0.6148
+  },
+  {
+    "text": " sone",
+    "startMs": 800,
+    "endMs": 1120,
+    "timestampMs": 960,
+    "confidence": 0.7479
+  },
+  {
+    "text": " ke",
+    "startMs": 1120,
+    "endMs": 1260,
+    "timestampMs": 1190,
+    "confidence": 0.8986
+  },
+  {
+    "text": " girte",
+    "startMs": 1260,
+    "endMs": 1600,
+    "timestampMs": 1430,
+    "confidence": 0.5616
+  },
+  {
+    "text": " daam",
+    "startMs": 1600,
+    "endMs": 1820,
+    "timestampMs": 1710,
+    "confidence": 0.494
+  },
+  {
+    "text": " dekhkar",
+    "startMs": 1820,
+    "endMs": 2240,
+    "timestampMs": 2030,
+    "confidence": 0.8783
+  },
+  {
+    "text": " ghabra",
+    "startMs": 2240,
+    "endMs": 2560,
+    "timestampMs": 2400,
+    "confidence": 0.6652
+  },
+  {
+    "text": " rahi",
+    "startMs": 2560,
+    "endMs": 2820,
+    "timestampMs": 2690,
+    "confidence": 0.7659
+  },
+  {
+    "text": " hai,",
+    "startMs": 2820,
+    "endMs": 3020,
+    "timestampMs": 2920,
+    "confidence": 0.9283
+  },
+  {
+    "text": " tab",
+    "startMs": 3020,
+    "endMs": 3180,
+    "timestampMs": 3100,
+    "confidence": 0.5101
+  },
+  {
+    "text": " ek",
+    "startMs": 3180,
+    "endMs": 3440,
+    "timestampMs": 3310,
+    "confidence": 0.6002
+  },
+  {
+    "text": " desh",
+    "startMs": 3440,
+    "endMs": 3780,
+    "timestampMs": 3610,
+    "confidence": 0.6234
+  },
+  {
+    "text": " chup-chaap",
+    "startMs": 3780,
+    "endMs": 4600,
+    "timestampMs": 4190,
+    "confidence": 0.5362
+  },
+  {
+    "text": " itihaas",
+    "startMs": 4600,
+    "endMs": 5220,
+    "timestampMs": 4910,
+    "confidence": 0.4948
+  },
+  {
+    "text": " ki",
+    "startMs": 5220,
+    "endMs": 5400,
+    "timestampMs": 5310,
+    "confidence": 0.9915
+  },
+  {
+    "text": " sabse",
+    "startMs": 5400,
+    "endMs": 5940,
+    "timestampMs": 5670,
+    "confidence": 0.9152
+  },
+  {
+    "text": " badi",
+    "startMs": 5940,
+    "endMs": 6200,
+    "timestampMs": 6070,
+    "confidence": 0.9449
+  },
+  {
+    "text": " kharidaari",
+    "startMs": 6200,
+    "endMs": 6660,
+    "timestampMs": 6430,
+    "confidence": 0.7552
+  },
+  {
+    "text": " kar",
+    "startMs": 6660,
+    "endMs": 6780,
+    "timestampMs": 6720,
+    "confidence": 0.9843
+  },
+  {
+    "text": " raha",
+    "startMs": 6780,
+    "endMs": 7000,
+    "timestampMs": 6890,
+    "confidence": 0.8749
+  },
+  {
+    "text": " hai.",
+    "startMs": 7000,
+    "endMs": 7260,
+    "timestampMs": 7130,
+    "confidence": 0.8527,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aur",
+    "startMs": 7260,
+    "endMs": 7680,
+    "timestampMs": 7470,
+    "confidence": 0.9543
+  },
+  {
+    "text": " woh",
+    "startMs": 7680,
+    "endMs": 7880,
+    "timestampMs": 7780,
+    "confidence": 0.9981
+  },
+  {
+    "text": " desh",
+    "startMs": 7880,
+    "endMs": 8180,
+    "timestampMs": 8030,
+    "confidence": 0.7731
+  },
+  {
+    "text": " hai,",
+    "startMs": 8180,
+    "endMs": 8300,
+    "timestampMs": 8240,
+    "confidence": 0.7516
+  },
+  {
+    "text": " China.",
+    "startMs": 8300,
+    "endMs": 9020,
+    "timestampMs": 8660,
+    "confidence": 0.8589,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Dekho,",
+    "startMs": 9020,
+    "endMs": 9680,
+    "timestampMs": 9350,
+    "confidence": 0.7799
+  },
+  {
+    "text": " data",
+    "startMs": 9680,
+    "endMs": 10500,
+    "timestampMs": 10090,
+    "confidence": 0.584
+  },
+  {
+    "text": " khud",
+    "startMs": 10500,
+    "endMs": 10880,
+    "timestampMs": 10690,
+    "confidence": 0.7448
+  },
+  {
+    "text": " cheekh-cheekh",
+    "startMs": 10880,
+    "endMs": 11720,
+    "timestampMs": 11300,
+    "confidence": 0.7392
+  },
+  {
+    "text": " kar",
+    "startMs": 11720,
+    "endMs": 11900,
+    "timestampMs": 11810,
+    "confidence": 0.9739
+  },
+  {
+    "text": " kahani",
+    "startMs": 11900,
+    "endMs": 12220,
+    "timestampMs": 12060,
+    "confidence": 0.769
+  },
+  {
+    "text": " bata",
+    "startMs": 12220,
+    "endMs": 12460,
+    "timestampMs": 12340,
+    "confidence": 0.6226
+  },
+  {
+    "text": " raha",
+    "startMs": 12460,
+    "endMs": 12580,
+    "timestampMs": 12520,
+    "confidence": 0.9623
+  },
+  {
+    "text": " hai.",
+    "startMs": 12580,
+    "endMs": 12780,
+    "timestampMs": 12680,
+    "confidence": 0.9865,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " China",
+    "startMs": 12780,
+    "endMs": 13380,
+    "timestampMs": 13080,
+    "confidence": 0.9466
+  },
+  {
+    "text": " ke",
+    "startMs": 13380,
+    "endMs": 13540,
+    "timestampMs": 13460,
+    "confidence": 0.9233
+  },
+  {
+    "text": " Central",
+    "startMs": 13540,
+    "endMs": 13940,
+    "timestampMs": 13740,
+    "confidence": 0.5333
+  },
+  {
+    "text": " Bank",
+    "startMs": 13940,
+    "endMs": 14260,
+    "timestampMs": 14100,
+    "confidence": 0.5387
+  },
+  {
+    "text": " ne",
+    "startMs": 14260,
+    "endMs": 14380,
+    "timestampMs": 14320,
+    "confidence": 0.9155
+  },
+  {
+    "text": " October",
+    "startMs": 14380,
+    "endMs": 14920,
+    "timestampMs": 14650,
+    "confidence": 0.5651
+  },
+  {
+    "text": " 2026",
+    "startMs": 14920,
+    "endMs": 15460,
+    "timestampMs": 15190,
+    "confidence": 0.3418
+  },
+  {
+    "text": " mein",
+    "startMs": 15460,
+    "endMs": 15980,
+    "timestampMs": 15720,
+    "confidence": 0.974
+  },
+  {
+    "text": " lagataar",
+    "startMs": 15980,
+    "endMs": 16780,
+    "timestampMs": 16380,
+    "confidence": 0.6852
+  },
+  {
+    "text": " 24vein",
+    "startMs": 16780,
+    "endMs": 17500,
+    "timestampMs": 17140,
+    "confidence": 0.5166
+  },
+  {
+    "text": " mahine",
+    "startMs": 17500,
+    "endMs": 17760,
+    "timestampMs": 17630,
+    "confidence": 0.732
+  },
+  {
+    "text": " sona",
+    "startMs": 17760,
+    "endMs": 18040,
+    "timestampMs": 17900,
+    "confidence": 0.7851
+  },
+  {
+    "text": " kharida",
+    "startMs": 18040,
+    "endMs": 18380,
+    "timestampMs": 18210,
+    "confidence": 0.8954
+  },
+  {
+    "text": " hai.",
+    "startMs": 18380,
+    "endMs": 18460,
+    "timestampMs": 18420,
+    "confidence": 0.9433,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Akele",
+    "startMs": 18460,
+    "endMs": 18780,
+    "timestampMs": 18620,
+    "confidence": 0.7275
+  },
+  {
+    "text": " ek",
+    "startMs": 18780,
+    "endMs": 19200,
+    "timestampMs": 18990,
+    "confidence": 0.6287
+  },
+  {
+    "text": " mahine",
+    "startMs": 19200,
+    "endMs": 19520,
+    "timestampMs": 19360,
+    "confidence": 0.9091
+  },
+  {
+    "text": " mein",
+    "startMs": 19520,
+    "endMs": 19680,
+    "timestampMs": 19600,
+    "confidence": 0.9722
+  },
+  {
+    "text": " lagbhag",
+    "startMs": 19680,
+    "endMs": 20200,
+    "timestampMs": 19940,
+    "confidence": 0.8221
+  },
+  {
+    "text": " 26",
+    "startMs": 20200,
+    "endMs": 20960,
+    "timestampMs": 20580,
+    "confidence": 0.5499
+  },
+  {
+    "text": " tonnes",
+    "startMs": 20960,
+    "endMs": 21260,
+    "timestampMs": 21110,
+    "confidence": 0.5098
+  },
+  {
+    "text": " sona,",
+    "startMs": 21260,
+    "endMs": 21740,
+    "timestampMs": 21500,
+    "confidence": 0.9486
+  },
+  {
+    "text": " aur",
+    "startMs": 21740,
+    "endMs": 22080,
+    "timestampMs": 21910,
+    "confidence": 0.9052
+  },
+  {
+    "text": " is",
+    "startMs": 22080,
+    "endMs": 22340,
+    "timestampMs": 22210,
+    "confidence": 0.486
+  },
+  {
+    "text": " saal",
+    "startMs": 22340,
+    "endMs": 22780,
+    "timestampMs": 22560,
+    "confidence": 0.6548
+  },
+  {
+    "text": " ab tak",
+    "startMs": 22780,
+    "endMs": 23300,
+    "timestampMs": 23040,
+    "confidence": 0.596
+  },
+  {
+    "text": " kareeb",
+    "startMs": 23300,
+    "endMs": 23860,
+    "timestampMs": 23580,
+    "confidence": 0.7411
+  },
+  {
+    "text": " 129",
+    "startMs": 23860,
+    "endMs": 25760,
+    "timestampMs": 24810,
+    "confidence": 0.6188
+  },
+  {
+    "text": " tonnes.",
+    "startMs": 25760,
+    "endMs": 26360,
+    "timestampMs": 26060,
+    "confidence": 0.6414,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aaj",
+    "startMs": 26360,
+    "endMs": 27400,
+    "timestampMs": 26880,
+    "confidence": 0.3204
+  },
+  {
+    "text": " China",
+    "startMs": 27400,
+    "endMs": 27680,
+    "timestampMs": 27540,
+    "confidence": 0.7637
+  },
+  {
+    "text": " ki",
+    "startMs": 27680,
+    "endMs": 27820,
+    "timestampMs": 27750,
+    "confidence": 0.9513
+  },
+  {
+    "text": " tijori",
+    "startMs": 27820,
+    "endMs": 28220,
+    "timestampMs": 28020,
+    "confidence": 0.776
+  },
+  {
+    "text": " mein",
+    "startMs": 28220,
+    "endMs": 28360,
+    "timestampMs": 28290,
+    "confidence": 0.9763
+  },
+  {
+    "text": " kul",
+    "startMs": 28360,
+    "endMs": 28800,
+    "timestampMs": 28580,
+    "confidence": 0.7376
+  },
+  {
+    "text": " 2,435",
+    "startMs": 28800,
+    "endMs": 30360,
+    "timestampMs": 29580,
+    "confidence": 0.3256
+  },
+  {
+    "text": " tonnes",
+    "startMs": 30360,
+    "endMs": 31080,
+    "timestampMs": 30720,
+    "confidence": 0.4888
+  },
+  {
+    "text": " sona",
+    "startMs": 31080,
+    "endMs": 31520,
+    "timestampMs": 31300,
+    "confidence": 0.5734
+  },
+  {
+    "text": " jama",
+    "startMs": 31520,
+    "endMs": 31880,
+    "timestampMs": 31700,
+    "confidence": 0.6275
+  },
+  {
+    "text": " ho",
+    "startMs": 31880,
+    "endMs": 32040,
+    "timestampMs": 31960,
+    "confidence": 0.9033
+  },
+  {
+    "text": " chuka",
+    "startMs": 32040,
+    "endMs": 32300,
+    "timestampMs": 32170,
+    "confidence": 0.8584
+  },
+  {
+    "text": " hai.",
+    "startMs": 32300,
+    "endMs": 32460,
+    "timestampMs": 32380,
+    "confidence": 0.7795,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Lekin",
+    "startMs": 32460,
+    "endMs": 33100,
+    "timestampMs": 32780,
+    "confidence": 0.7814
+  },
+  {
+    "text": " asli",
+    "startMs": 33100,
+    "endMs": 33740,
+    "timestampMs": 33420,
+    "confidence": 0.5632
+  },
+  {
+    "text": " khel",
+    "startMs": 33740,
+    "endMs": 34320,
+    "timestampMs": 34030,
+    "confidence": 0.7577
+  },
+  {
+    "text": " yahan",
+    "startMs": 34320,
+    "endMs": 34780,
+    "timestampMs": 34550,
+    "confidence": 0.9387
+  },
+  {
+    "text": " se",
+    "startMs": 34780,
+    "endMs": 34980,
+    "timestampMs": 34880,
+    "confidence": 0.9952
+  },
+  {
+    "text": " shuru",
+    "startMs": 34980,
+    "endMs": 35340,
+    "timestampMs": 35160,
+    "confidence": 0.9114
+  },
+  {
+    "text": " hota",
+    "startMs": 35340,
+    "endMs": 35600,
+    "timestampMs": 35470,
+    "confidence": 0.8019
+  },
+  {
+    "text": " hai.",
+    "startMs": 35600,
+    "endMs": 35800,
+    "timestampMs": 35700,
+    "confidence": 0.9829,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " October",
+    "startMs": 35800,
+    "endMs": 36460,
+    "timestampMs": 36130,
+    "confidence": 0.5559
+  },
+  {
+    "text": " mein",
+    "startMs": 36460,
+    "endMs": 36600,
+    "timestampMs": 36530,
+    "confidence": 0.9938
+  },
+  {
+    "text": " jab",
+    "startMs": 36600,
+    "endMs": 36740,
+    "timestampMs": 36670,
+    "confidence": 0.8995
+  },
+  {
+    "text": " international",
+    "startMs": 36740,
+    "endMs": 37320,
+    "timestampMs": 37030,
+    "confidence": 0.4181
+  },
+  {
+    "text": " market",
+    "startMs": 37320,
+    "endMs": 37620,
+    "timestampMs": 37470,
+    "confidence": 0.5332
+  },
+  {
+    "text": " mein",
+    "startMs": 37620,
+    "endMs": 37780,
+    "timestampMs": 37700,
+    "confidence": 0.9904
+  },
+  {
+    "text": " sone",
+    "startMs": 37780,
+    "endMs": 38080,
+    "timestampMs": 37930,
+    "confidence": 0.9294
+  },
+  {
+    "text": " ke",
+    "startMs": 38080,
+    "endMs": 38180,
+    "timestampMs": 38130,
+    "confidence": 0.8881
+  },
+  {
+    "text": " daam",
+    "startMs": 38180,
+    "endMs": 38380,
+    "timestampMs": 38280,
+    "confidence": 0.7728
+  },
+  {
+    "text": " kareeb",
+    "startMs": 38380,
+    "endMs": 38740,
+    "timestampMs": 38560,
+    "confidence": 0.7708
+  },
+  {
+    "text": " 7%",
+    "startMs": 38740,
+    "endMs": 39340,
+    "timestampMs": 39040,
+    "confidence": 0.6626
+  },
+  {
+    "text": " gire,",
+    "startMs": 39340,
+    "endMs": 39700,
+    "timestampMs": 39520,
+    "confidence": 0.5537
+  },
+  {
+    "text": " toh",
+    "startMs": 39700,
+    "endMs": 40220,
+    "timestampMs": 39960,
+    "confidence": 0.9535
+  },
+  {
+    "text": " paschimi",
+    "startMs": 40220,
+    "endMs": 40700,
+    "timestampMs": 40460,
+    "confidence": 0.772
+  },
+  {
+    "text": " desh",
+    "startMs": 40700,
+    "endMs": 41040,
+    "timestampMs": 40870,
+    "confidence": 0.7961
+  },
+  {
+    "text": " ke",
+    "startMs": 41040,
+    "endMs": 41160,
+    "timestampMs": 41100,
+    "confidence": 0.8822
+  },
+  {
+    "text": " niveshak",
+    "startMs": 41160,
+    "endMs": 41600,
+    "timestampMs": 41380,
+    "confidence": 0.5731
+  },
+  {
+    "text": " sona",
+    "startMs": 41600,
+    "endMs": 41940,
+    "timestampMs": 41770,
+    "confidence": 0.9573
+  },
+  {
+    "text": " bech",
+    "startMs": 41940,
+    "endMs": 42180,
+    "timestampMs": 42060,
+    "confidence": 0.7759
+  },
+  {
+    "text": " kar",
+    "startMs": 42180,
+    "endMs": 42320,
+    "timestampMs": 42250,
+    "confidence": 0.9525
+  },
+  {
+    "text": " bhaagne",
+    "startMs": 42320,
+    "endMs": 42780,
+    "timestampMs": 42550,
+    "confidence": 0.8342
+  },
+  {
+    "text": " lage.",
+    "startMs": 42780,
+    "endMs": 43060,
+    "timestampMs": 42920,
+    "confidence": 0.8146,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aur",
+    "startMs": 43060,
+    "endMs": 43600,
+    "timestampMs": 43330,
+    "confidence": 0.8509
+  },
+  {
+    "text": " China",
+    "startMs": 43600,
+    "endMs": 43980,
+    "timestampMs": 43790,
+    "confidence": 0.9909
+  },
+  {
+    "text": " ne",
+    "startMs": 43980,
+    "endMs": 44100,
+    "timestampMs": 44040,
+    "confidence": 0.9686
+  },
+  {
+    "text": " kya",
+    "startMs": 44100,
+    "endMs": 44260,
+    "timestampMs": 44180,
+    "confidence": 0.9128
+  },
+  {
+    "text": " kiya?",
+    "startMs": 44260,
+    "endMs": 44420,
+    "timestampMs": 44340,
+    "confidence": 0.9381,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " China",
+    "startMs": 44420,
+    "endMs": 45060,
+    "timestampMs": 44740,
+    "confidence": 0.7933
+  },
+  {
+    "text": " ka",
+    "startMs": 45060,
+    "endMs": 45220,
+    "timestampMs": 45140,
+    "confidence": 0.9953
+  },
+  {
+    "text": " gold import",
+    "startMs": 45220,
+    "endMs": 45880,
+    "timestampMs": 45550,
+    "confidence": 0.5167
+  },
+  {
+    "text": " ek",
+    "startMs": 45880,
+    "endMs": 46180,
+    "timestampMs": 46030,
+    "confidence": 0.7879
+  },
+  {
+    "text": " hi",
+    "startMs": 46180,
+    "endMs": 46280,
+    "timestampMs": 46230,
+    "confidence": 0.6171
+  },
+  {
+    "text": " jhatke",
+    "startMs": 46280,
+    "endMs": 46600,
+    "timestampMs": 46440,
+    "confidence": 0.5874
+  },
+  {
+    "text": " mein",
+    "startMs": 46600,
+    "endMs": 46740,
+    "timestampMs": 46670,
+    "confidence": 0.8637
+  },
+  {
+    "text": " 174%",
+    "startMs": 46740,
+    "endMs": 48160,
+    "timestampMs": 47450,
+    "confidence": 0.7745
+  },
+  {
+    "text": " uchhalkar",
+    "startMs": 48160,
+    "endMs": 48580,
+    "timestampMs": 48370,
+    "confidence": 0.674
+  },
+  {
+    "text": " 155.9 tonnes",
+    "startMs": 48580,
+    "endMs": 50440,
+    "timestampMs": 49510,
+    "confidence": 0.4648
+  },
+  {
+    "text": " par",
+    "startMs": 50440,
+    "endMs": 50600,
+    "timestampMs": 50520,
+    "confidence": 0.8804
+  },
+  {
+    "text": " pahunch",
+    "startMs": 50600,
+    "endMs": 50860,
+    "timestampMs": 50730,
+    "confidence": 0.8161
+  },
+  {
+    "text": " gaya.",
+    "startMs": 50860,
+    "endMs": 51020,
+    "timestampMs": 50940,
+    "confidence": 0.9673,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Matlab,",
+    "startMs": 51020,
+    "endMs": 51560,
+    "timestampMs": 51290,
+    "confidence": 0.4729
+  },
+  {
+    "text": " duniya",
+    "startMs": 51560,
+    "endMs": 52320,
+    "timestampMs": 51940,
+    "confidence": 0.6813
+  },
+  {
+    "text": " dar",
+    "startMs": 52320,
+    "endMs": 52540,
+    "timestampMs": 52430,
+    "confidence": 0.6094
+  },
+  {
+    "text": " rahi thi",
+    "startMs": 52540,
+    "endMs": 52720,
+    "timestampMs": 52630,
+    "confidence": 0.7803
+  },
+  {
+    "text": " aur",
+    "startMs": 52720,
+    "endMs": 53260,
+    "timestampMs": 52990,
+    "confidence": 0.1425
+  },
+  {
+    "text": " China",
+    "startMs": 53260,
+    "endMs": 53720,
+    "timestampMs": 53490,
+    "confidence": 0.8457
+  },
+  {
+    "text": " discount",
+    "startMs": 53720,
+    "endMs": 54280,
+    "timestampMs": 54000,
+    "confidence": 0.3187
+  },
+  {
+    "text": " par",
+    "startMs": 54280,
+    "endMs": 54520,
+    "timestampMs": 54400,
+    "confidence": 0.8711
+  },
+  {
+    "text": " maal",
+    "startMs": 54520,
+    "endMs": 54820,
+    "timestampMs": 54670,
+    "confidence": 0.7291
+  },
+  {
+    "text": " utha raha",
+    "startMs": 54820,
+    "endMs": 55200,
+    "timestampMs": 55010,
+    "confidence": 0.8178
+  },
+  {
+    "text": " tha.",
+    "startMs": 55200,
+    "endMs": 55460,
+    "timestampMs": 55330,
+    "confidence": 0.9884,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ab",
+    "startMs": 55460,
+    "endMs": 55720,
+    "timestampMs": 55590,
+    "confidence": 0.0812
+  },
+  {
+    "text": " sawaal",
+    "startMs": 55720,
+    "endMs": 56100,
+    "timestampMs": 55910,
+    "confidence": 0.5625
+  },
+  {
+    "text": " hai,",
+    "startMs": 56100,
+    "endMs": 56300,
+    "timestampMs": 56200,
+    "confidence": 0.9199
+  },
+  {
+    "text": " aakhir",
+    "startMs": 56300,
+    "endMs": 56920,
+    "timestampMs": 56610,
+    "confidence": 0.639
+  },
+  {
+    "text": " China",
+    "startMs": 56920,
+    "endMs": 57300,
+    "timestampMs": 57110,
+    "confidence": 0.9799
+  },
+  {
+    "text": " ko",
+    "startMs": 57300,
+    "endMs": 57440,
+    "timestampMs": 57370,
+    "confidence": 0.9993
+  },
+  {
+    "text": " itni",
+    "startMs": 57440,
+    "endMs": 57680,
+    "timestampMs": 57560,
+    "confidence": 0.6354
+  },
+  {
+    "text": " jaldi",
+    "startMs": 57680,
+    "endMs": 58020,
+    "timestampMs": 57850,
+    "confidence": 0.7881
+  },
+  {
+    "text": " kis baat",
+    "startMs": 58020,
+    "endMs": 58380,
+    "timestampMs": 58200,
+    "confidence": 0.5322
+  },
+  {
+    "text": " ki",
+    "startMs": 58380,
+    "endMs": 58540,
+    "timestampMs": 58460,
+    "confidence": 0.9384
+  },
+  {
+    "text": " hai?",
+    "startMs": 58540,
+    "endMs": 58700,
+    "timestampMs": 58620,
+    "confidence": 0.8497,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Jawaab",
+    "startMs": 58700,
+    "endMs": 59380,
+    "timestampMs": 59040,
+    "confidence": 0.7596
+  },
+  {
+    "text": " chhipa",
+    "startMs": 59380,
+    "endMs": 59680,
+    "timestampMs": 59530,
+    "confidence": 0.7084
+  },
+  {
+    "text": " hai",
+    "startMs": 59680,
+    "endMs": 59800,
+    "timestampMs": 59740,
+    "confidence": 0.9177
+  },
+  {
+    "text": " America",
+    "startMs": 59800,
+    "endMs": 60140,
+    "timestampMs": 59970,
+    "confidence": 0.7153
+  },
+  {
+    "text": " ke",
+    "startMs": 60140,
+    "endMs": 60280,
+    "timestampMs": 60210,
+    "confidence": 0.962
+  },
+  {
+    "text": " bonds",
+    "startMs": 60280,
+    "endMs": 60620,
+    "timestampMs": 60450,
+    "confidence": 0.5377
+  },
+  {
+    "text": " mein.",
+    "startMs": 60620,
+    "endMs": 60780,
+    "timestampMs": 60700,
+    "confidence": 0.9946,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Jahan",
+    "startMs": 60780,
+    "endMs": 61480,
+    "timestampMs": 61130,
+    "confidence": 0.8773
+  },
+  {
+    "text": " ek",
+    "startMs": 61480,
+    "endMs": 61720,
+    "timestampMs": 61600,
+    "confidence": 0.9637
+  },
+  {
+    "text": " taraf",
+    "startMs": 61720,
+    "endMs": 61900,
+    "timestampMs": 61810,
+    "confidence": 0.681
+  },
+  {
+    "text": " China",
+    "startMs": 61900,
+    "endMs": 62260,
+    "timestampMs": 62080,
+    "confidence": 0.9869
+  },
+  {
+    "text": " sona",
+    "startMs": 62260,
+    "endMs": 62560,
+    "timestampMs": 62410,
+    "confidence": 0.7478
+  },
+  {
+    "text": " jama",
+    "startMs": 62560,
+    "endMs": 62740,
+    "timestampMs": 62650,
+    "confidence": 0.8905
+  },
+  {
+    "text": " kar",
+    "startMs": 62740,
+    "endMs": 62900,
+    "timestampMs": 62820,
+    "confidence": 0.8984
+  },
+  {
+    "text": " raha",
+    "startMs": 62900,
+    "endMs": 63120,
+    "timestampMs": 63010,
+    "confidence": 0.8176
+  },
+  {
+    "text": " hai,",
+    "startMs": 63120,
+    "endMs": 63200,
+    "timestampMs": 63160,
+    "confidence": 0.5758
+  },
+  {
+    "text": " wahin",
+    "startMs": 63200,
+    "endMs": 63360,
+    "timestampMs": 63280,
+    "confidence": 0.5809
+  },
+  {
+    "text": " doosri",
+    "startMs": 63360,
+    "endMs": 63700,
+    "timestampMs": 63530,
+    "confidence": 0.8834
+  },
+  {
+    "text": " taraf",
+    "startMs": 63700,
+    "endMs": 63920,
+    "timestampMs": 63810,
+    "confidence": 0.7754
+  },
+  {
+    "text": " usne",
+    "startMs": 63920,
+    "endMs": 64620,
+    "timestampMs": 64270,
+    "confidence": 0.7207
+  },
+  {
+    "text": " apne",
+    "startMs": 64620,
+    "endMs": 64900,
+    "timestampMs": 64760,
+    "confidence": 0.9575
+  },
+  {
+    "text": " US",
+    "startMs": 64900,
+    "endMs": 65380,
+    "timestampMs": 65140,
+    "confidence": 0.9179
+  },
+  {
+    "text": " Treasury",
+    "startMs": 65380,
+    "endMs": 65740,
+    "timestampMs": 65560,
+    "confidence": 0.5235
+  },
+  {
+    "text": " bonds",
+    "startMs": 65740,
+    "endMs": 66120,
+    "timestampMs": 65930,
+    "confidence": 0.9755
+  },
+  {
+    "text": " bech",
+    "startMs": 66120,
+    "endMs": 66420,
+    "timestampMs": 66270,
+    "confidence": 0.7547
+  },
+  {
+    "text": " kar",
+    "startMs": 66420,
+    "endMs": 66560,
+    "timestampMs": 66490,
+    "confidence": 0.9611
+  },
+  {
+    "text": " $563.9",
+    "startMs": 67380,
+    "endMs": 68500,
+    "timestampMs": 67940,
+    "confidence": 0.4798
+  },
+  {
+    "text": " billion",
+    "startMs": 68500,
+    "endMs": 69060,
+    "timestampMs": 68780,
+    "confidence": 0.3696
+  },
+  {
+    "text": " par",
+    "startMs": 69060,
+    "endMs": 69260,
+    "timestampMs": 69160,
+    "confidence": 0.9622
+  },
+  {
+    "text": " la diye",
+    "startMs": 69260,
+    "endMs": 69560,
+    "timestampMs": 69410,
+    "confidence": 0.7434
+  },
+  {
+    "text": " hain,",
+    "startMs": 69560,
+    "endMs": 69780,
+    "timestampMs": 69670,
+    "confidence": 0.942
+  },
+  {
+    "text": " jo",
+    "startMs": 69780,
+    "endMs": 70400,
+    "timestampMs": 70090,
+    "confidence": 0.9469
+  },
+  {
+    "text": " 2008",
+    "startMs": 70400,
+    "endMs": 70960,
+    "timestampMs": 70680,
+    "confidence": 0.208
+  },
+  {
+    "text": " ke",
+    "startMs": 70960,
+    "endMs": 71440,
+    "timestampMs": 71200,
+    "confidence": 0.7826
+  },
+  {
+    "text": " baad",
+    "startMs": 71440,
+    "endMs": 71600,
+    "timestampMs": 71520,
+    "confidence": 0.9455
+  },
+  {
+    "text": " ka",
+    "startMs": 71600,
+    "endMs": 71820,
+    "timestampMs": 71710,
+    "confidence": 0.8806
+  },
+  {
+    "text": " sabse",
+    "startMs": 71820,
+    "endMs": 72320,
+    "timestampMs": 72070,
+    "confidence": 0.7884
+  },
+  {
+    "text": " nichla star",
+    "startMs": 72320,
+    "endMs": 73260,
+    "timestampMs": 72790,
+    "confidence": 0.7222
+  },
+  {
+    "text": " hai.",
+    "startMs": 73260,
+    "endMs": 73400,
+    "timestampMs": 73330,
+    "confidence": 0.9762,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Iske",
+    "startMs": 73400,
+    "endMs": 73680,
+    "timestampMs": 73540,
+    "confidence": 0.9549
+  },
+  {
+    "text": " peeche",
+    "startMs": 73680,
+    "endMs": 74060,
+    "timestampMs": 73870,
+    "confidence": 0.855
+  },
+  {
+    "text": " 3",
+    "startMs": 74060,
+    "endMs": 74360,
+    "timestampMs": 74210,
+    "confidence": 0.5438
+  },
+  {
+    "text": " seedhi",
+    "startMs": 74360,
+    "endMs": 74740,
+    "timestampMs": 74550,
+    "confidence": 0.6998
+  },
+  {
+    "text": " wajahein hain.",
+    "startMs": 74740,
+    "endMs": 75060,
+    "timestampMs": 74900,
+    "confidence": 0.6602,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pehli,",
+    "startMs": 75060,
+    "endMs": 75760,
+    "timestampMs": 75410,
+    "confidence": 0.878
+  },
+  {
+    "text": " America",
+    "startMs": 75760,
+    "endMs": 76640,
+    "timestampMs": 76200,
+    "confidence": 0.9279
+  },
+  {
+    "text": " ka",
+    "startMs": 76640,
+    "endMs": 76780,
+    "timestampMs": 76710,
+    "confidence": 0.9875
+  },
+  {
+    "text": " kul",
+    "startMs": 76780,
+    "endMs": 77020,
+    "timestampMs": 76900,
+    "confidence": 0.5606
+  },
+  {
+    "text": " karz",
+    "startMs": 77020,
+    "endMs": 77340,
+    "timestampMs": 77180,
+    "confidence": 0.5391
+  },
+  {
+    "text": " $40.7",
+    "startMs": 77340,
+    "endMs": 78180,
+    "timestampMs": 77760,
+    "confidence": 0.8271
+  },
+  {
+    "text": " trillion",
+    "startMs": 78180,
+    "endMs": 78760,
+    "timestampMs": 78470,
+    "confidence": 0.615
+  },
+  {
+    "text": " ke",
+    "startMs": 78760,
+    "endMs": 78900,
+    "timestampMs": 78830,
+    "confidence": 0.9636
+  },
+  {
+    "text": " paar",
+    "startMs": 78900,
+    "endMs": 79140,
+    "timestampMs": 79020,
+    "confidence": 0.9063
+  },
+  {
+    "text": " ja",
+    "startMs": 79140,
+    "endMs": 79300,
+    "timestampMs": 79220,
+    "confidence": 0.5483
+  },
+  {
+    "text": " chuka hai,",
+    "startMs": 79300,
+    "endMs": 79700,
+    "timestampMs": 79500,
+    "confidence": 0.8801
+  },
+  {
+    "text": " jisse",
+    "startMs": 79700,
+    "endMs": 80340,
+    "timestampMs": 80020,
+    "confidence": 0.4988
+  },
+  {
+    "text": " dollar",
+    "startMs": 80340,
+    "endMs": 80640,
+    "timestampMs": 80490,
+    "confidence": 0.2918
+  },
+  {
+    "text": " par",
+    "startMs": 80640,
+    "endMs": 80860,
+    "timestampMs": 80750,
+    "confidence": 0.9525
+  },
+  {
+    "text": " bharosa",
+    "startMs": 80860,
+    "endMs": 81280,
+    "timestampMs": 81070,
+    "confidence": 0.6118
+  },
+  {
+    "text": " dagmaga raha hai.",
+    "startMs": 81280,
+    "endMs": 81860,
+    "timestampMs": 81570,
+    "confidence": 0.5941,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Doosri,",
+    "startMs": 81860,
+    "endMs": 82680,
+    "timestampMs": 82270,
+    "confidence": 0.7541
+  },
+  {
+    "text": " geopolitical risk.",
+    "startMs": 82680,
+    "endMs": 84320,
+    "timestampMs": 83500,
+    "confidence": 0.6173,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kaagaz",
+    "startMs": 84320,
+    "endMs": 84820,
+    "timestampMs": 84570,
+    "confidence": 0.4757
+  },
+  {
+    "text": " ke",
+    "startMs": 84820,
+    "endMs": 84960,
+    "timestampMs": 84890,
+    "confidence": 0.6973
+  },
+  {
+    "text": " dollar",
+    "startMs": 84960,
+    "endMs": 85220,
+    "timestampMs": 85090,
+    "confidence": 0.921
+  },
+  {
+    "text": " ya",
+    "startMs": 85220,
+    "endMs": 85400,
+    "timestampMs": 85310,
+    "confidence": 0.9079
+  },
+  {
+    "text": " videshi",
+    "startMs": 85400,
+    "endMs": 85800,
+    "timestampMs": 85600,
+    "confidence": 0.5612
+  },
+  {
+    "text": " bonds",
+    "startMs": 85800,
+    "endMs": 86020,
+    "timestampMs": 85910,
+    "confidence": 0.2714
+  },
+  {
+    "text": " ko",
+    "startMs": 86020,
+    "endMs": 86140,
+    "timestampMs": 86080,
+    "confidence": 0.9674
+  },
+  {
+    "text": " koi",
+    "startMs": 86140,
+    "endMs": 86460,
+    "timestampMs": 86300,
+    "confidence": 0.9577
+  },
+  {
+    "text": " bhi",
+    "startMs": 86460,
+    "endMs": 86620,
+    "timestampMs": 86540,
+    "confidence": 0.8489
+  },
+  {
+    "text": " desh",
+    "startMs": 86620,
+    "endMs": 86940,
+    "timestampMs": 86780,
+    "confidence": 0.7847
+  },
+  {
+    "text": " ek",
+    "startMs": 86940,
+    "endMs": 87760,
+    "timestampMs": 87350,
+    "confidence": 0.7964
+  },
+  {
+    "text": " button",
+    "startMs": 87760,
+    "endMs": 88040,
+    "timestampMs": 87900,
+    "confidence": 0.6666
+  },
+  {
+    "text": " dabakar",
+    "startMs": 88040,
+    "endMs": 88440,
+    "timestampMs": 88240,
+    "confidence": 0.7686
+  },
+  {
+    "text": " freeze",
+    "startMs": 88440,
+    "endMs": 88820,
+    "timestampMs": 88630,
+    "confidence": 0.6848
+  },
+  {
+    "text": " kar",
+    "startMs": 88820,
+    "endMs": 88960,
+    "timestampMs": 88890,
+    "confidence": 0.9703
+  },
+  {
+    "text": " sakta",
+    "startMs": 88960,
+    "endMs": 89220,
+    "timestampMs": 89090,
+    "confidence": 0.8462
+  },
+  {
+    "text": " hai,",
+    "startMs": 89220,
+    "endMs": 89440,
+    "timestampMs": 89330,
+    "confidence": 0.9632
+  },
+  {
+    "text": " lekin",
+    "startMs": 89440,
+    "endMs": 89960,
+    "timestampMs": 89700,
+    "confidence": 0.7911
+  },
+  {
+    "text": " aapke",
+    "startMs": 89960,
+    "endMs": 90320,
+    "timestampMs": 90140,
+    "confidence": 0.8682
+  },
+  {
+    "text": " apne",
+    "startMs": 90320,
+    "endMs": 90600,
+    "timestampMs": 90460,
+    "confidence": 0.9198
+  },
+  {
+    "text": " desh mein",
+    "startMs": 90600,
+    "endMs": 91360,
+    "timestampMs": 90980,
+    "confidence": 0.969
+  },
+  {
+    "text": " rakhe",
+    "startMs": 91360,
+    "endMs": 91500,
+    "timestampMs": 91430,
+    "confidence": 0.9665
+  },
+  {
+    "text": " physical",
+    "startMs": 91500,
+    "endMs": 91840,
+    "timestampMs": 91670,
+    "confidence": 0.8918
+  },
+  {
+    "text": " gold",
+    "startMs": 91840,
+    "endMs": 92360,
+    "timestampMs": 92100,
+    "confidence": 0.8424
+  },
+  {
+    "text": " ko",
+    "startMs": 92360,
+    "endMs": 92720,
+    "timestampMs": 92540,
+    "confidence": 0.6474
+  },
+  {
+    "text": " koi",
+    "startMs": 92720,
+    "endMs": 92860,
+    "timestampMs": 92790,
+    "confidence": 0.9951
+  },
+  {
+    "text": " haath",
+    "startMs": 92860,
+    "endMs": 93380,
+    "timestampMs": 93120,
+    "confidence": 0.9899
+  },
+  {
+    "text": " nahi",
+    "startMs": 93380,
+    "endMs": 93720,
+    "timestampMs": 93550,
+    "confidence": 0.9411
+  },
+  {
+    "text": " laga",
+    "startMs": 93720,
+    "endMs": 93860,
+    "timestampMs": 93790,
+    "confidence": 0.9667
+  },
+  {
+    "text": " sakta.",
+    "startMs": 93860,
+    "endMs": 94340,
+    "timestampMs": 94100,
+    "confidence": 0.7832,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aur",
+    "startMs": 94860,
+    "endMs": 95100,
+    "timestampMs": 94980,
+    "confidence": 0.8413
+  },
+  {
+    "text": " teesri,",
+    "startMs": 95100,
+    "endMs": 95640,
+    "timestampMs": 95370,
+    "confidence": 0.6362
+  },
+  {
+    "text": " China",
+    "startMs": 95640,
+    "endMs": 96420,
+    "timestampMs": 96030,
+    "confidence": 0.9211
+  },
+  {
+    "text": " abhi",
+    "startMs": 96420,
+    "endMs": 97240,
+    "timestampMs": 96830,
+    "confidence": 0.9373
+  },
+  {
+    "text": " ruka",
+    "startMs": 97240,
+    "endMs": 97660,
+    "timestampMs": 97450,
+    "confidence": 0.5483
+  },
+  {
+    "text": " nahi",
+    "startMs": 97660,
+    "endMs": 97820,
+    "timestampMs": 97740,
+    "confidence": 0.974
+  },
+  {
+    "text": " hai.",
+    "startMs": 97820,
+    "endMs": 98160,
+    "timestampMs": 97990,
+    "confidence": 0.923,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aaj",
+    "startMs": 98160,
+    "endMs": 99040,
+    "timestampMs": 98600,
+    "confidence": 0.5742
+  },
+  {
+    "text": " bhi",
+    "startMs": 99040,
+    "endMs": 99260,
+    "timestampMs": 99150,
+    "confidence": 0.9521
+  },
+  {
+    "text": " China",
+    "startMs": 99260,
+    "endMs": 99600,
+    "timestampMs": 99430,
+    "confidence": 0.9907
+  },
+  {
+    "text": " ke",
+    "startMs": 99600,
+    "endMs": 99740,
+    "timestampMs": 99670,
+    "confidence": 0.9625
+  },
+  {
+    "text": " paas",
+    "startMs": 99740,
+    "endMs": 99960,
+    "timestampMs": 99850,
+    "confidence": 0.777
+  },
+  {
+    "text": " har",
+    "startMs": 99960,
+    "endMs": 100360,
+    "timestampMs": 100160,
+    "confidence": 0.7655
+  },
+  {
+    "text": " $1",
+    "startMs": 100360,
+    "endMs": 100800,
+    "timestampMs": 100580,
+    "confidence": 0.9123
+  },
+  {
+    "text": " ke",
+    "startMs": 100800,
+    "endMs": 100960,
+    "timestampMs": 100880,
+    "confidence": 0.8952
+  },
+  {
+    "text": " sone",
+    "startMs": 100960,
+    "endMs": 101260,
+    "timestampMs": 101110,
+    "confidence": 0.8398
+  },
+  {
+    "text": " ke",
+    "startMs": 101260,
+    "endMs": 101380,
+    "timestampMs": 101320,
+    "confidence": 0.9404
+  },
+  {
+    "text": " muqable",
+    "startMs": 101380,
+    "endMs": 101860,
+    "timestampMs": 101620,
+    "confidence": 0.8798
+  },
+  {
+    "text": " $10",
+    "startMs": 101860,
+    "endMs": 102660,
+    "timestampMs": 102260,
+    "confidence": 0.7612
+  },
+  {
+    "text": " se",
+    "startMs": 102660,
+    "endMs": 102820,
+    "timestampMs": 102740,
+    "confidence": 0.9884
+  },
+  {
+    "text": " zyada",
+    "startMs": 102820,
+    "endMs": 103160,
+    "timestampMs": 102990,
+    "confidence": 0.779
+  },
+  {
+    "text": " videshi",
+    "startMs": 103160,
+    "endMs": 103580,
+    "timestampMs": 103370,
+    "confidence": 0.9271
+  },
+  {
+    "text": " mudra",
+    "startMs": 103580,
+    "endMs": 103780,
+    "timestampMs": 103680,
+    "confidence": 0.4266
+  },
+  {
+    "text": " hai.",
+    "startMs": 103780,
+    "endMs": 104020,
+    "timestampMs": 103900,
+    "confidence": 0.758,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Matlab",
+    "startMs": 104020,
+    "endMs": 104600,
+    "timestampMs": 104310,
+    "confidence": 0.4533
+  },
+  {
+    "text": " yeh",
+    "startMs": 104600,
+    "endMs": 104760,
+    "timestampMs": 104680,
+    "confidence": 0.9869
+  },
+  {
+    "text": " kharidaari",
+    "startMs": 104760,
+    "endMs": 105260,
+    "timestampMs": 105010,
+    "confidence": 0.6127
+  },
+  {
+    "text": " abhi",
+    "startMs": 105260,
+    "endMs": 105460,
+    "timestampMs": 105360,
+    "confidence": 0.8615
+  },
+  {
+    "text": " sirf",
+    "startMs": 105460,
+    "endMs": 105740,
+    "timestampMs": 105600,
+    "confidence": 0.7676
+  },
+  {
+    "text": " shuruat",
+    "startMs": 105740,
+    "endMs": 106240,
+    "timestampMs": 105990,
+    "confidence": 0.8315
+  },
+  {
+    "text": " hai.",
+    "startMs": 106240,
+    "endMs": 106360,
+    "timestampMs": 106300,
+    "confidence": 0.8906,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Toh",
+    "startMs": 106360,
+    "endMs": 106620,
+    "timestampMs": 106490,
+    "confidence": 0.5309
+  },
+  {
+    "text": " agli",
+    "startMs": 106620,
+    "endMs": 106780,
+    "timestampMs": 106700,
+    "confidence": 0.7733
+  },
+  {
+    "text": " baar",
+    "startMs": 106780,
+    "endMs": 106960,
+    "timestampMs": 106870,
+    "confidence": 0.8019
+  },
+  {
+    "text": " jab",
+    "startMs": 106960,
+    "endMs": 107120,
+    "timestampMs": 107040,
+    "confidence": 0.7293
+  },
+  {
+    "text": " sone",
+    "startMs": 107120,
+    "endMs": 107420,
+    "timestampMs": 107270,
+    "confidence": 0.7239
+  },
+  {
+    "text": " ke",
+    "startMs": 107420,
+    "endMs": 107520,
+    "timestampMs": 107470,
+    "confidence": 0.8351
+  },
+  {
+    "text": " daam",
+    "startMs": 107520,
+    "endMs": 107700,
+    "timestampMs": 107610,
+    "confidence": 0.5963
+  },
+  {
+    "text": " girein",
+    "startMs": 107700,
+    "endMs": 107960,
+    "timestampMs": 107830,
+    "confidence": 0.4094
+  },
+  {
+    "text": " aur",
+    "startMs": 107960,
+    "endMs": 108100,
+    "timestampMs": 108030,
+    "confidence": 0.9496
+  },
+  {
+    "text": " log",
+    "startMs": 108100,
+    "endMs": 108380,
+    "timestampMs": 108240,
+    "confidence": 0.9632
+  },
+  {
+    "text": " panic",
+    "startMs": 108380,
+    "endMs": 108660,
+    "timestampMs": 108520,
+    "confidence": 0.7671
+  },
+  {
+    "text": " karein,",
+    "startMs": 108660,
+    "endMs": 108900,
+    "timestampMs": 108780,
+    "confidence": 0.9459
+  },
+  {
+    "text": " toh",
+    "startMs": 108900,
+    "endMs": 109340,
+    "timestampMs": 109120,
+    "confidence": 0.9703
+  },
+  {
+    "text": " ek",
+    "startMs": 109340,
+    "endMs": 109560,
+    "timestampMs": 109450,
+    "confidence": 0.974
+  },
+  {
+    "text": " baat",
+    "startMs": 109560,
+    "endMs": 109740,
+    "timestampMs": 109650,
+    "confidence": 0.9108
+  },
+  {
+    "text": " yaad rakhna,",
+    "startMs": 109740,
+    "endMs": 110200,
+    "timestampMs": 109970,
+    "confidence": 0.5485
+  },
+  {
+    "text": " bade",
+    "startMs": 110200,
+    "endMs": 110760,
+    "timestampMs": 110480,
+    "confidence": 0.7683
+  },
+  {
+    "text": " desh",
+    "startMs": 110760,
+    "endMs": 111100,
+    "timestampMs": 110930,
+    "confidence": 0.7509
+  },
+  {
+    "text": " aur",
+    "startMs": 111100,
+    "endMs": 111220,
+    "timestampMs": 111160,
+    "confidence": 0.9532
+  },
+  {
+    "text": " central banks",
+    "startMs": 111220,
+    "endMs": 111820,
+    "timestampMs": 111520,
+    "confidence": 0.6186
+  },
+  {
+    "text": " hamesha",
+    "startMs": 111820,
+    "endMs": 112240,
+    "timestampMs": 112030,
+    "confidence": 0.7067
+  },
+  {
+    "text": " lambi",
+    "startMs": 112240,
+    "endMs": 112540,
+    "timestampMs": 112390,
+    "confidence": 0.6749
+  },
+  {
+    "text": " baazi",
+    "startMs": 112540,
+    "endMs": 112800,
+    "timestampMs": 112670,
+    "confidence": 0.8014
+  },
+  {
+    "text": " khelte",
+    "startMs": 112800,
+    "endMs": 113120,
+    "timestampMs": 112960,
+    "confidence": 0.618
+  },
+  {
+    "text": " hain.",
+    "startMs": 113120,
+    "endMs": 113360,
+    "timestampMs": 113240,
+    "confidence": 0.9355,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ab",
+    "startMs": 113360,
+    "endMs": 113800,
+    "timestampMs": 113580,
+    "confidence": 0.8372
+  },
+  {
+    "text": " aap",
+    "startMs": 113800,
+    "endMs": 113960,
+    "timestampMs": 113880,
+    "confidence": 0.9849
+  },
+  {
+    "text": " comment",
+    "startMs": 113960,
+    "endMs": 114240,
+    "timestampMs": 114100,
+    "confidence": 0.3352
+  },
+  {
+    "text": " mein",
+    "startMs": 114240,
+    "endMs": 114360,
+    "timestampMs": 114300,
+    "confidence": 0.6425
+  },
+  {
+    "text": " batao,",
+    "startMs": 114360,
+    "endMs": 114640,
+    "timestampMs": 114500,
+    "confidence": 0.5555
+  },
+  {
+    "text": " kya",
+    "startMs": 114640,
+    "endMs": 115080,
+    "timestampMs": 114860,
+    "confidence": 0.6412
+  },
+  {
+    "text": " aane",
+    "startMs": 115080,
+    "endMs": 115280,
+    "timestampMs": 115180,
+    "confidence": 0.8198
+  },
+  {
+    "text": " waale",
+    "startMs": 115280,
+    "endMs": 115520,
+    "timestampMs": 115400,
+    "confidence": 0.9303
+  },
+  {
+    "text": " saalon",
+    "startMs": 115520,
+    "endMs": 115800,
+    "timestampMs": 115660,
+    "confidence": 0.8664
+  },
+  {
+    "text": " mein",
+    "startMs": 115800,
+    "endMs": 115900,
+    "timestampMs": 115850,
+    "confidence": 0.9461
+  },
+  {
+    "text": " gold",
+    "startMs": 115900,
+    "endMs": 116380,
+    "timestampMs": 116140,
+    "confidence": 0.4308
+  },
+  {
+    "text": " dollar",
+    "startMs": 116380,
+    "endMs": 116520,
+    "timestampMs": 116450,
+    "confidence": 0.1939
+  },
+  {
+    "text": " ki",
+    "startMs": 116520,
+    "endMs": 116680,
+    "timestampMs": 116600,
+    "confidence": 0.9805
+  },
+  {
+    "text": " baadshahat",
+    "startMs": 116680,
+    "endMs": 117300,
+    "timestampMs": 116990,
+    "confidence": 0.7791
+  },
+  {
+    "text": " khatam",
+    "startMs": 117300,
+    "endMs": 117600,
+    "timestampMs": 117450,
+    "confidence": 0.7473
+  },
+  {
+    "text": " kar",
+    "startMs": 117600,
+    "endMs": 117780,
+    "timestampMs": 117690,
+    "confidence": 0.9788
+  },
+  {
+    "text": " dega?",
+    "startMs": 117780,
+    "endMs": 118080,
+    "timestampMs": 117930,
+    "confidence": 0.8865,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aise hi",
+    "startMs": 118080,
+    "endMs": 119080,
+    "timestampMs": 118580,
+    "confidence": 0.6061
+  },
+  {
+    "text": " data-backed",
+    "startMs": 119080,
+    "endMs": 119580,
+    "timestampMs": 119330,
+    "confidence": 0.6539
+  },
+  {
+    "text": " finance updates",
+    "startMs": 119580,
+    "endMs": 120240,
+    "timestampMs": 119910,
+    "confidence": 0.57
+  },
+  {
+    "text": " miss",
+    "startMs": 120240,
+    "endMs": 120440,
+    "timestampMs": 120340,
+    "confidence": 0.5566
+  },
+  {
+    "text": " nahi",
+    "startMs": 120440,
+    "endMs": 120580,
+    "timestampMs": 120510,
+    "confidence": 0.62
+  },
+  {
+    "text": " karne,",
+    "startMs": 120580,
+    "endMs": 120920,
+    "timestampMs": 120750,
+    "confidence": 0.8922
+  },
+  {
+    "text": " toh",
+    "startMs": 120920,
+    "endMs": 121280,
+    "timestampMs": 121100,
+    "confidence": 0.9652
+  },
+  {
+    "text": " abhi",
+    "startMs": 121280,
+    "endMs": 121520,
+    "timestampMs": 121400,
+    "confidence": 0.9261
+  },
+  {
+    "text": " follow",
+    "startMs": 121520,
+    "endMs": 121760,
+    "timestampMs": 121640,
+    "confidence": 0.6439
+  },
+  {
+    "text": " kar lo.",
+    "startMs": 121760,
+    "endMs": 122100,
+    "timestampMs": 121930,
+    "confidence": 0.7729,
+    "pageBreakAfter": true
+  }
+]

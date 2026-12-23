@@ -1,0 +1,1598 @@
+[
+  {
+    "text": "The",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": 0.8511
+  },
+  {
+    "text": " Pentagon",
+    "startMs": 240,
+    "endMs": 640,
+    "timestampMs": 440,
+    "confidence": 0.9975
+  },
+  {
+    "text": " just",
+    "startMs": 640,
+    "endMs": 1120,
+    "timestampMs": 880,
+    "confidence": 0.9839
+  },
+  {
+    "text": " drafted",
+    "startMs": 1120,
+    "endMs": 1660,
+    "timestampMs": 1390,
+    "confidence": 0.9803
+  },
+  {
+    "text": " an",
+    "startMs": 1660,
+    "endMs": 1900,
+    "timestampMs": 1780,
+    "confidence": 0.9896
+  },
+  {
+    "text": " order",
+    "startMs": 1900,
+    "endMs": 2240,
+    "timestampMs": 2070,
+    "confidence": 0.9966
+  },
+  {
+    "text": " to",
+    "startMs": 2240,
+    "endMs": 2480,
+    "timestampMs": 2360,
+    "confidence": 0.9973
+  },
+  {
+    "text": " cut",
+    "startMs": 2480,
+    "endMs": 2820,
+    "timestampMs": 2650,
+    "confidence": 0.9268
+  },
+  {
+    "text": " off",
+    "startMs": 2820,
+    "endMs": 3100,
+    "timestampMs": 2960,
+    "confidence": 0.9888
+  },
+  {
+    "text": " Ukraine",
+    "startMs": 3100,
+    "endMs": 3620,
+    "timestampMs": 3360,
+    "confidence": 0.9983
+  },
+  {
+    "text": " and",
+    "startMs": 3620,
+    "endMs": 4360,
+    "timestampMs": 3990,
+    "confidence": 0.8821
+  },
+  {
+    "text": " pull",
+    "startMs": 4360,
+    "endMs": 4660,
+    "timestampMs": 4510,
+    "confidence": 0.9846
+  },
+  {
+    "text": " U.S.",
+    "startMs": 4660,
+    "endMs": 5160,
+    "timestampMs": 4910,
+    "confidence": null
+  },
+  {
+    "text": " troops",
+    "startMs": 5380,
+    "endMs": 5540,
+    "timestampMs": 5460,
+    "confidence": 0.3308
+  },
+  {
+    "text": " out",
+    "startMs": 5540,
+    "endMs": 5900,
+    "timestampMs": 5720,
+    "confidence": 0.9952
+  },
+  {
+    "text": " of",
+    "startMs": 5900,
+    "endMs": 6040,
+    "timestampMs": 5970,
+    "confidence": 0.9974
+  },
+  {
+    "text": " Europe.",
+    "startMs": 6040,
+    "endMs": 6320,
+    "timestampMs": 6180,
+    "confidence": 0.9972
+  },
+  {
+    "text": " Here",
+    "startMs": 7040,
+    "endMs": 7240,
+    "timestampMs": 7140,
+    "confidence": 0.9821
+  },
+  {
+    "text": " are",
+    "startMs": 7240,
+    "endMs": 7320,
+    "timestampMs": 7280,
+    "confidence": 0.9915
+  },
+  {
+    "text": " the",
+    "startMs": 7320,
+    "endMs": 7400,
+    "timestampMs": 7360,
+    "confidence": 0.9963
+  },
+  {
+    "text": " facts—no",
+    "startMs": 7400,
+    "endMs": 8340,
+    "timestampMs": 7870,
+    "confidence": null
+  },
+  {
+    "text": " spin.",
+    "startMs": 8340,
+    "endMs": 8620,
+    "timestampMs": 8480,
+    "confidence": 0.9853
+  },
+  {
+    "text": " Federal",
+    "startMs": 9560,
+    "endMs": 9920,
+    "timestampMs": 9740,
+    "confidence": 0.7885
+  },
+  {
+    "text": " funding",
+    "startMs": 9920,
+    "endMs": 10340,
+    "timestampMs": 10130,
+    "confidence": 0.9929
+  },
+  {
+    "text": " expires",
+    "startMs": 10340,
+    "endMs": 10940,
+    "timestampMs": 10640,
+    "confidence": 0.9941
+  },
+  {
+    "text": " at",
+    "startMs": 10940,
+    "endMs": 11200,
+    "timestampMs": 11070,
+    "confidence": 0.9959
+  },
+  {
+    "text": " midnight",
+    "startMs": 11200,
+    "endMs": 11640,
+    "timestampMs": 11420,
+    "confidence": 0.9929
+  },
+  {
+    "text": " this",
+    "startMs": 11640,
+    "endMs": 11980,
+    "timestampMs": 11810,
+    "confidence": 0.8876
+  },
+  {
+    "text": " Friday,",
+    "startMs": 11980,
+    "endMs": 12300,
+    "timestampMs": 12140,
+    "confidence": 0.9767
+  },
+  {
+    "text": " December",
+    "startMs": 12500,
+    "endMs": 12680,
+    "timestampMs": 12590,
+    "confidence": 0.8614
+  },
+  {
+    "text": " 11th.",
+    "startMs": 12680,
+    "endMs": 13200,
+    "timestampMs": 12940,
+    "confidence": 0.7522
+  },
+  {
+    "text": " On",
+    "startMs": 13880,
+    "endMs": 14020,
+    "timestampMs": 13950,
+    "confidence": 0.9913
+  },
+  {
+    "text": " Monday,",
+    "startMs": 14020,
+    "endMs": 14300,
+    "timestampMs": 14160,
+    "confidence": 0.9949
+  },
+  {
+    "text": " December",
+    "startMs": 14380,
+    "endMs": 14600,
+    "timestampMs": 14490,
+    "confidence": 0.9932
+  },
+  {
+    "text": " 7th,",
+    "startMs": 14600,
+    "endMs": 15440,
+    "timestampMs": 15020,
+    "confidence": 0.9329
+  },
+  {
+    "text": " The",
+    "startMs": 15540,
+    "endMs": 15620,
+    "timestampMs": 15580,
+    "confidence": 0.679
+  },
+  {
+    "text": " Wall",
+    "startMs": 15620,
+    "endMs": 15760,
+    "timestampMs": 15690,
+    "confidence": 0.9941
+  },
+  {
+    "text": " Street",
+    "startMs": 15760,
+    "endMs": 15960,
+    "timestampMs": 15860,
+    "confidence": 0.9966
+  },
+  {
+    "text": " Journal",
+    "startMs": 15960,
+    "endMs": 16300,
+    "timestampMs": 16130,
+    "confidence": 0.9973
+  },
+  {
+    "text": " uncovered",
+    "startMs": 16300,
+    "endMs": 16660,
+    "timestampMs": 16480,
+    "confidence": 0.9913
+  },
+  {
+    "text": " a",
+    "startMs": 16660,
+    "endMs": 16900,
+    "timestampMs": 16780,
+    "confidence": 0.998
+  },
+  {
+    "text": " draft",
+    "startMs": 16900,
+    "endMs": 17200,
+    "timestampMs": 17050,
+    "confidence": 0.9953
+  },
+  {
+    "text": " directive",
+    "startMs": 17200,
+    "endMs": 17720,
+    "timestampMs": 17460,
+    "confidence": 0.9996
+  },
+  {
+    "text": " from",
+    "startMs": 17720,
+    "endMs": 17940,
+    "timestampMs": 17830,
+    "confidence": 0.9958
+  },
+  {
+    "text": " Defense",
+    "startMs": 17940,
+    "endMs": 18280,
+    "timestampMs": 18110,
+    "confidence": 0.7664
+  },
+  {
+    "text": " Secretary",
+    "startMs": 18280,
+    "endMs": 18760,
+    "timestampMs": 18520,
+    "confidence": 0.9911
+  },
+  {
+    "text": " Pete",
+    "startMs": 18760,
+    "endMs": 19120,
+    "timestampMs": 18940,
+    "confidence": 0.9717
+  },
+  {
+    "text": " Hegseth.",
+    "startMs": 19120,
+    "endMs": 19600,
+    "timestampMs": 19360,
+    "confidence": 0.6372
+  },
+  {
+    "text": " If",
+    "startMs": 20200,
+    "endMs": 20440,
+    "timestampMs": 20320,
+    "confidence": 0.8531
+  },
+  {
+    "text": " the",
+    "startMs": 20440,
+    "endMs": 20560,
+    "timestampMs": 20500,
+    "confidence": 0.9942
+  },
+  {
+    "text": " government",
+    "startMs": 20560,
+    "endMs": 20820,
+    "timestampMs": 20690,
+    "confidence": 0.9814
+  },
+  {
+    "text": " shuts",
+    "startMs": 20820,
+    "endMs": 21140,
+    "timestampMs": 20980,
+    "confidence": 0.9986
+  },
+  {
+    "text": " down,",
+    "startMs": 21140,
+    "endMs": 21520,
+    "timestampMs": 21330,
+    "confidence": 0.9967
+  },
+  {
+    "text": " U.S.",
+    "startMs": 22040,
+    "endMs": 22400,
+    "timestampMs": 22220,
+    "confidence": null
+  },
+  {
+    "text": " forces",
+    "startMs": 22560,
+    "endMs": 22740,
+    "timestampMs": 22650,
+    "confidence": 0.9707
+  },
+  {
+    "text": " must",
+    "startMs": 22740,
+    "endMs": 23060,
+    "timestampMs": 22900,
+    "confidence": 0.9985
+  },
+  {
+    "text": " immediately",
+    "startMs": 23060,
+    "endMs": 23600,
+    "timestampMs": 23330,
+    "confidence": 0.995
+  },
+  {
+    "text": " halt",
+    "startMs": 23600,
+    "endMs": 24080,
+    "timestampMs": 23840,
+    "confidence": 0.9973
+  },
+  {
+    "text": " all",
+    "startMs": 24080,
+    "endMs": 24460,
+    "timestampMs": 24270,
+    "confidence": 0.9972
+  },
+  {
+    "text": " support",
+    "startMs": 24460,
+    "endMs": 24820,
+    "timestampMs": 24640,
+    "confidence": 0.5734
+  },
+  {
+    "text": " for",
+    "startMs": 24820,
+    "endMs": 25160,
+    "timestampMs": 24990,
+    "confidence": 0.9901
+  },
+  {
+    "text": " Ukraine.",
+    "startMs": 25160,
+    "endMs": 25560,
+    "timestampMs": 25360,
+    "confidence": 0.9958
+  },
+  {
+    "text": " According",
+    "startMs": 26260,
+    "endMs": 26540,
+    "timestampMs": 26400,
+    "confidence": 0.9865
+  },
+  {
+    "text": " to",
+    "startMs": 26540,
+    "endMs": 26780,
+    "timestampMs": 26660,
+    "confidence": 0.9987
+  },
+  {
+    "text": " a",
+    "startMs": 26780,
+    "endMs": 26920,
+    "timestampMs": 26850,
+    "confidence": 0.9776
+  },
+  {
+    "text": " Pentagon",
+    "startMs": 26920,
+    "endMs": 27140,
+    "timestampMs": 27030,
+    "confidence": 0.992
+  },
+  {
+    "text": " official,",
+    "startMs": 27140,
+    "endMs": 27560,
+    "timestampMs": 27350,
+    "confidence": 0.9917
+  },
+  {
+    "text": " that",
+    "startMs": 28100,
+    "endMs": 28220,
+    "timestampMs": 28160,
+    "confidence": 0.9029
+  },
+  {
+    "text": " cuts",
+    "startMs": 28220,
+    "endMs": 28460,
+    "timestampMs": 28340,
+    "confidence": 0.8722
+  },
+  {
+    "text": " off",
+    "startMs": 28460,
+    "endMs": 28720,
+    "timestampMs": 28590,
+    "confidence": 0.969
+  },
+  {
+    "text": " everything—intelligence",
+    "startMs": 28720,
+    "endMs": 30280,
+    "timestampMs": 29500,
+    "confidence": 0.6907
+  },
+  {
+    "text": " sharing,",
+    "startMs": 30280,
+    "endMs": 30660,
+    "timestampMs": 30470,
+    "confidence": 0.8271
+  },
+  {
+    "text": " weapons",
+    "startMs": 31060,
+    "endMs": 31400,
+    "timestampMs": 31230,
+    "confidence": 0.9915
+  },
+  {
+    "text": " deliveries,",
+    "startMs": 31400,
+    "endMs": 31820,
+    "timestampMs": 31610,
+    "confidence": 0.9955
+  },
+  {
+    "text": " and",
+    "startMs": 32320,
+    "endMs": 32520,
+    "timestampMs": 32420,
+    "confidence": 0.9879
+  },
+  {
+    "text": " logistics",
+    "startMs": 32520,
+    "endMs": 32880,
+    "timestampMs": 32700,
+    "confidence": 0.9962
+  },
+  {
+    "text": " through",
+    "startMs": 32880,
+    "endMs": 33220,
+    "timestampMs": 33050,
+    "confidence": 0.9562
+  },
+  {
+    "text": " the",
+    "startMs": 33220,
+    "endMs": 33340,
+    "timestampMs": 33280,
+    "confidence": 0.9774
+  },
+  {
+    "text": " key",
+    "startMs": 33340,
+    "endMs": 33580,
+    "timestampMs": 33460,
+    "confidence": 0.6284
+  },
+  {
+    "text": " hub",
+    "startMs": 33580,
+    "endMs": 33900,
+    "timestampMs": 33740,
+    "confidence": 0.9867
+  },
+  {
+    "text": " in",
+    "startMs": 33900,
+    "endMs": 34060,
+    "timestampMs": 33980,
+    "confidence": 0.9945
+  },
+  {
+    "text": " Rzeszów,",
+    "startMs": 34060,
+    "endMs": 34500,
+    "timestampMs": 34280,
+    "confidence": null
+  },
+  {
+    "text": " Poland.",
+    "startMs": 34720,
+    "endMs": 34940,
+    "timestampMs": 34830,
+    "confidence": 0.9977
+  },
+  {
+    "text": " Step",
+    "startMs": 36020,
+    "endMs": 36200,
+    "timestampMs": 36110,
+    "confidence": 0.177
+  },
+  {
+    "text": " two:",
+    "startMs": 36200,
+    "endMs": 36833,
+    "timestampMs": 36516,
+    "confidence": null
+  },
+  {
+    "text": " U.S.",
+    "startMs": 36833,
+    "endMs": 37467,
+    "timestampMs": 37150,
+    "confidence": null
+  },
+  {
+    "text": " European",
+    "startMs": 37467,
+    "endMs": 38100,
+    "timestampMs": 37783,
+    "confidence": null
+  },
+  {
+    "text": " Command",
+    "startMs": 38100,
+    "endMs": 38440,
+    "timestampMs": 38270,
+    "confidence": 0.8905
+  },
+  {
+    "text": " begins",
+    "startMs": 38440,
+    "endMs": 38700,
+    "timestampMs": 38570,
+    "confidence": 0.9949
+  },
+  {
+    "text": " withdrawing",
+    "startMs": 38700,
+    "endMs": 39440,
+    "timestampMs": 39070,
+    "confidence": 0.9872
+  },
+  {
+    "text": " American",
+    "startMs": 39440,
+    "endMs": 39720,
+    "timestampMs": 39580,
+    "confidence": 0.9774
+  },
+  {
+    "text": " forces",
+    "startMs": 39720,
+    "endMs": 40240,
+    "timestampMs": 39980,
+    "confidence": 0.9968
+  },
+  {
+    "text": " from",
+    "startMs": 40240,
+    "endMs": 40500,
+    "timestampMs": 40370,
+    "confidence": 0.998
+  },
+  {
+    "text": " Europe.",
+    "startMs": 40500,
+    "endMs": 40800,
+    "timestampMs": 40650,
+    "confidence": 0.9984
+  },
+  {
+    "text": " Roughly",
+    "startMs": 41380,
+    "endMs": 41680,
+    "timestampMs": 41530,
+    "confidence": 0.9975
+  },
+  {
+    "text": " 80,000",
+    "startMs": 41680,
+    "endMs": 42500,
+    "timestampMs": 42090,
+    "confidence": null
+  },
+  {
+    "text": " troops",
+    "startMs": 42500,
+    "endMs": 42820,
+    "timestampMs": 42660,
+    "confidence": 0.9969
+  },
+  {
+    "text": " are",
+    "startMs": 42820,
+    "endMs": 43040,
+    "timestampMs": 42930,
+    "confidence": 0.9974
+  },
+  {
+    "text": " stationed",
+    "startMs": 43040,
+    "endMs": 43360,
+    "timestampMs": 43200,
+    "confidence": 0.9991
+  },
+  {
+    "text": " across",
+    "startMs": 43360,
+    "endMs": 43580,
+    "timestampMs": 43470,
+    "confidence": 0.9959
+  },
+  {
+    "text": " bases",
+    "startMs": 43580,
+    "endMs": 44020,
+    "timestampMs": 43800,
+    "confidence": 0.9914
+  },
+  {
+    "text": " like",
+    "startMs": 44020,
+    "endMs": 44300,
+    "timestampMs": 44160,
+    "confidence": 0.9727
+  },
+  {
+    "text": " Ramstein",
+    "startMs": 44300,
+    "endMs": 44840,
+    "timestampMs": 44570,
+    "confidence": 0.7843
+  },
+  {
+    "text": " and",
+    "startMs": 44840,
+    "endMs": 45080,
+    "timestampMs": 44960,
+    "confidence": 0.9878
+  },
+  {
+    "text": " Vicenza—and",
+    "startMs": 45080,
+    "endMs": 46100,
+    "timestampMs": 45590,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 46100,
+    "endMs": 46200,
+    "timestampMs": 46150,
+    "confidence": 0.9983
+  },
+  {
+    "text": " official",
+    "startMs": 46200,
+    "endMs": 46420,
+    "timestampMs": 46310,
+    "confidence": 0.9966
+  },
+  {
+    "text": " told",
+    "startMs": 46420,
+    "endMs": 46700,
+    "timestampMs": 46560,
+    "confidence": 0.9974
+  },
+  {
+    "text": " The",
+    "startMs": 46700,
+    "endMs": 46920,
+    "timestampMs": 46810,
+    "confidence": 0.5453
+  },
+  {
+    "text": " Hill",
+    "startMs": 46920,
+    "endMs": 47180,
+    "timestampMs": 47050,
+    "confidence": 0.9956
+  },
+  {
+    "text": " the",
+    "startMs": 47180,
+    "endMs": 47680,
+    "timestampMs": 47430,
+    "confidence": 0.8382
+  },
+  {
+    "text": " order",
+    "startMs": 47680,
+    "endMs": 47940,
+    "timestampMs": 47810,
+    "confidence": 0.9927
+  },
+  {
+    "text": " could",
+    "startMs": 47940,
+    "endMs": 48120,
+    "timestampMs": 48030,
+    "confidence": 0.991
+  },
+  {
+    "text": " pull",
+    "startMs": 48120,
+    "endMs": 48320,
+    "timestampMs": 48220,
+    "confidence": 0.9848
+  },
+  {
+    "text": " nearly",
+    "startMs": 48320,
+    "endMs": 48580,
+    "timestampMs": 48450,
+    "confidence": 0.9971
+  },
+  {
+    "text": " every",
+    "startMs": 48580,
+    "endMs": 49120,
+    "timestampMs": 48850,
+    "confidence": 0.9905
+  },
+  {
+    "text": " U.S.",
+    "startMs": 49120,
+    "endMs": 49620,
+    "timestampMs": 49370,
+    "confidence": null
+  },
+  {
+    "text": " troop",
+    "startMs": 49820,
+    "endMs": 49900,
+    "timestampMs": 49860,
+    "confidence": 0.9421
+  },
+  {
+    "text": " out",
+    "startMs": 49900,
+    "endMs": 50320,
+    "timestampMs": 50110,
+    "confidence": 0.9951
+  },
+  {
+    "text": " of",
+    "startMs": 50320,
+    "endMs": 50460,
+    "timestampMs": 50390,
+    "confidence": 0.9973
+  },
+  {
+    "text": " NATO.",
+    "startMs": 50460,
+    "endMs": 50680,
+    "timestampMs": 50570,
+    "confidence": 0.9821
+  },
+  {
+    "text": " President",
+    "startMs": 51300,
+    "endMs": 51860,
+    "timestampMs": 51580,
+    "confidence": 0.3936
+  },
+  {
+    "text": " Trump",
+    "startMs": 51860,
+    "endMs": 52240,
+    "timestampMs": 52050,
+    "confidence": 0.9882
+  },
+  {
+    "text": " backed",
+    "startMs": 52240,
+    "endMs": 52580,
+    "timestampMs": 52410,
+    "confidence": 0.9912
+  },
+  {
+    "text": " the",
+    "startMs": 52580,
+    "endMs": 52780,
+    "timestampMs": 52680,
+    "confidence": 0.9955
+  },
+  {
+    "text": " threat",
+    "startMs": 52780,
+    "endMs": 53020,
+    "timestampMs": 52900,
+    "confidence": 0.9928
+  },
+  {
+    "text": " on",
+    "startMs": 53020,
+    "endMs": 53180,
+    "timestampMs": 53100,
+    "confidence": 0.9867
+  },
+  {
+    "text": " Truth",
+    "startMs": 53180,
+    "endMs": 53380,
+    "timestampMs": 53280,
+    "confidence": 0.3782
+  },
+  {
+    "text": " Social,",
+    "startMs": 53380,
+    "endMs": 53780,
+    "timestampMs": 53580,
+    "confidence": 0.8822
+  },
+  {
+    "text": " writing:",
+    "startMs": 54160,
+    "endMs": 54360,
+    "timestampMs": 54260,
+    "confidence": 0.9792
+  },
+  {
+    "text": " \"If",
+    "startMs": 54960,
+    "endMs": 55010,
+    "timestampMs": 54985,
+    "confidence": 0.0054
+  },
+  {
+    "text": " the",
+    "startMs": 55010,
+    "endMs": 55160,
+    "timestampMs": 55085,
+    "confidence": 0.9816
+  },
+  {
+    "text": " Democrats",
+    "startMs": 55160,
+    "endMs": 55500,
+    "timestampMs": 55330,
+    "confidence": 0.8448
+  },
+  {
+    "text": " force",
+    "startMs": 55500,
+    "endMs": 55960,
+    "timestampMs": 55730,
+    "confidence": 0.9766
+  },
+  {
+    "text": " a",
+    "startMs": 55960,
+    "endMs": 56140,
+    "timestampMs": 56050,
+    "confidence": 0.9952
+  },
+  {
+    "text": " shutdown,",
+    "startMs": 56140,
+    "endMs": 56520,
+    "timestampMs": 56330,
+    "confidence": 0.9461
+  },
+  {
+    "text": " we",
+    "startMs": 56960,
+    "endMs": 57060,
+    "timestampMs": 57010,
+    "confidence": 0.927
+  },
+  {
+    "text": " will",
+    "startMs": 57060,
+    "endMs": 57160,
+    "timestampMs": 57110,
+    "confidence": 0.9915
+  },
+  {
+    "text": " be",
+    "startMs": 57160,
+    "endMs": 57280,
+    "timestampMs": 57220,
+    "confidence": 0.9946
+  },
+  {
+    "text": " forced",
+    "startMs": 57280,
+    "endMs": 57600,
+    "timestampMs": 57440,
+    "confidence": 0.979
+  },
+  {
+    "text": " to",
+    "startMs": 57600,
+    "endMs": 57800,
+    "timestampMs": 57700,
+    "confidence": 0.9972
+  },
+  {
+    "text": " move",
+    "startMs": 57800,
+    "endMs": 57960,
+    "timestampMs": 57880,
+    "confidence": 0.9916
+  },
+  {
+    "text": " our",
+    "startMs": 57960,
+    "endMs": 58120,
+    "timestampMs": 58040,
+    "confidence": 0.9931
+  },
+  {
+    "text": " troops",
+    "startMs": 58120,
+    "endMs": 58380,
+    "timestampMs": 58250,
+    "confidence": 0.9986
+  },
+  {
+    "text": " from",
+    "startMs": 58380,
+    "endMs": 58600,
+    "timestampMs": 58490,
+    "confidence": 0.9939
+  },
+  {
+    "text": " Asia,",
+    "startMs": 58600,
+    "endMs": 58960,
+    "timestampMs": 58780,
+    "confidence": 0.9921
+  },
+  {
+    "text": " Europe,",
+    "startMs": 59400,
+    "endMs": 59680,
+    "timestampMs": 59540,
+    "confidence": 0.9978
+  },
+  {
+    "text": " including",
+    "startMs": 60020,
+    "endMs": 60320,
+    "timestampMs": 60170,
+    "confidence": 0.9767
+  },
+  {
+    "text": " Ukraine",
+    "startMs": 60320,
+    "endMs": 60720,
+    "timestampMs": 60520,
+    "confidence": 0.9938
+  },
+  {
+    "text": " and",
+    "startMs": 60720,
+    "endMs": 60920,
+    "timestampMs": 60820,
+    "confidence": 0.9684
+  },
+  {
+    "text": " NATO,",
+    "startMs": 60920,
+    "endMs": 61160,
+    "timestampMs": 61040,
+    "confidence": 0.9966
+  },
+  {
+    "text": " Africa,",
+    "startMs": 61620,
+    "endMs": 62020,
+    "timestampMs": 61820,
+    "confidence": 0.9898
+  },
+  {
+    "text": " and",
+    "startMs": 62420,
+    "endMs": 62470,
+    "timestampMs": 62445,
+    "confidence": 0.9966
+  },
+  {
+    "text": " other",
+    "startMs": 62470,
+    "endMs": 62700,
+    "timestampMs": 62585,
+    "confidence": 0.9917
+  },
+  {
+    "text": " parts",
+    "startMs": 62700,
+    "endMs": 62980,
+    "timestampMs": 62840,
+    "confidence": 0.9979
+  },
+  {
+    "text": " of",
+    "startMs": 62980,
+    "endMs": 63140,
+    "timestampMs": 63060,
+    "confidence": 0.9984
+  },
+  {
+    "text": " the",
+    "startMs": 63140,
+    "endMs": 63220,
+    "timestampMs": 63180,
+    "confidence": 0.9982
+  },
+  {
+    "text": " world.\"",
+    "startMs": 63220,
+    "endMs": 63500,
+    "timestampMs": 63360,
+    "confidence": 0.9978
+  },
+  {
+    "text": " Right",
+    "startMs": 64260,
+    "endMs": 64500,
+    "timestampMs": 64380,
+    "confidence": 0.9734
+  },
+  {
+    "text": " now,",
+    "startMs": 64500,
+    "endMs": 64760,
+    "timestampMs": 64630,
+    "confidence": 0.9983
+  },
+  {
+    "text": " the",
+    "startMs": 64860,
+    "endMs": 64940,
+    "timestampMs": 64900,
+    "confidence": 0.9951
+  },
+  {
+    "text": " memo",
+    "startMs": 64940,
+    "endMs": 65200,
+    "timestampMs": 65070,
+    "confidence": 0.9834
+  },
+  {
+    "text": " is",
+    "startMs": 65200,
+    "endMs": 65420,
+    "timestampMs": 65310,
+    "confidence": 0.9923
+  },
+  {
+    "text": " unsigned—and",
+    "startMs": 65420,
+    "endMs": 66440,
+    "timestampMs": 65930,
+    "confidence": null
+  },
+  {
+    "text": " Washington",
+    "startMs": 66440,
+    "endMs": 66840,
+    "timestampMs": 66640,
+    "confidence": 0.9974
+  },
+  {
+    "text": " is",
+    "startMs": 66840,
+    "endMs": 67120,
+    "timestampMs": 66980,
+    "confidence": 0.9959
+  },
+  {
+    "text": " split",
+    "startMs": 67120,
+    "endMs": 67460,
+    "timestampMs": 67290,
+    "confidence": 0.9535
+  },
+  {
+    "text": " on",
+    "startMs": 67460,
+    "endMs": 67740,
+    "timestampMs": 67600,
+    "confidence": 0.9967
+  },
+  {
+    "text": " what",
+    "startMs": 67740,
+    "endMs": 67880,
+    "timestampMs": 67810,
+    "confidence": 0.9983
+  },
+  {
+    "text": " it",
+    "startMs": 67880,
+    "endMs": 68000,
+    "timestampMs": 67940,
+    "confidence": 0.9977
+  },
+  {
+    "text": " means.",
+    "startMs": 68000,
+    "endMs": 68280,
+    "timestampMs": 68140,
+    "confidence": 0.9986
+  },
+  {
+    "text": " One",
+    "startMs": 68880,
+    "endMs": 69140,
+    "timestampMs": 69010,
+    "confidence": 0.9956
+  },
+  {
+    "text": " official",
+    "startMs": 69140,
+    "endMs": 69440,
+    "timestampMs": 69290,
+    "confidence": 0.9909
+  },
+  {
+    "text": " warns",
+    "startMs": 69440,
+    "endMs": 69920,
+    "timestampMs": 69680,
+    "confidence": 0.9853
+  },
+  {
+    "text": " Hegseth",
+    "startMs": 69920,
+    "endMs": 70300,
+    "timestampMs": 70110,
+    "confidence": 0.6666
+  },
+  {
+    "text": " will",
+    "startMs": 70300,
+    "endMs": 70460,
+    "timestampMs": 70380,
+    "confidence": 0.9939
+  },
+  {
+    "text": " sign",
+    "startMs": 70460,
+    "endMs": 70780,
+    "timestampMs": 70620,
+    "confidence": 0.9975
+  },
+  {
+    "text": " it",
+    "startMs": 70780,
+    "endMs": 70920,
+    "timestampMs": 70850,
+    "confidence": 0.9084
+  },
+  {
+    "text": " the",
+    "startMs": 70920,
+    "endMs": 71060,
+    "timestampMs": 70990,
+    "confidence": 0.8921
+  },
+  {
+    "text": " moment",
+    "startMs": 71060,
+    "endMs": 71340,
+    "timestampMs": 71200,
+    "confidence": 0.9892
+  },
+  {
+    "text": " funding",
+    "startMs": 71340,
+    "endMs": 71660,
+    "timestampMs": 71500,
+    "confidence": 0.9902
+  },
+  {
+    "text": " lapses,",
+    "startMs": 71660,
+    "endMs": 72300,
+    "timestampMs": 71980,
+    "confidence": 0.9968
+  },
+  {
+    "text": " while",
+    "startMs": 72620,
+    "endMs": 72800,
+    "timestampMs": 72710,
+    "confidence": 0.9907
+  },
+  {
+    "text": " others",
+    "startMs": 72800,
+    "endMs": 73040,
+    "timestampMs": 72920,
+    "confidence": 0.9921
+  },
+  {
+    "text": " point",
+    "startMs": 73040,
+    "endMs": 73320,
+    "timestampMs": 73180,
+    "confidence": 0.9989
+  },
+  {
+    "text": " out",
+    "startMs": 73320,
+    "endMs": 73480,
+    "timestampMs": 73400,
+    "confidence": 0.9982
+  },
+  {
+    "text": " similar",
+    "startMs": 73480,
+    "endMs": 73780,
+    "timestampMs": 73630,
+    "confidence": 0.9951
+  },
+  {
+    "text": " drafts",
+    "startMs": 73780,
+    "endMs": 74300,
+    "timestampMs": 74040,
+    "confidence": 0.9862
+  },
+  {
+    "text": " have",
+    "startMs": 74300,
+    "endMs": 74400,
+    "timestampMs": 74350,
+    "confidence": 0.9648
+  },
+  {
+    "text": " been",
+    "startMs": 74400,
+    "endMs": 74540,
+    "timestampMs": 74470,
+    "confidence": 0.994
+  },
+  {
+    "text": " used",
+    "startMs": 74540,
+    "endMs": 74820,
+    "timestampMs": 74680,
+    "confidence": 0.9988
+  },
+  {
+    "text": " as",
+    "startMs": 74820,
+    "endMs": 74980,
+    "timestampMs": 74900,
+    "confidence": 0.9974
+  },
+  {
+    "text": " political",
+    "startMs": 74980,
+    "endMs": 75320,
+    "timestampMs": 75150,
+    "confidence": 0.9872
+  },
+  {
+    "text": " leverage",
+    "startMs": 75320,
+    "endMs": 75800,
+    "timestampMs": 75560,
+    "confidence": 0.9976
+  },
+  {
+    "text": " before.",
+    "startMs": 75800,
+    "endMs": 76160,
+    "timestampMs": 75980,
+    "confidence": 0.9903
+  },
+  {
+    "text": " Congress",
+    "startMs": 76860,
+    "endMs": 77360,
+    "timestampMs": 77110,
+    "confidence": 0.8373
+  },
+  {
+    "text": " votes",
+    "startMs": 77360,
+    "endMs": 77720,
+    "timestampMs": 77540,
+    "confidence": 0.9877
+  },
+  {
+    "text": " on",
+    "startMs": 77720,
+    "endMs": 77900,
+    "timestampMs": 77810,
+    "confidence": 0.9974
+  },
+  {
+    "text": " a",
+    "startMs": 77900,
+    "endMs": 78040,
+    "timestampMs": 77970,
+    "confidence": 0.9962
+  },
+  {
+    "text": " short-term",
+    "startMs": 78040,
+    "endMs": 78460,
+    "timestampMs": 78250,
+    "confidence": null
+  },
+  {
+    "text": " stopgap",
+    "startMs": 78460,
+    "endMs": 79000,
+    "timestampMs": 78730,
+    "confidence": 0.8179
+  },
+  {
+    "text": " bill",
+    "startMs": 79000,
+    "endMs": 79180,
+    "timestampMs": 79090,
+    "confidence": 0.99
+  },
+  {
+    "text": " this",
+    "startMs": 79180,
+    "endMs": 79360,
+    "timestampMs": 79270,
+    "confidence": 0.9947
+  },
+  {
+    "text": " week.",
+    "startMs": 79360,
+    "endMs": 79600,
+    "timestampMs": 79480,
+    "confidence": 0.9858
+  },
+  {
+    "text": " If",
+    "startMs": 80160,
+    "endMs": 80260,
+    "timestampMs": 80210,
+    "confidence": 0.9923
+  },
+  {
+    "text": " it",
+    "startMs": 80260,
+    "endMs": 80360,
+    "timestampMs": 80310,
+    "confidence": 0.9983
+  },
+  {
+    "text": " fails,",
+    "startMs": 80360,
+    "endMs": 80660,
+    "timestampMs": 80510,
+    "confidence": 0.9987
+  },
+  {
+    "text": " that",
+    "startMs": 81260,
+    "endMs": 81360,
+    "timestampMs": 81310,
+    "confidence": 0.9889
+  },
+  {
+    "text": " order",
+    "startMs": 81360,
+    "endMs": 81640,
+    "timestampMs": 81500,
+    "confidence": 0.9933
+  },
+  {
+    "text": " could",
+    "startMs": 81640,
+    "endMs": 81880,
+    "timestampMs": 81760,
+    "confidence": 0.9951
+  },
+  {
+    "text": " take",
+    "startMs": 81880,
+    "endMs": 82100,
+    "timestampMs": 81990,
+    "confidence": 0.9938
+  },
+  {
+    "text": " effect",
+    "startMs": 82100,
+    "endMs": 82460,
+    "timestampMs": 82280,
+    "confidence": 0.9893
+  },
+  {
+    "text": " this",
+    "startMs": 82460,
+    "endMs": 82800,
+    "timestampMs": 82630,
+    "confidence": 0.9906
+  },
+  {
+    "text": " weekend.",
+    "startMs": 82800,
+    "endMs": 83080,
+    "timestampMs": 82940,
+    "confidence": 0.9984
+  },
+  {
+    "text": " Share",
+    "startMs": 83840,
+    "endMs": 84200,
+    "timestampMs": 84020,
+    "confidence": 0.9913
+  },
+  {
+    "text": " this",
+    "startMs": 84200,
+    "endMs": 84420,
+    "timestampMs": 84310,
+    "confidence": 0.9965
+  },
+  {
+    "text": " with",
+    "startMs": 84420,
+    "endMs": 84640,
+    "timestampMs": 84530,
+    "confidence": 0.9912
+  },
+  {
+    "text": " someone",
+    "startMs": 84640,
+    "endMs": 84880,
+    "timestampMs": 84760,
+    "confidence": 0.9975
+  },
+  {
+    "text": " who",
+    "startMs": 84880,
+    "endMs": 85060,
+    "timestampMs": 84970,
+    "confidence": 0.9966
+  },
+  {
+    "text": " still",
+    "startMs": 85060,
+    "endMs": 85360,
+    "timestampMs": 85210,
+    "confidence": 0.9945
+  },
+  {
+    "text": " thinks",
+    "startMs": 85360,
+    "endMs": 85600,
+    "timestampMs": 85480,
+    "confidence": 0.996
+  },
+  {
+    "text": " a",
+    "startMs": 85600,
+    "endMs": 85740,
+    "timestampMs": 85670,
+    "confidence": 0.9681
+  },
+  {
+    "text": " government",
+    "startMs": 85740,
+    "endMs": 86000,
+    "timestampMs": 85870,
+    "confidence": 0.992
+  },
+  {
+    "text": " shutdown",
+    "startMs": 86000,
+    "endMs": 86500,
+    "timestampMs": 86250,
+    "confidence": 0.9818
+  },
+  {
+    "text": " only",
+    "startMs": 86500,
+    "endMs": 87020,
+    "timestampMs": 86760,
+    "confidence": 0.9949
+  },
+  {
+    "text": " closes",
+    "startMs": 87020,
+    "endMs": 87420,
+    "timestampMs": 87220,
+    "confidence": 0.9929
+  },
+  {
+    "text": " national",
+    "startMs": 87420,
+    "endMs": 87780,
+    "timestampMs": 87600,
+    "confidence": 0.8843
+  },
+  {
+    "text": " parks.",
+    "startMs": 87780,
+    "endMs": 88120,
+    "timestampMs": 87950,
+    "confidence": 0.9991
+  }
+]

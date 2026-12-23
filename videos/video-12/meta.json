@@ -1,0 +1,9 @@
+{
+  "videoId": "video-12",
+  "sourceAudio": "videos/video-12/audio/speech.wav",
+  "publicAudio": "videos/video-12/voiceover.wav",
+  "durationInSeconds": 97.82,
+  "durationInFrames": 2950,
+  "fps": 30,
+  "wordCount": 235
+}

@@ -1,0 +1,621 @@
+================================================================================
+VIDEO-4 MASTER PRODUCTION BLUEPRINT (4K VERTICAL DOCUMENTARY REEL)
+Topic: Why Indian Real Estate Prices Keep Rising Despite 6.30 Lakh Unsold Flats
+Target System: Antigravity + Remotion (2160x3840, 30fps, 9:16, Pure Black Theme)
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION 1: COMPLETE SCRIPT (SINGLE PARAGRAPH — SARVAM AI PLAYGROUND READY)
+--------------------------------------------------------------------------------
+
+भारत में 6 लाख 30 हज़ार से ज़्यादा घर खाली पड़े हैं। फिर भी फ्लैट्स के दाम गिरने के बजाय लगातार बढ़ क्यों रहे हैं? इसके पीछे 4 बेहद अजीब कारण हैं। पहले यह समझते हैं कि मार्केट में हो क्या रहा है। 2025 के अंत में देश के बड़े शहरों में 5 लाख 76 हज़ार घर खाली थे। 2026 की शुरुआत में यह आंकड़ा 6 लाख के पार चला गया। और सितंबर 2026 तक यह 12 प्रतिशत बढ़कर 6 लाख 30 हज़ार पहुँच गया। अब देखते हैं कि इसी दौरान कीमतों का क्या हाल रहा। 2023 में फ्लैट्स का एवरेज रेट 6,800 रुपये प्रति स्क्वायर फीट था। 2024 में यह 23 प्रतिशत बढ़कर 8,390 रुपये हो गया। 2025 में 9,105 रुपये, और 2026 में 9,714 रुपये पहुँच गया। मतलब सिर्फ 3 साल में कीमतें 43 प्रतिशत उछल गईं। पहली बड़ी वजह यह है कि सस्ते घर मार्केट से गायब हो गए हैं। बेंगलुरु में 2026 में 62 प्रतिशत बिक्री डेढ़ करोड़ से महंगे फ्लैट्स की हुई। 40 लाख से सस्ते घर तो नए लॉन्च ही नहीं हुए। जहाँ लक्ज़री फ्लैट 11 महीने में बिक रहे हैं, वहीं सस्ते घर बिकने में 5 साल लग रहे हैं। दूसरी वजह है बिल्डर्स के छुपे हुए डिस्काउंट। आईटी लेऑफ्स और धीमी सैलरी ग्रोथ के बावजूद बिल्डर्स अपना रेट कार्ड नहीं घटाते। वे चुपचाप स्टैम्प ड्यूटी छूट और आसान पेमेंट प्लान दे देते हैं। ताकि कागज़ पर दाम हमेशा ऊंचे ही दिखें। तीसरा बड़ा कारण है बिल्डर्स की कंट्रोल्ड सप्लाई। पहले छोटे बिल्डर्स कर्ज़ में डूबे होते थे, इसलिए घर बेचने के लिए उन्हें मजबूरी में डिस्काउंट देना पड़ता था। लेकिन आज बड़े और लिस्टेड बिल्डर्स के पास मजबूत कैश है, इसलिए वे बिल्कुल पैनिक नहीं करते। वे पूरा प्रोजेक्ट एक साथ नहीं, बल्कि एक एक टावर करके लॉन्च करते हैं। और हर नए टावर के साथ रेट और बढ़ा देते हैं। और चौथी वजह है कमज़ोर होता रुपया। 2026 में रुपया करीब 5.7 प्रतिशत गिरकर 95 के पार चला गया है। अगर किसी फ्लैट का दाम रुपये में 5 प्रतिशत बढ़ भी जाए, तो डॉलर में वह एनआरआई के लिए उल्टा सस्ता हो जाता है। इसी वजह से ऊंची ब्याज दरों की परवाह किए बिना अमीर और एनआरआई खरीदार लक्ज़री फ्लैट्स हाथों हाथ उठा रहे हैं। कड़वा सच यह है कि भारत का रियल एस्टेट अब आम सैलरीड क्लास के हाथ से निकलता जा रहा है। अब एक सीधा सवाल, इन आसमान छूते दामों पर क्या आप भारी ईएमआई देकर फ्लैट खरीदेंगे, या किराए पर रहकर अपना पैसा इन्वेस्ट करेंगे? कमेंट में अपनी राय ज़रूर लिखो, और ऐसे ही डेटा बैक्ड अपडेट्स के लिए अभी फॉलो कर लो।
+
+
+--------------------------------------------------------------------------------
+SECTION 2: SCENE-BY-SCENE SCRIPT SEGREGATION
+--------------------------------------------------------------------------------
+*Note for Antigravity: Automatically detect and sync exact scene start/end
+frames and beat durations directly from Whisper word-level timestamps of the
+1.0x native voiceover in `videos/video-4/audio/`. Never stretch or pad audio.*
+
+[Scene 1 | Hook]
+भारत में 6 लाख 30 हज़ार से ज़्यादा घर खाली पड़े हैं।
+फिर भी फ्लैट्स के दाम गिरने के बजाय लगातार बढ़ क्यों रहे हैं?
+इसके पीछे 4 बेहद अजीब कारण हैं।
+
+[Scene 2 | Timeline 1 — Unsold Flats]
+पहले यह समझते हैं कि मार्केट में हो क्या रहा है।
+2025 के अंत में देश के बड़े शहरों में 5 लाख 76 हज़ार घर खाली थे।
+2026 की शुरुआत में यह आंकड़ा 6 लाख के पार चला गया।
+और सितंबर 2026 तक यह 12 प्रतिशत बढ़कर 6 लाख 30 हज़ार पहुँच गया।
+
+[Scene 3 | Timeline 2 — Flat Prices]
+अब देखते हैं कि इसी दौरान कीमतों का क्या हाल रहा।
+2023 में फ्लैट्स का एवरेज रेट 6,800 रुपये प्रति स्क्वायर फीट था।
+2024 में यह 23 प्रतिशत बढ़कर 8,390 रुपये हो गया।
+2025 में 9,105 रुपये, और 2026 में 9,714 रुपये पहुँच गया।
+मतलब सिर्फ 3 साल में कीमतें 43 प्रतिशत उछल गईं।
+
+[Scene 4 | Reason 1 — Luxury Takeover]
+पहली बड़ी वजह यह है कि सस्ते घर मार्केट से गायब हो गए हैं।
+बेंगलुरु में 2026 में 62 प्रतिशत बिक्री डेढ़ करोड़ से महंगे फ्लैट्स की हुई।
+40 लाख से सस्ते घर तो नए लॉन्च ही नहीं हुए।
+जहाँ लक्ज़री फ्लैट 11 महीने में बिक रहे हैं, वहीं सस्ते घर बिकने में 5 साल लग रहे हैं।
+
+[Scene 5 | Reason 2 — Layoffs & Hidden Discounts]
+दूसरी वजह है बिल्डर्स के छुपे हुए डिस्काउंट।
+IT लेऑफ्स और धीमी सैलरी ग्रोथ के बावजूद बिल्डर्स अपना रेट कार्ड नहीं घटाते।
+वे चुपचाप स्टैम्प ड्यूटी छूट और आसान पेमेंट प्लान दे देते हैं।
+ताकि कागज़ पर दाम हमेशा ऊंचे ही दिखें।
+
+[Scene 6 | Reason 3 — Cash-Rich Builders & Phased Towers]
+तीसरा बड़ा कारण है बिल्डर्स की कंट्रोल्ड सप्लाई।
+पहले छोटे बिल्डर्स कर्ज़ में डूबे होते थे, इसलिए घर बेचने के लिए उन्हें मजबूरी में डिस्काउंट देना पड़ता था।
+लेकिन आज बड़े और लिस्टेड बिल्डर्स के पास मजबूत कैश है, इसलिए वे बिल्कुल पैनिक नहीं करते।
+वे पूरा प्रोजेक्ट एक साथ नहीं, बल्कि एक-एक टावर करके लॉन्च करते हैं।
+और हर नए टावर के साथ रेट और बढ़ा देते हैं।
+
+[Scene 7 | Reason 4 — Weak Rupee & NRI Cheat Code]
+और चौथी वजह है कमज़ोर होता रुपया।
+2026 में रुपया करीब 5.7 प्रतिशत गिरकर 95 के पार चला गया है।
+अगर किसी फ्लैट का दाम रुपये में 5 प्रतिशत बढ़ भी जाए, तो डॉलर में वह एनआरआई के लिए उल्टा सस्ता हो जाता है।
+इसी वजह से ऊंची ब्याज दरों की परवाह किए बिना अमीर और एनआरआई खरीदार लक्ज़री फ्लैट्स हाथों-हाथ उठा रहे हैं।
+
+[Scene 8 | Closing Hook & Comment Question]
+कड़वा सच यह है कि भारत का रियल एस्टेट अब आम सैलरीड क्लास के हाथ से निकलता जा रहा है।
+अब एक सीधा सवाल—इन आसमान छूते दामों पर क्या आप भारी ईएमआई देकर फ्लैट खरीदेंगे, या किराए पर रहकर अपना पैसा इन्वेस्ट करेंगे?
+कमेंट में अपनी राय ज़रूर लिखो, और ऐसे ही डेटा-बैक्ड अपडेट्स के लिए अभी फॉलो कर लो।
+
+
+--------------------------------------------------------------------------------
+SECTION 3: GLOBAL PRODUCTION, COLOR DESIGN SYSTEM & ANTIGRAVITY DIRECTIVE
+--------------------------------------------------------------------------------
+
+1. AUTONOMOUS SETUP (MANDATORY BEFORE BUILDING):
+   Before designing or coding any scene, audit your environment and autonomously
+   install any missing npm/Python packages, Remotion plugins, charting/mapping
+   libraries (e.g., D3, TopoJSON, Three/SVG motion helpers), AI image-generation
+   tools, high-res SFX packs, or agent skills needed to achieve documentary-grade
+   4K visual quality.
+
+2. CREATIVE FREEDOM & IMPROVISATION:
+   Treat every scene brief below as a strong creative direction and blueprint,
+   NOT a rigid mechanical cage. While keeping the core 3-zone hierarchy
+   (Zone 1: Subtitles, Zone 2: Hero Visuals, Zone 3: News Clipping + Expressive
+   Stick Figure in Scenes 2–8), you are encouraged to use full-bleed dark
+   cinematography, depth-of-field layering, negative space, and improvise on the
+   fly with your own filmography, UI micro-interactions, and pacing instincts.
+
+3. MULTI-ACCENT COLOR DESIGN SYSTEM (PURE BLACK BASE — NEVER MONO-COLORED):
+   Always anchor the canvas on Pure Black (`#000000`) with frosted dark glass
+   surfaces (`#0B0E14` / `rgba(15, 18, 28, 0.78)` + `1px solid rgba(255,255,255,0.12)`).
+   Avoid monochromatic monotony by assigning deliberate, high-contrast semantic
+   accent palettes across scenes:
+   - Unsold Supply / Alert / Middle-Class Squeeze: Electric Crimson (`#FF3B30`) & Coral (`#FB7185`)
+   - Price Surge / Growth / Positive Momentum:     Emerald Mint (`#10B981`) & Neon Lime (`#34D399`)
+   - Luxury / Wealth / Builder Cash Power:         Champagne Gold (`#F59E0B`) & Warm Amber (`#FBBF24`)
+   - Tech / IT Layoffs / Search / Bengaluru Data:  Cyber Cyan (`#06B6D4`) & Electric Blue (`#3B82F6`)
+   - Currency / Global NRI / Macro Flow:           Royal Violet (`#8B5CF6`) & Teal (`#14B8A6`)
+   - Typography:                                   Pure White (`#FFFFFF`) primary, Cool Silver (`#9CA3AF`) secondary, Muted Slate (`#4B5563`) inactive captions.
+
+4. UNIVERSAL LAYOUT, ALIGNMENT & SAFE ZONES (4K: 2160x3840, 30fps):
+   - Zero Tilted Elements: Every card, news clipping, map container, and chart
+     must remain strictly straight (`rotate(0deg)`).
+   - Safe Margins: Keep top subtitles cleanly below the mobile status bar
+     (`~240px+`), keep right-side icons unobstructed (`~180px` right padding for
+     interactive elements), and keep Zone 3 strictly above the `560px` bottom
+     Reels/Shorts UI safe zone. Let full-bleed background images run edge-to-edge
+     with natural black top/bottom vignettes.
+   - Motion Physics: Snappy editorial springs (`damping: 14, stiffness: 160, mass: 0.8`).
+     Every 2.5–3.5 seconds, trigger a motivated visual shift—zero dead frames.
+   - Audio Bed & SFX: Run a subtle dark documentary ambient pulse (`-24dB`) across
+     the entire video and layer scene-specific SFX (`-15dB` to `-18dB`) on every
+     card entrance, graph spike, map ping, highlight sweep, and transition.
+
+
+================================================================================
+SECTION 4: IN-DEPTH CINEMATIC SCENE DESIGNS (SCENES 1 TO 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+SCENE 1: THE PARADOX HOOK (CINEMATIC COLD OPEN)
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Electric Crimson (`#FF3B30`) +
+                     Emerald-Gold (`#10B981` -> `#F59E0B`)
+Zone Layout Note:    Full-bleed cinematic framing. INTRO EXCEPTION: NO news
+                     clipping and NO stick figure in Zone 3.
+
+[AI Image Generation Plan — 3 Cohesive Stills in `public/images/scene1/`]
+1. `s1-01-ghost-towers.png`:
+   Low-angle cinematic drone shot of massive modern Indian high-rise residential
+   towers (Mumbai/Bengaluru/NCR skyline) at late twilight. 90% of windows are
+   pitch black and empty; only a tiny handful glow faintly. Deep obsidian upper
+   sky (clean negative space for subtitles), cool steel-blue shadows, fine 35mm
+   cinema film grain.
+2. `s1-02-luxury-facade.png`:
+   Dramatic upward-angled 85mm architectural shot of a sleek, ultra-luxury Indian
+   glass-and-dark-stone tower lit with warm champagne-gold architectural lights
+   against a pitch-black night sky. Crisp reflections, shallow depth of field.
+3. `s1-03-empty-balcony-bokeh.png`:
+   View from inside a dark, completely empty luxury apartment looking out through
+   floor-to-ceiling glass at softly blurred, golden-and-cyan Indian city bokeh.
+   Designed for depth-of-field layering behind foreground UI cards.
+
+[Zone 1 — Subtitles]
+- Crisp Hinglish word-by-word captions floating in upper negative space.
+- Accent keywords: `6 lakh 30 hazaar` (Crimson `#FF3B30`), `badh kyu rahe hain?`
+  (Champagne Gold `#F59E0B`), `4 behad ajeeb` (Pure White glow).
+
+[Zone 2 — Hero Cinematography & Motion Graphics]
+- Beat 1 ("6 lakh 30 hazaar se zyada ghar khaali pade hain"):
+  Open full-bleed on `s1-01-ghost-towers.png` with slow ominous push-in
+  (`scale: 1.0 -> 1.07`). Overlay subtle vector masks over lit windows that
+  flicker and click OFF as "khaali pade hain" hits. Roll up an oversized editorial
+  counter locking onto `6,30,000+` with a crimson status pill (`UNSOLD HOMES • TOP 7 CITIES`).
+- Transition (Beat 1 -> 2): 6–8 frame upward whip-pan / vertical light-sweep
+  match-cut tilting straight onto the gleaming luxury facade.
+- Beat 2 ("Phir bhi flats ke daam girne ke bajay lagaatar badh kyu rahe hain?"):
+  Reveal `s1-02-luxury-facade.png` with a smooth upward crane drift. Slice a
+  luminous emerald-to-gold vector price curve diagonally upward across the dark
+  towers, complete with glowing leading dot and pulsing `PRICES RISING ↑` beacon.
+- Transition (Beat 2 -> 3): Rack-focus blur + subtle zoom-out cut into
+  `s1-03-empty-balcony-bokeh.png`.
+- Beat 3 ("Iske peeche 4 behad ajeeb kaaran hain"):
+  Spring-animate 4 frosted dark-glass dossier cards (`01`, `02`, `03`, `04`) in a
+  balanced 2x2 architectural grid—each accented with its future reason's color
+  edge glow (Gold, Cyan, Amber, Violet) and subtle shimmer/lock icons to open a
+  curiosity loop.
+
+[Zone 3 — Bottom Minimal Telemetry (No News Clipping / No Stick Figure)]
+- Subtle dark telemetry bar (`INDIA REAL ESTATE PARADOX`) morphing on Beat 3 into
+  a glowing centered pill: `4 REASONS DECODED →`.
+
+[Sound Design (SFX)]
+- Electrical `lights-off relay clicks` + deep `sub-bass thud` on `6,30,000+`.
+- Upward `cinematic whoosh/riser` into Beat 2 + subtle `ascending telemetry chime`.
+- Soft `focus-blur swoosh` + 4 tight rhythmic `glass ticks` as cards `01–04` land.
+
+[Continuity Handoff -> Scene 2]
+- 6–8 frame kinetic zoom-push diving straight into the dark architectural grid
+  with directional motion blur + punchy `transition whoosh`, landing seamlessly
+  into Scene 2's macro view.
+
+
+--------------------------------------------------------------------------------
+SCENE 2: TIMELINE 1 — UNSOLD FLATS PILING UP (2025 -> 2026)
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Cool Slate (`#64748B`) ->
+                     Warning Amber (`#F59E0B`) -> Electric Crimson (`#FF3B30`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene2/`]
+1. `s2-01-metro-cranes.png`:
+   Moody blue-hour aerial shot of dense Indian metro residential construction—
+   towering cranes silhouetted against a pitch-black upper sky, surrounded by
+   newly finished, mostly dark high-rise blocks with faint distant city haze.
+2. `s2-02-empty-corridor.png`:
+   Symmetrical one-point perspective shot looking down a sleek, dimly lit,
+   completely empty modern apartment corridor with rows of identical closed doors
+   receding into shadow, cool steel-blue light, and a faint red exit glow.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `5 lakh 76 hazaar` (White), `6 lakh ke paar`
+  (Amber `#F59E0B`), and `12 pratishat` / `6 lakh 30 hazaar` (Crimson `#FF3B30`).
+
+[Zone 2 — Hero Architectural Timeline]
+- Beat 1 ("Pehle yeh samajhte hain ki market mein ho kya raha hai"):
+  Emerge from Scene 1's push-in onto `s2-01-metro-cranes.png` with slow drift and
+  a sleek eyebrow badge (`TIMELINE 01 • UNSOLD INVENTORY`).
+- Beat 2 ("2025 ke ant mein... 5 lakh 76 hazaar ghar khaali the"):
+  Softly darken the background behind an oversized architectural timeline. Draw
+  the horizontal baseline left-to-right and spring up Bar 1: `Q4 2025` ->
+  `5.76 LAKH` (cool slate-blue glass bar with rolling counter).
+- Transition (Beat 2 -> 3): Horizontal glide along the timeline axis + 6-frame
+  dark luminance cross-wipe shifting background from `s2-01-metro-cranes.png` to
+  `s2-02-empty-corridor.png`.
+- Beat 3 ("2026 ki shuruat mein yeh aankda 6 lakh ke paar chala gaya"):
+  Draw a glowing dashed horizontal `6.00 LAKH MARK` threshold line. Bar 2 surges
+  past it (`Q1 2026` -> `6.00 LAKH+`), shifting glow to warning Amber (`#F59E0B`)
+  with a micro shockwave ring where it crosses the threshold.
+- Beat 4 ("Aur September 2026 tak yeh 12 pratishat badhkar 6 lakh 30 hazaar..."):
+  Bar 3 rises tallest in glowing Electric Crimson (`SEP 2026` -> `6.30 LAKH`)
+  crowned with a sharp `+12% YoY ↑` badge and subtle camera punch-in (`1.0 -> 1.03`).
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`, strictly straight `rotate(0deg)`):
+  Large, realistic *Mint / ET Realty* style screenshot with masthead, date stamp,
+  tiny right-side tower thumbnail, and crisp headline:
+  **"Unsold Housing Stock Across Top 7 Cities Jumps 12% YoY to 6.30 Lakh Units"**.
+  On Beat 4, sweep an animated amber/crimson highlighter bar left-to-right across
+  `Jumps 12% YoY to 6.30 Lakh Units`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Enters neatly beside the card holding a small glowing clipboard,
+    nodding thoughtfully.
+  - Beat 3: Lowers clipboard, leans forward with widening eyes as `6.00L` breaks.
+  - Beat 4: Points sharply at the freshly highlighted headline with a shocked
+    expression and tiny animated sweat drop.
+
+[Sound Design (SFX)]
+- `Grid-scan hum` on Beat 1; `digital rising ticks` + soft `card slide whoosh`
+  on Beat 2; `warning threshold ping` on Beat 3; deep `sub-bass thud` + realistic
+  `marker brush-swipe` on Beat 4.
+
+[Continuity Handoff -> Scene 3]
+- Keep the horizontal timeline baseline visually anchored: execute a crisp
+  6-frame horizontal whip-pan (`directional whoosh`) wiping the crimson bars left
+  so Scene 3's emerald price curve grows directly out of the same axis.
+
+
+--------------------------------------------------------------------------------
+SCENE 3: TIMELINE 2 — FLAT PRICES SURGING +43% IN 3 YEARS (2023 -> 2026)
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Emerald Mint (`#10B981`) +
+                     Champagne Gold (`#F59E0B`) + Cyber Cyan (`#06B6D4`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene3/`]
+1. `s3-01-night-skyline-gold.png`:
+   Cinematic wide shot of a modern Indian metropolitan skyline (Gurugram/Bengaluru
+   glass towers) at night with warm emerald-and-gold reflections across glass
+   facades, dark sky above for clean typography, moody depth of field.
+2. `s3-02-real-estate-blueprint.png`:
+   Macro close-up of a sleek dark-mode architectural floorplan illuminated by a
+   warm golden desk lamp and faint cyan holographic measurement lines—ultra-clean
+   editorial texture for the `+43%` climax backdrop.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `6,800` (Cool Silver), `23 pratishat` / `8,390`
+  (Emerald `#10B981`), `9,714` (Gold `#F59E0B`), and `43 pratishat` (Glowing Emerald-Gold).
+
+[Zone 2 — Hero Price Curve + Interactive India Metro Map Overlay]
+- Beat 1 ("Ab dekhte hain ki isi dauran keematon ka kya haal raha"):
+  Whip-pan lands on `s3-01-night-skyline-gold.png` (dimmed softly) with the
+  inherited timeline axis transforming into a glowing Emerald-Gold price canvas
+  (`TIMELINE 02 • AVG. PRICE PER SQ.FT`).
+- Beat 2 ("2023 mein ₹6,800... 2024 mein 23% badhkar ₹8,390"):
+  Plot glowing node `2023: ₹6,800`, then shoot a steep luminous Emerald curve
+  upward to `2024: ₹8,390` with a popping `+23%` callout pill.
+- Beat 3 ("2025 mein ₹9,105, aur 2026 mein ₹9,714 pahunch gaya"):
+  Extend the curve seamlessly through `2025: ₹9,105` up to a glowing Gold summit
+  at `2026: ₹9,714/sq.ft`.
+- Beat 4 ("Matlab sirf 3 saal mein keematein 43 pratishat uchhal gayin"):
+  Subtle cross-fade of background to `s3-02-real-estate-blueprint.png`. Slide the
+  price curve slightly left/up to reveal a sleek, dark-mode **Vector Map of India**
+  on the right/center-right with glowing Cyan & Gold radar pings pulsing across
+  major metros (Delhi-NCR, Mumbai, Bengaluru, Hyderabad) while an oversized
+  hero stamp locks in: **`+43% IN 3 YEARS`**.
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Financial Express / ANAROCK Research* editorial screenshot with mini rising
+  sparkline inside the card and bold headline:
+  **"Top 7 Cities Housing Prices Surge 43% in 3 Years to ₹9,714/sq.ft"**.
+  Sweep an emerald-gold highlighter across `Surge 43% in 3 Years to ₹9,714/sq.ft`
+  right on Beat 4.
+- Expressive Stick Figure Companion:
+  - Beats 2–3: Holds a small magnifying glass up to the news card, head tilting
+    higher and higher tracking the climbing price curve.
+  - Beat 4: Throws both arms up in disbelief with a tiny floating `₹↑↑` icon
+    beside its head as `+43%` locks in.
+
+[Sound Design (SFX)]
+- Crisp `upward harmonic chime` per year node (`2023 -> 2024 -> 2025 -> 2026`,
+  each slightly higher in pitch).
+- Soft `sonar radar pings` synced to the India metro map dots.
+- Punchy `bass hit` + `marker brush-swipe` on `+43% IN 3 YEARS`.
+
+[Continuity Handoff -> Scene 4]
+- Zoom straight into the glowing **Bengaluru** pin on the India Vector Map
+  (6–8 frame rapid map-dive zoom + `deep air whoosh`) so Scene 4 opens directly
+  inside Bengaluru's market paradox.
+
+
+--------------------------------------------------------------------------------
+SCENE 4: REASON 1 — LUXURY TAKEOVER (BENGALURU PROOF)
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) vs.
+                     Muted Steel/Crimson (`#64748B` / `#FF3B30`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene4/`]
+1. `s4-01-bengaluru-luxury.png`:
+   Cinematic dusk shot of an ultra-luxury Bengaluru gated sky-villa / infinity
+   pool overlooking a dark tech-city skyline with warm golden interior lights,
+   sleek glass balconies, rich architectural photography.
+2. `s4-02-budget-block-shadow.png`:
+   Moody, desaturated dark shot of a modest, older-style mid-segment/budget
+   apartment building facade in shadow with a dim streetlight—creating an instant
+   visual contrast between booming luxury and forgotten budget housing.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `saste ghar gayab` (Crimson `#FF3B30`), `62 pratishat`
+  / `dedh crore` (Gold `#F59E0B`), `11 mahine` (Emerald `#10B981`), and `5 saal`
+  (Crimson `#FF3B30`).
+
+[Zone 2 — Split-Screen Visual Contrast + Speed Race Track]
+- Beat 1 ("Pehli badi wajah yeh hai ki saste ghar market se gayab ho gaye hain"):
+  Emerge from the Bengaluru map-zoom with a crisp `REASON 01 • LUXURY TAKEOVER`
+  header and a clean vertical split-frame contrasting `s4-01-bengaluru-luxury.png`
+  (warm gold edge glow) against `s4-02-budget-block-shadow.png` (desaturated,
+  dimming down into shadow).
+- Beat 2 ("Bengaluru mein 2026 mein 62% bikri ₹1.5 Cr+ flats ki hui. ₹40L se saste launch hi nahi hue"):
+  Expand a sleek frosted-glass **Bengaluru Share Card**: a glowing Gold donut/bar
+  snaps to **`62% SALES (₹1.5 Cr+ LUXURY)`**, right next to a stark Crimson zero
+  badge: **`0 NEW LAUNCHES (<₹40L)`** with a subtle red `DISAPPEARED` tag.
+- Beat 3 ("Jahan luxury flat 11 mahine mein... saste ghar mein 5 saal lag rahe hain"):
+  Animate a high-impact **Dual Horizontal Speed Race Track**:
+  - Top Lane (Gold/Emerald): `₹1.5 Cr+ LUXURY` rockets swiftly across the finish
+    line -> locks at **`11 MONTHS`**.
+  - Bottom Lane (Muted Grey/Crimson): `<₹50L BUDGET` crawls slowly and stalls ->
+    locks at **`5 YEARS`**.
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Knight Frank / Times of India Realty* style screenshot:
+  **"Bengaluru Luxury Homes (₹1.5 Cr+) Hit 62% of Sales; Sub-₹40L Launches Drop to Zero"**.
+  Highlight sweep across `Hit 62% of Sales` and `Drop to Zero`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Holds a tiny telescope/binoculars looking for budget homes and shrugs
+    confusedly when `0` appears.
+  - Beat 3: Watches the fast luxury bar zip past (head whips left-to-right), then
+    checks its imaginary wristwatch impatiently with a tiny `zzz` / sigh next to
+    the slow `5 YEARS` bar.
+
+[Sound Design (SFX)]
+- `Map zoom whoosh` arrival; crisp `metallic stamp` on `0 NEW LAUNCHES`.
+- Fast `sporty zip/whoosh` for the `11 MONTHS` lane contrasted with a slow,
+  hollow `clock tick-tock` for the `5 YEARS` lane + `marker swipe`.
+
+[Continuity Handoff -> Scene 5]
+- Smooth 6-frame vertical shutter/wipe transition (like a dark glass blind pulling
+  down with a sleek `mechanical slide` SFX) transitioning from Bengaluru's luxury
+  towers into Bengaluru's IT corporate & hidden-discount investigation.
+
+
+--------------------------------------------------------------------------------
+SCENE 5: REASON 2 — IT LAYOFFS, SALARY GAP & HIDDEN BUILDER DISCOUNTS
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Cyber Cyan (`#06B6D4`) +
+                     Electric Blue (`#3B82F6`) + Warning Amber (`#F59E0B`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene5/`]
+1. `s5-01-tech-office-night.png`:
+   Cinematic, atmospheric shot of a dimly lit modern Indian IT tech park office
+   floor at night—rows of empty ergonomic chairs and dark glowing monitors with
+   cool cyan reflections, moody documentary lighting (evoking IT layoffs/caution).
+2. `s5-02-sales-gallery-contract.png`:
+   Close-up moody shot of a sleek luxury real estate sales brochure and glossy
+   price sheet resting on a dark marble desk under a focused spotlight, with a
+   pen beside it—clean high-contrast editorial look.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `chhupe hue discount` (Amber `#F59E0B`), `IT layoffs`
+  (Cyber Cyan `#06B6D4`), `rate card nahi ghatate` (Crimson `#FF3B30`), and
+  `stamp duty chhoot` / `payment plan` (Emerald `#10B981`).
+
+[Zone 2 — Animated Google Search + Peel-Back Price Card Illusion]
+- Beat 1 ("Doosri wajah hai builders ke chhupe hue discount. IT layoffs aur dheemi salary growth..."):
+  Open on `s5-01-tech-office-night.png` with a `REASON 02 • THE HIDDEN DISCOUNT`
+  tag. Animate a sleek dark-mode **Google Search Bar** right in the upper-middle
+  hero space typing character-by-character:
+  `"why IT layoffs didn't crash flat prices india"` -> instant glowing cyan
+  result preview pops in.
+- Transition (Beat 1 -> 2): Clean 6-frame horizontal card-flip / blur transition
+  shifting backdrop to `s5-02-sales-gallery-contract.png`.
+- Beat 2 ("...builders apna rate card nahi ghatate. Ve chupchaap stamp duty chhoot aur aasaan payment plan..."):
+  Display an oversized frosted-glass **Official Rate Card** stamped with a heavy
+  red padlock: **`OFFICIAL LIST PRICE: LOCKED (NO CUTS)`**.
+  Right as "chupchaap" hits, smoothly **slide/peel open a hidden drawer** beneath
+  the locked rate card, revealing glowing Amber/Emerald stealth perk badges:
+  1. `✓ ZERO STAMP DUTY WAIVER`
+  2. `✓ 20:80 FLEXI PAYMENT PLAN`
+  3. `✓ FREE CLUB / PARKING PERKS`
+- Beat 3 ("Taaki kaagaz par daam hamesha oonche hi dikhein"):
+  Close the drawer slightly while the top `ON-PAPER PRICE: HIGH ↑` header glows
+  brightly—visually demonstrating the optical illusion.
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Economic Times / Moneycontrol* editorial screenshot:
+  **"Despite IT Slowdown, Developers Protect Headline Rates via Quiet Freebies & Payment Plans"**.
+  Animated cyan/amber highlight sweeps across `Protect Headline Rates via Quiet Freebies`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Typing rapidly on a tiny floating keyboard synced to the search bar.
+  - Beats 2–3: Pulls out a tiny glowing **flashlight** (animated subtle light cone)
+    and shines it directly onto the hidden perks sliding out, nodding with a
+    "caught you!" smirk.
+
+[Sound Design (SFX)]
+- Rapid soft mechanical `keyboard typing clicks` + `enter chime` for the search bar.
+- Heavy `padlock clank` when `OFFICIAL LIST PRICE` locks.
+- Smooth `paper/drawer slide whoosh` + 3 soft `pop/chime` ticks for the stealth
+  perks + `marker brush-swipe`.
+
+[Continuity Handoff -> Scene 6]
+- Zoom smoothly through the locked `OFFICIAL PRICE` padlock icon (6-frame zoom
+  cut with `metallic click-whoosh`) directly into Scene 6's locked apartment towers.
+
+
+--------------------------------------------------------------------------------
+SCENE 6: REASON 3 — CASH-RICH BUILDERS & THE PHASED TOWER TRICK
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) +
+                     Electric Indigo (`#6366F1`) + Crimson (`#FF3B30`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene6/`]
+1. `s6-01-corporate-boardroom.png`:
+   Moody, cinematic wide shot of a sleek dark-glass corporate skyscraper boardroom
+   at night overlooking a glowing city—symbolizing powerful, cash-rich listed
+   real estate corporations (cool indigo & warm gold highlights).
+2. `s6-02-four-towers-complex.png`:
+   Dramatic architectural night rendering of a massive 4-tower residential complex
+   standing side by side against a black sky—one tower brightly illuminated in
+   warm gold while the other three remain dark silhouettes under wraps.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `controlled supply` (Indigo `#6366F1`), `karz mein doobe`
+  (Crimson `#FF3B30`), `mazboot cash` (Gold `#F59E0B`), and `ek-ek tower` /
+  `rate aur badha dete hain` (Emerald-Gold).
+
+[Zone 2 — Past vs. Present Contrast + Interactive 4-Tower Phased Launch]
+- Beat 1 ("Teesra bada kaaran... Pehle chhote builders karz mein doobe hote the -> majboori mein discount"):
+  Open with `REASON 03 • CONTROLLED SUPPLY` over dimmed `s6-01-corporate-boardroom.png`.
+  Show a clean side-by-side **Comparison Card**:
+  - Left Card (Crimson dim): `OLD ERA: SMALL BUILDERS` -> `Heavy Debt` -> `Panic Discounts`.
+- Beat 2 ("Lekin aaj bade aur listed builders ke paas mazboot cash hai, bilkul panic nahi karte"):
+  Illuminate the Right Card in rich Champagne Gold:
+  - Right Card (Gold glow): `2026: LISTED GIANTS` -> `Cash-Rich Balance Sheets` -> `ZERO PANIC`.
+- Transition (Beat 2 -> 3): 6-frame smooth vertical lift revealing `s6-02-four-towers-complex.png`.
+- Beat 3 ("Ve poora project ek saath nahi, balki ek-ek tower karke launch karte hain. Aur har naye tower ke saath rate aur badha dete hain"):
+  Overlay a razor-sharp **4-Tower Phased Release Blueprint** (`T1`, `T2`, `T3`, `T4`)
+  aligned cleanly over the dark complex:
+  - `TOWER 1`: Lights up Gold (`LAUNCHED • ₹1.5 Cr`) -> snaps to `SOLD OUT`.
+  - `TOWER 2`: Unlocks next (`OPEN • ₹1.75 Cr ↑`) -> lights up brighter.
+  - `TOWER 3` & `TOWER 4`: Stay visibly `LOCKED 🔒` with escalating price tags
+    (`₹2.0 Cr+`, `₹2.25 Cr+`), visually proving engineered scarcity.
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *CBRE / Business Standard* editorial screenshot:
+  **"Cash-Rich Listed Developers Hold Pricing Power via Phased Tower Releases"**.
+  Gold highlighter sweeps across `Pricing Power via Phased Tower Releases`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Sweating nervously next to the old debt-heavy builder card.
+  - Beats 2–3: Crosses arms confidently (boss posture) wearing tiny glowing
+    sunglasses, tapping a button that unlocks Tower 1 -> Tower 2 one by one.
+
+[Sound Design (SFX)]
+- Subtle `low tension pulse` on old debt -> rich `gold chord/chime` on cash-rich.
+- Sequential `mechanical unlock click + rising synth ping` for Tower 1 -> Tower 2
+  -> locked clacks on Towers 3 & 4 + `marker swipe`.
+
+[Continuity Handoff -> Scene 7]
+- Camera pulls back smoothly from the glowing luxury tower skyline into an
+  elevated global perspective (6-frame orbital zoom-out + `airy riser whoosh`)
+  flowing directly into Scene 7's global NRI currency map.
+
+
+--------------------------------------------------------------------------------
+SCENE 7: REASON 4 — WEAK RUPEE & THE NRI CHEAT CODE
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Royal Violet (`#8B5CF6`) +
+                     Teal (`#14B8A6`) + Emerald (`#10B981`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene7/`]
+1. `s7-01-currency-macro.png`:
+   Ultra-clean, moody dark-mode macro photography of subtle illuminated currency
+   textures / dark financial glass displaying faint `$` and `₹` light reflections
+   in violet, teal, and gold—editorial Wall Street aesthetic, zero cheesy stock vibe.
+2. `s7-02-global-airport-luxury.png`:
+   Cinematic night shot of a sleek modern international executive lounge / city
+   view through dark tinted glass with soft violet-and-gold distant runway/skyline
+   lights—symbolizing global NRI wealth flowing into Indian metros.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `kamzor hota rupaya` (Violet `#8B5CF6`), `5.7 pratishat`
+  / `95 ke paar` (Crimson `#FF3B30`), `dollar mein sasta` (Emerald `#10B981`), and
+  `NRI khareedaar` (Teal `#14B8A6`).
+
+[Zone 2 — Currency Math Breakdown + Global NRI Inflow Arc Map]
+- Beat 1 ("Aur chauthi wajah hai kamzor hota rupaya. 2026 mein rupaya 5.7% girkar 95 ke paar..."):
+  Open over `s7-01-currency-macro.png` with `REASON 04 • THE NRI CHEAT CODE`.
+  Animate a sleek **USD/INR Live Ticker Card**: `₹89.8` ticking upward sharply past
+  **`₹95.00+ / USD`** with a crimson badge **`INR -5.7% IN 2026`**.
+- Beat 2 ("Agar kisi flat ka daam rupaye mein 5% badh bhi jaye, toh dollar mein woh NRI ke liye ulta sasta..."):
+  Animate a super-clear, visual **Currency Math Equation Card** (no clutter):
+  - `Flat Price in INR:` **`+5.0%`** (Amber)
+  - `Rupee Fall vs USD:` **`-5.7%`** (Violet/Crimson)
+  - Result Bar snaps in glowing Emerald: **`NET COST IN USD: CHEAPER ↓`**
+- Transition (Beat 2 -> 3): 6-frame smooth cross-dissolve into `s7-02-global-airport-luxury.png`
+  dimmed behind a dark vector world map.
+- Beat 3 ("Isi wajah se... ameer aur NRI khareedaar luxury flats haathon-haath utha rahe hain"):
+  Display a sleek **Dark-Mode Global Inflow Map** showing luminous curved Teal &
+  Gold particle arcs flying from **US (New York/SF)**, **UK (London)**, **Dubai**,
+  and **Singapore** directly into glowing target rings over **Mumbai, Bengaluru,
+  and NCR**.
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Reuters / LiveMint* editorial screenshot:
+  **"Rupee Crossing ₹95/USD Turns Indian Luxury Real Estate Into a Dollar Discount for NRIs"**.
+  Teal/Emerald highlight sweeps across `Dollar Discount for NRIs`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Watches a tiny `₹` coin drop downward with wide eyes.
+  - Beats 2–3: Flips a glowing `$` coin in the air with a huge lightbulb popping
+    above its head, pointing excitedly at the glowing arcs landing on India.
+
+[Sound Design (SFX)]
+- `Currency ticker clicks` + `downward slide tone` as INR hits `₹95+`.
+- Crisp `calculator lock / emerald chime` on `CHEAPER IN USD ↓`.
+- Soft `global flight whooshes` synced to the map arcs landing on India +
+  `marker brush-swipe`.
+
+[Continuity Handoff -> Scene 8]
+- Pull the glowing India map gently into darkness with a 6-frame soft radial
+  iris/vignette close (`deep reflective bass swell`) setting an emotional,
+  thought-provoking tone for Scene 8's verdict.
+
+
+--------------------------------------------------------------------------------
+SCENE 8: CLOSING HOOK, DEBATE QUESTION & DARK-MODE EPILOGUE
+--------------------------------------------------------------------------------
+Color Palette Focus: Obsidian Black (`#000000`) + Electric Crimson (`#FF3B30`) vs.
+                     Emerald Mint (`#10B981`) + Pure White (`#FFFFFF`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene8/`]
+1. `s8-01-middle-class-window.png`:
+   Emotional, cinematic shot from behind a silhouetted young Indian professional
+   standing by a dark window looking out at towering illuminated luxury high-rises
+   in the distance—cool moody lighting, deep black negative space, storytelling depth.
+2. `s8-02-wealth-fork-dark.png`:
+   Minimalist dark-mode architectural/abstract backdrop with subtle twin glowing
+   pathways (one warm crimson/amber, one crisp emerald) receding into obsidian
+   darkness—clean canvas for the EMI vs. Rent+Invest decision card.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `aam salaried class` (Crimson `#FF3B30`), `bhari EMI`
+  (Amber `#F59E0B`), `rent + invest` (Emerald `#10B981`), and `comment` / `follow`
+  (Pure White glow).
+
+[Zone 2 — Emotional Verdict -> Split Debate Card -> Dark-Mode Epilogue]
+- Beat 1 ("Kadwa sach yeh hai ki Bharat ka real estate ab aam salaried class ke haath se nikalta ja raha hai"):
+  Open full-bleed on `s8-01-middle-class-window.png` with a slow, empathetic
+  camera pull-back (`scale: 1.06 -> 1.0`). Overlay clean editorial typography:
+  **`MIDDLE CLASS PRICED OUT`** with a razor-thin crimson underline.
+- Transition (Beat 1 -> 2): Clean 6-frame split-curtain wipe revealing
+  `s8-02-wealth-fork-dark.png`.
+- Beat 2 ("Ab ek seedha sawaal—kya aap bhari EMI dekar flat khareedenge, ya kiraye par rehkar invest karenge?"):
+  Spring-animate an ultra-crisp, high-contrast **2-Option Debate Card** (`rotate(0deg)`):
+  - Option A (Crimson/Amber edge): **`OPTION A: HEAVY EMI`** (`Own the Flat`)
+  - VS Badge (pulsing white circle in center)
+  - Option B (Emerald edge):       **`OPTION B: RENT + INVEST`** (`Build Liquid Wealth`)
+- Beat 3 ("Comment mein apni raay zaroor likho, aur aise hi data-backed updates ke liye abhi follow kar lo"):
+  Smoothly transition into the signature **Dark-Mode Epilogue**:
+  - Debate card lifts softly into a sleek **`COMMENT A OR B 👇`** prompt badge.
+  - Below/center, reveal the clean pure-black Epilogue: **`Don't Miss the Next One`**
+    with an animated sleek cursor gliding over and clicking a glowing **`FOLLOW`**
+    pill (which shifts to **`FOLLOWING ✓`** with a subtle burst ring).
+
+[Zone 3 — Editorial News Clipping + Expressive Stick Figure (Beats 1–2)]
+- News Clipping (`<NewsArticleCard />`, visible cleanly through Beats 1–2 before
+  fading gently for the clean Epilogue):
+  *Mint / Housing Affordability Report* screenshot:
+  **"EMIs Now Eat Over 60% of Income in Top Metros as Salaried Buyers Weigh Rent vs. Buy"**.
+  Highlight sweeps across `Salaried Buyers Weigh Rent vs. Buy`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Slumps shoulders slightly looking up at the tall buildings, holding a
+    tiny empty wallet/payslip.
+  - Beat 2: Perks up, holds hands out like a weighing scale balancing `Option A`
+    and `Option B` with a curious `?` expression.
+  - Beat 3: Points enthusiastically downward toward the comment area and gives a
+    crisp thumbs-up right as the cursor clicks `FOLLOW`.
+
+[Sound Design (SFX)]
+- Subtle `reflective piano/synth chord` on Beat 1 (`Middle Class Priced Out`).
+- Crisp dual `card snap whooshes` for `OPTION A` vs. `OPTION B`.
+- Clean `mouse click` + crisp `notification bell chime` exactly as the cursor
+  clicks `FOLLOW` -> smooth 10-frame audio tail fade-out on the final frame.
+
+================================================================================
+END OF BLUEPRINT — READY FOR ANTIGRAVITY 4K EXECUTION
+Verify zero TypeScript/Remotion errors and zero overlapping elements at 4K
+(`2160x3840`), launch Remotion Studio (`npm run dev`), and output the exact 4K
+render command for `videos/video-4/output/final-4k.mp4`.
+================================================================================

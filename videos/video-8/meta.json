@@ -1,0 +1,9 @@
+{
+  "videoId": "video-8",
+  "sourceAudio": "videos/video-8/audio/speech.mp3",
+  "publicAudio": "videos/video-8/voiceover.mp3",
+  "durationInSeconds": 95.592,
+  "durationInFrames": 2883,
+  "fps": 30,
+  "wordCount": 310
+}

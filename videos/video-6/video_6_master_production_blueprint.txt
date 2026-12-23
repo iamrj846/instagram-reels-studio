@@ -1,0 +1,591 @@
+================================================================================
+VIDEO-6 MASTER PRODUCTION BLUEPRINT (4K VERTICAL DOCUMENTARY REEL)
+Topic: India's Rising Credit Card Debt Trap (₹3.1L Cr Surge, EMI & Sale Traps)
+Target System: Antigravity + Remotion (2160x3840, 30fps, 9:16, Pure Black Theme)
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION 1: COMPLETE SCRIPT (SINGLE PARAGRAPH — SARVAM AI PLAYGROUND READY)
+--------------------------------------------------------------------------------
+
+लाइफटाइम फ्री। ज़ीरो जॉइनिंग फीस। इंस्टेंट अप्रूवल। यह कोई ऑफर नहीं, भारत का सबसे बड़ा क्रेडिट कार्ड ट्रैप है। आज देश पर क्रेडिट कार्ड का कर्ज़ 3 लाख 10 हज़ार करोड़ रुपये पार कर चुका है। पहले देखो यह कर्ज़ कितनी तेज़ी से बढ़ा। 2016 में भारत का कुल बकाया सिर्फ 40,000 करोड़ रुपये था। 2023 में 2 लाख 30 हज़ार करोड़, 2024 में 2 लाख 71 हज़ार करोड़, और 2026 में 3 लाख 10 हज़ार करोड़ पहुँच गया, यानी 10 साल में 8 गुना छलांग। इसकी शुरुआत होती है रिवॉर्ड पॉइंट्स के लालच से। आज युवाओं के वॉलेट में 3 से 5 अलग कार्ड हैं, खाने, शॉपिंग, फ्यूल और लाउंज के लिए। 1 से 2 प्रतिशत कैशबैक के चक्कर में लोग ज़्यादा खर्च करते हैं, जबकि बैंक पॉइंट्स की वैल्यू घटा रहे हैं। सिबिल 2026 रिपोर्ट के मुताबिक 50 प्रतिशत नए यूज़र्स जेन ज़ी हैं। हर कार्ड होल्डर पर औसत कर्ज़ 31,000 से दोगुना होकर 65,000 रुपये हो गया है, और 28 प्रतिशत युवा 3 महीने में ही 25,000 रुपये के कर्ज़ में फँस जाते हैं। असली खेल तब शुरू होता है जब यूज़र बिल में सिर्फ 5 प्रतिशत मिनिमम ड्यू भरता है। ऐसा करते ही इंटरेस्ट फ्री पीरियड खत्म हो जाता है, और बचे हुए बिल व हर नई खरीद पर पहले दिन से 42 से 45 प्रतिशत ब्याज और 18 प्रतिशत जीएसटी जुड़ने लगता है। दूसरी तरफ है नो कॉस्ट ईएमआई और ऑनलाइन सेल का जाल। आज लोग आईफोन और टीवी ही नहीं, बल्कि राशन और ग्रॉसरी भी ईएमआई पर खरीद रहे हैं। और अमेज़न व फ्लिपकार्ट की हर सेल में कभी एसबीआई, कभी एचडीएफसी, तो कभी आईसीआईसीआई पर इंस्टेंट डिस्काउंट घुमाया जाता है, ताकि आप 10 प्रतिशत छूट के लालच में हर बार एक नया क्रेडिट कार्ड बनवा लें। बिल रुकते ही शुरू होता है रिकवरी एजेंट्स का टॉर्चर। इंडिया टुडे के मुताबिक डिफॉल्टर्स को रोज़ 300 तक धमकी भरे कॉल्स आते हैं और एजेंट्स घर, ऑफिस व रिश्तेदारों तक पहुँच जाते हैं। अप्रैल 2026 में पुणे की बीच सड़क पर एजेंट्स ने एक युवक पर हमला कर दिया, जिसका वीडियो वायरल होने पर पुलिस को गिरफ्तारी करनी पड़ी। वहीं जून 2026 में मुंबई पुलिस ने एक ऐसे फर्जी कॉल सेंटर का भंडाफोड़ किया जो परिवार वालों को फोन करके धमकाता था। कड़वा सच यह है कि फ्री रिवॉर्ड्स अमीरों को मिलते हैं, और उनका खर्च मिडिल क्लास के 45 प्रतिशत ब्याज से निकलता है। कमेंट में बताओ, क्या आप पूरा बिल भरते हैं या मिनिमम ड्यू और ईएमआई के जाल में फँसे हैं? ऐसे ही अपडेट्स के लिए फॉलो करो।
+
+
+--------------------------------------------------------------------------------
+SECTION 2: SCENE-BY-SCENE SCRIPT SEGREGATION
+--------------------------------------------------------------------------------
+*Note for Antigravity: Automatically detect and sync exact scene start/end
+frames and beat transitions directly from Whisper word-level timestamps of the
+1.0x native voiceover in `videos/video-6/audio/`. Never stretch, cut, or pad
+the audio.*
+
+[Scene 1 | Scroll-Stopping Hook — The "Lifetime Free" Trap]
+"लाइफटाइम फ्री। ज़ीरो जॉइनिंग फीस। इंस्टेंट अप्रूवल।"
+यह कोई ऑफर नहीं, भारत का सबसे बड़ा क्रेडिट कार्ड ट्रैप है।
+आज देश पर क्रेडिट कार्ड का कर्ज़ 3 लाख 10 हज़ार करोड़ रुपये पार कर चुका है।
+
+[Scene 2 | Timeline — How Credit Card Debt Exploded 8x YoY]
+पहले देखो यह कर्ज़ कितनी तेज़ी से बढ़ा।
+2016 में भारत का कुल बकाया सिर्फ 40,000 करोड़ रुपये था।
+2023 में 2 लाख 30 हज़ार करोड़, 2024 में 2 लाख 71 हज़ार करोड़, और 2026 में 3 लाख 10 हज़ार करोड़ पहुँच गया—यानी 10 साल में 8 गुना छलांग।
+
+[Scene 3 | Niche Cards & The Reward Points Illusion]
+इसकी शुरुआत होती है रिवॉर्ड पॉइंट्स के लालच से।
+आज युवाओं के वॉलेट में 3 से 5 अलग कार्ड हैं—खाने, शॉपिंग, फ्यूल और लाउंज के लिए।
+1 से 2 प्रतिशत कैशबैक के चक्कर में लोग ज़्यादा खर्च करते हैं, जबकि बैंक पॉइंट्स की वैल्यू घटा रहे हैं।
+
+[Scene 4 | Gen Z Surge & Debt Per User Doubling]
+सिबिल 2026 रिपोर्ट के मुताबिक 50 प्रतिशत नए यूज़र्स Gen Z हैं।
+हर कार्ड होल्डर पर औसत कर्ज़ 31,000 से दोगुना होकर 65,000 रुपये हो गया है, और 28 प्रतिशत युवा 3 महीने में ही 25,000 रुपये के कर्ज़ में फँस जाते हैं।
+
+[Scene 5 | The "Minimum Amount Due" Trap (Interest-Free Period Dies)]
+असली खेल तब शुरू होता है जब यूज़र बिल में सिर्फ 5 प्रतिशत मिनिमम ड्यू भरता है।
+ऐसा करते ही इंटरेस्ट-फ्री पीरियड खत्म हो जाता है, और बचे हुए बिल व हर नई खरीद पर पहले दिन से 42 से 45 प्रतिशत ब्याज और 18 प्रतिशत जीएसटी जुड़ने लगता है।
+
+[Scene 6 | The EMI Trap (Groceries to iPhones) & Amazon/Flipkart Rotating Bank Offers]
+दूसरी तरफ है नो-कॉस्ट ईएमआई और ऑनलाइन सेल का जाल।
+आज लोग आईफोन और टीवी ही नहीं, बल्कि राशन और ग्रॉसरी भी ईएमआई पर खरीद रहे हैं।
+और अमेज़न व फ्लिपकार्ट की हर सेल में कभी एसबीआई, कभी एचडीएफसी, तो कभी आईसीआईसीआई पर इंस्टेंट डिस्काउंट घुमाया जाता है—ताकि आप 10 प्रतिशत छूट के लालच में हर बार एक नया क्रेडिट कार्ड बनवा लें।
+
+[Scene 7 | Recovery Agent Torture — Extreme Real News Cases]
+बिल रुकते ही शुरू होता है रिकवरी एजेंट्स का टॉर्चर।
+इंडिया टुडे के मुताबिक डिफॉल्टर्स को रोज़ 300 तक धमकी भरे कॉल्स आते हैं और एजेंट्स घर, ऑफिस व रिश्तेदारों तक पहुँच जाते हैं।
+अप्रैल 2026 में पुणे की बीच सड़क पर एजेंट्स ने एक युवक पर हमला कर दिया—जिसका वीडियो वायरल होने पर पुलिस को गिरफ्तारी करनी पड़ी।
+वहीं जून 2026 में मुंबई पुलिस ने एक ऐसे फर्जी कॉल सेंटर का भंडाफोड़ किया जो परिवार वालों को फोन करके धमकाता था।
+
+[Scene 8 | Closing Truth, Comment Debate & Dark-Mode Epilogue]
+कड़वा सच यह है कि फ्री रिवॉर्ड्स अमीरों को मिलते हैं, और उनका खर्च मिडिल क्लास के 45 प्रतिशत ब्याज से निकलता है।
+कमेंट में बताओ—क्या आप पूरा बिल भरते हैं या मिनिमम ड्यू और ईएमआई के जाल में फँसे हैं?
+ऐसे ही अपडेट्स के लिए फॉलो करो।
+
+
+--------------------------------------------------------------------------------
+SECTION 3: REFERENCE ANALYSIS, CREATIVE FREEDOM & VISUAL SYSTEM
+--------------------------------------------------------------------------------
+
+1. KEY VISUAL LESSONS SYNTHESIZED FROM REFERENCE REELS (PUSHED 100X FURTHER):
+   - **Tactile FinTech & E-Commerce UI:** Build ultra-crisp interactive UI
+     mockups (sleek mobile credit card statements, `INTEREST-FREE: ON -> OFF`
+     switches, an e-commerce checkout cart splitting `GROCERIES + iPHONE` into
+     stacked monthly EMIs, and a rotating bank-offer slot wheel swapping `SBI ->
+     HDFC -> ICICI` `10% INSTANT DISCOUNT` badges).
+   - **Instant 0.5-Second Bait-and-Switch Hook:** Open with glossy gold/emerald
+     promo pills (`LIFETIME FREE`, `ZERO FEE`, `INSTANT APPROVAL`) before
+     violently flipping the card into a glowing crimson debt alarm (`TRAP ×`).
+   - **Tactile Wallet & Crowd Visuals:** Use physical/visual metaphors (4 niche
+     cards fanning out in a wallet, a 50-person matrix showing `50% Gen Z` and
+     `28% in 90 days` lighting up, and a 300-call phone screen flooding with red
+     alerts).
+   - **Dedicated Expressive Character Companion (Scenes 2–8):** Include a
+     sleek, dark-mode-native expressive stick-figure companion in Zone 3
+     alongside large, authentic news clippings—reacting physically to the data.
+
+2. AUTONOMOUS SETUP & CREATIVE IMPROVISATION MANDATE:
+   - **Install Missing Tools First:** Before coding, inspect your environment
+     and autonomously install any missing npm/Python packages, Remotion plugins,
+     SVG/D3/charting libraries, AI image-generation tools, SFX synthesis/audio
+     packs, or agent skills needed for cinema-grade 4K quality.
+   - **Creative Freedom Note:** Treat every scene design below as a **creative
+     suggestion and direction—NOT a rigid cage**. Use your own professional
+     filmography, camera choreography (dolly-ins, rack-focus pulls, whip-pans,
+     match-cuts), lighting sweeps, and motion-editing creativity to make every
+     scene **100x better** than the reference videos.
+
+3. MULTI-ACCENT COLOR DESIGN SYSTEM (PURE BLACK `#000000` BASE — NEVER MONO):
+   Always anchor the canvas on Pure Black (`#000000`) with dark frosted-glass
+   surfaces (`rgba(12, 15, 24, 0.85)` + `1px solid rgba(255,255,255,0.12)`).
+   - Seductive Card Offers / Reward Bait:   Champagne Gold (`#F59E0B`) & Emerald (`#10B981`)
+   - Debt Explosion / Interest / Harassment: Electric Crimson (`#FF3B30`) & Signal Red (`#EF4444`)
+   - Gen Z / FinTech Apps / Digital Data:   Cyber Cyan (`#06B6D4`) & Electric Violet (`#8B5CF6`)
+   - E-Commerce Sale / EMI Roulette:        Electric Amber (`#F97316`) & Royal Blue (`#3B82F6`)
+   - Typography:                            Pure White (`#FFFFFF`), Cool Silver (`#9CA3AF`), Muted Slate (`#4B5563`)
+
+4. TECHNICAL & SAFE ZONE STANDARDS (4K: 2160x3840, 30fps):
+   - Strictly straight alignment (`rotate(0deg)`) for all UI cards, news
+     clippings, and charts.
+   - Safe spaces: Subtitles cleanly below top status bar (`~240px+`), `~180px`
+     right breathing space for Reels icons, and Zone 3 strictly above the
+     `560px` bottom Reels safe margin.
+   - Audio Architecture: Subtle tense dark-documentary pulse (`-24dB`) across
+     all 8 scenes + frame-accurate SFX (`-15dB` to `-18dB`) on every beat shift.
+
+
+================================================================================
+SECTION 4: IN-DEPTH CINEMATIC SCENE DESIGNS (SCENES 1 TO 8)
+================================================================================
+
+--------------------------------------------------------------------------------
+SCENE 1: THE "LIFETIME FREE" BAIT-AND-SWITCH HOOK
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) ->
+                  Violent Shift to Electric Crimson (`#FF3B30`)
+Layout Note:      Full-bleed cinematic cold open. INTRO EXCEPTION: NO news
+                  clipping and NO stick figure in Zone 3.
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene1/`]
+1. `s1-01-luxury-black-card.png`:
+   Ultra-sleek macro studio shot of a matte-black metallic credit card resting
+   on dark obsidian glass with a glowing golden EMV chip and subtle champagne-
+   gold rim light against pure black—Apple-keynote commercial aesthetic.
+2. `s1-02-card-debt-shatter.png`:
+   Moody dark-mode macro shot of the same matte-black credit card surrounded by
+   ominous red warning light reflections and faint glowing billing digits on a
+   dark glass surface—dramatic high-contrast tension.
+
+[Zone 1 — Subtitles (Upper Negative Space)]
+- Crisp Hinglish captions: `Lifetime Free`, `Zero Joining Fees`, `Instant Approval`
+  pop in Champagne Gold (`#F59E0B`), flipping to Crimson (`#FF3B30`) on
+  `sabse bada credit card trap` and `3 lakh 10 hazaar crore`.
+
+[Zone 2 — Hero Bait-and-Switch Choreography]
+- Beat 1 ("Lifetime free. Zero joining fees. Instant approval."):
+  Open full-bleed on `s1-01-luxury-black-card.png` with a silky camera push-in.
+  As each phrase is spoken, snap in 3 glossy gold/emerald fintech approval pills
+  with green checkmarks (`✓ LIFETIME FREE`, `✓ ₹0 JOINING FEE`, `✓ INSTANT APPROVAL`).
+- Beat 2 ("Yeh koi offer nahi, Bharat ka sabse bada credit card trap hai"):
+  Execute a sharp **4-frame micro-shake + red light sweep** into `s1-02-card-debt-shatter.png`!
+  The 3 green checkmarks violently flip to red `×` badges and a heavy crimson
+  rubber stamp slams across the card: **`CREDIT CARD TRAP ×`**.
+- Beat 3 ("Aaj desh par credit card ka karz 3 lakh 10 hazaar crore rupaye paar kar chuka hai"):
+  Dim the card slightly into depth-of-field blur and roll up an oversized,
+  razor-sharp hero counter in the center: **`₹3,10,000 CRORE+`** with a pulsing
+  crimson eyebrow **`INDIA OUTSTANDING CARD DEBT`**.
+
+[Zone 3 — Minimal Cold-Open Telemetry (No News Clipping / No Stick Figure)]
+- Sleek dark ticker bar above the `560px` bottom safe zone:
+  `THE GREAT INDIAN CREDIT CARD TRAP • 2026 INVESTIGATION`.
+
+[Sound Design (SFX)]
+- 3 bright `Apple-Pay style approval chimes` on Beat 1 -> interrupted abruptly
+  by an `alarm buzzer / heavy stamp slam + sub-bass drop` on `CREDIT CARD TRAP ×`,
+  followed by rapid `digital counter ticks` locking onto `₹3,10,000 CRORE+`.
+
+[Continuity Handoff -> Scene 2]
+- Kinetic **6-frame upward camera tilt / zoom-push** directly out of the
+  `₹3,10,000 CRORE+` peak so it becomes the summit bar of Scene 2's 10-year
+  debt explosion chart.
+
+
+--------------------------------------------------------------------------------
+SCENE 2: TIMELINE — HOW CREDIT CARD DEBT EXPLODED 8X YoY (2016 -> 2026)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Cool Slate (`#64748B`) ->
+                  Molten Amber (`#F59E0B`) -> Electric Crimson (`#FF3B30`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene2/`]
+1. `s2-01-urban-mall-night.png`:
+   Moody night shot of an upscale glowing Indian shopping mall / retail atrium
+   with blurred shoppers holding shopping bags under warm golden-amber lights,
+   deep black vignette on top and bottom for clean chart legibility.
+2. `s2-02-rbi-data-dark.png`:
+   Dark-mode financial terminal aesthetic backdrop—subtle glowing red-and-amber
+   candlestick/area trend reflections on smoked glass against pure black.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `40,000 crore` (Silver), `2.30 lakh crore` /
+  `2.71 lakh crore` (Amber), `3.10 lakh crore` (Crimson), and `8 guna chhalaang`
+  (Glowing Crimson-Gold).
+
+[Zone 2 — Hero 4-Milestone Architectural Bar + Area Curve]
+- Beat 1 ("Pehle dekho yeh karz kitni tezi se badha"):
+  Settle onto `s2-01-urban-mall-night.png` (dimmed) with a crisp timeline axis
+  and section badge (`TIMELINE • 10-YEAR DEBT EXPLOSION`).
+- Beat 2 ("2016 mein sirf ₹40,000 Cr... 2023 mein ₹2.30L Cr, 2024 mein ₹2.71L Cr, 2026 mein ₹3.10L Cr"):
+  Animate a steep, dramatic **4-Pillar Step-Up Chart** connected by a glowing
+  crimson trajectory line:
+  - `2016`: Low slate bar -> **`₹40,000 Cr`**
+  - `2023`: Tall amber bar -> **`₹2.30 Lakh Cr`**
+  - `2024`: Taller orange-red bar -> **`₹2.71 Lakh Cr`**
+  - `2026`: Towering glowing crimson pillar -> **`₹3.10 Lakh Cr`** (cross-fading
+    deep backdrop to `s2-02-rbi-data-dark.png`).
+- Beat 3 ("Yaani 10 saal mein 8 guna chhalaang"):
+  Launch an animated curved multiplier arc from `2016` straight to the top of
+  `2026`, snapping a high-contrast badge at the apex: **`8.3X JUMP IN 10 YEARS ↑`**.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`, strictly `rotate(0deg)`):
+  *RBI Data / Economic Times* style screenshot with mini upward chart icon and
+  bold headline:
+  **"India's Credit Card Outstanding Surges 8x in a Decade to Cross ₹3.10 Lakh Crore"**.
+  Crimson highlighter sweeps across `Surges 8x in a Decade to Cross ₹3.10 Lakh Crore`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Climbs/points step-by-step up the rising bars (`2016 -> 2023 -> 2024`).
+  - Beat 3: Cranes neck all the way back looking up at the towering `₹3.10L Cr`
+    bar with jaw dropped and an `8.3X!` callout pop.
+
+[Sound Design (SFX)]
+- 4 ascending `marimba/synth riser ticks` (pitch rising sharply from 2016 to
+  2026) + heavy `sub-bass impact` on `8.3X JUMP` + `marker brush-swipe`.
+
+[Continuity Handoff -> Scene 3]
+- Execute a **6-frame horizontal card-flip / whip transition** (`sleek card-flick
+  whoosh`) where the `2026` debt bar splits into a fan of niche credit cards.
+
+
+--------------------------------------------------------------------------------
+SCENE 3: NICHE CARDS & THE REWARD POINTS ILLUSION
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) +
+                  Cyber Cyan (`#06B6D4`) + Signal Crimson (`#FF3B30`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene3/`]
+1. `s3-01-open-wallet-cards.png`:
+   Moody close-up shot of a sleek dark leather wallet open on a matte-black
+   desk with 4–5 colorful metallic credit cards fanning out slightly under
+   focused rim lighting—clean negative space above for UI labels.
+2. `s3-02-airport-lounge-cafe.png`:
+   Cinematic dusk shot of a modern airport lounge / upscale cafe window with
+   warm golden lights and blurred travelers—symbolizing lifestyle spending
+   chasing reward points.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `3 se 5 alag card` (Cyan), `1 se 2 pratishat
+  cashback` (Gold), and `points ki value ghata rahe hain` (Crimson).
+
+[Zone 2 — Interactive 4-Card Wallet Fan + Reward Devaluation Illusion]
+- Beat 1 & 2 ("Iski shuruat hoti hai reward points ke laalach se. Aaj yuvaon ke wallet mein 3 se 5 alag card hain—khane, shopping, fuel aur lounge ke liye"):
+  Over dimmed `s3-01-open-wallet-cards.png`, spring-animate **4 sleek FinTech
+  Niche Card Badges** fanning out cleanly in straight horizontal/grid alignment:
+  - `[ 🍔 DINING CARD • 5% BACK ]`
+  - `[ 🛍️ SHOPPING CARD • POINTS ]`
+  - `[ ⛽ FUEL CARD • SURCHARGE OFF ]`
+  - `[ ✈️ LOUNGE CARD • FREE ACCESS ]`
+- Beat 3 ("1 se 2% cashback ke chakkar mein log zyada kharch karte hain, jabki bank points ki value ghata rahe hain"):
+  Cross-fade background to `s3-02-airport-lounge-cafe.png`. Show a sleek dual
+  meter:
+  - Top bar (Amber): `YOUR SPENDING: +40% OVERSPEND ↑`
+  - Bottom bar (Crimson): `REWARD POINT VALUE: DEVALUED ↓` (with a red stamp
+    `DEVALUATION` slapping onto the points badge).
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Mint / LiveMint Personal Finance* screenshot:
+  **"Why Banks Are Quietly Devaluing Credit Card Reward Points While Cardholders Overspend"**.
+  Amber/Crimson highlight sweeps across `Quietly Devaluing Credit Card Reward Points`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Happily juggles 4 tiny glowing cards in the air with starry eyes.
+  - Beat 3: Drops the cards in shock as a tiny `1% Reward` coin shrinks while a
+    giant `Bill` receipt unfurls down to the floor.
+
+[Sound Design (SFX)]
+- 4 crisp `card-deal / plastic snap` sounds as the niche cards appear ->
+  `cash-register cha-ching` -> followed by a `deflating/downward synth tone`
+  and `stamp thud` on `DEVALUATION` + `marker swipe`.
+
+[Continuity Handoff -> Scene 4]
+- Smooth **6-frame zoom-out into a grid matrix** (`digital matrix whoosh`)
+  revealing who is holding all these cards across India.
+
+
+--------------------------------------------------------------------------------
+SCENE 4: GEN Z SURGE & DEBT PER USER DOUBLING (₹31K -> ₹65K)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Cyber Cyan (`#06B6D4`) +
+                  Electric Violet (`#8B5CF6`) + Molten Amber (`#F59E0B`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene4/`]
+1. `s4-01-genz-smartphone-night.png`:
+   Moody cinematic portrait of a young Indian student/professional in their
+   early 20s sitting in a dimly lit room or cafe at night, face illuminated by
+   the cyan-and-violet glow of a smartphone payment app—authentic documentary feel.
+2. `s4-02-emi-checkout-dark.png`:
+   Close-up dark-mode shot of a sleek smartphone screen showing a glowing
+   `BUY NOW • NO COST EMI` checkout button on a dark glass table, dramatic
+   shallow depth of field.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `50 pratishat Gen Z` (Cyber Cyan), `31,000 se
+  doguna 65,000` (Molten Amber), and `28 pratishat... 3 mahine... 25,000`
+  (Crimson).
+
+[Zone 2 — Crowd Matrix Grid + Per-User Debt Doubling Comparison]
+- Beat 1 ("CIBIL 2026 report ke mutabik 50% naye users Gen Z hain"):
+  Over dimmed `s4-01-genz-smartphone-night.png`, animate a crisp **50-Person
+  Icon Matrix** with glowing glass lighting: exactly half (**`50% — GEN Z (<30 YRS)`**)
+  light up in vibrant Cyber Cyan & Violet with a bold floating callout pill.
+- Beat 2 ("Har card holder par ausat karz ₹31,000 se doguna hokar ₹65,000 ho gaya hai"):
+  Slide in an ultra-clean **Per-User Debt Doubling Visual**:
+  - Before Card (Muted Slate): `AVG DEBT / USER (PREV): ₹31,000`
+  - Glowing Arrow: **`2.1X DOUBLED ↑`**
+  - Now Card (Glowing Amber-Red): **`AVG DEBT / USER (2026): ₹65,000`**
+- Beat 3 ("...aur 28% yuva 3 mahine mein hi ₹25,000 ke karz mein phans jaate hain"):
+  Cross-fade backdrop to `s4-02-emi-checkout-dark.png`. Display a fast-ticking
+  **90-Day Countdown Ring (`DAY 1 -> DAY 90`)** locking onto a crimson warning
+  badge: **`28% GEN Z HIT ₹25,000+ DEBT IN 3 MONTHS`**.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *TransUnion CIBIL / Financial Express* editorial card:
+  **"50% of New Credit Card Users Are Gen Z; Average Card Debt Doubles to ₹65,000"**.
+  Cyan/Amber highlight sweeps across `Average Card Debt Doubles to ₹65,000`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Stands proudly wearing cool cyan headphones next to the `50% Gen Z`
+    grid.
+  - Beats 2–3: Headphones slip off in shock as the `₹65,000` block drops onto
+    its shoulders and a `90-DAY` timer flashes red.
+
+[Sound Design (SFX)]
+- Rapid `digital grid illumination pings` for `50% Gen Z` -> `heavy hydraulic
+  lift + bass hit` on `₹65,000` -> `fast stopwatch ticking` stopping with a
+  `warning chime` on `3 MONTHS` + `marker swipe`.
+
+[Continuity Handoff -> Scene 5]
+- Execute a **6-frame smartphone screen-zoom match-cut** (`sleek UI zoom whoosh`)
+  diving straight into a mobile credit card billing statement on the screen.
+
+
+--------------------------------------------------------------------------------
+SCENE 5: THE "MINIMUM AMOUNT DUE" TRAP (HOW INTEREST-FREE DIES)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Emerald Mint (`#10B981` Trap Bait)
+                  -> Signal Crimson (`#FF3B30` 45% APR + 18% GST)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene5/`]
+1. `s5-01-salary-vs-bill-desk.png`:
+   Moody late-night desk scene: a glowing laptop showing a bank statement beside
+   a calculator and half-empty coffee mug in dim cool-blue lighting, deep black
+   space above for interactive statement UI.
+2. `s5-02-red-warning-screen.png`:
+   Dark-mode macro shot of sleek glass financial numbers glowing in intense
+   crimson and molten orange reflections against pure black—high-tension data
+   backdrop.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `5 pratishat minimum due` (Amber),
+  `interest-free period khatam` (Crimson), and `42 se 45 pratishat byaaj + 18% GST`
+  (Glowing Crimson).
+
+[Zone 2 — Interactive Mobile Credit Card Statement Simulator]
+- Beat 1 ("Asli khel tab shuru hota hai jab user bill mein sirf 5% minimum due bharta hai"):
+  Over `s5-01-salary-vs-bill-desk.png`, display an ultra-crisp, tactile **Dark-
+  Mode Credit Card Bill UI**:
+  - `TOTAL AMOUNT DUE:` `₹1,00,000`
+  - `MINIMUM AMOUNT DUE (5%):` **`₹5,000`**
+  - Animate a sleek cursor clicking **`[ PAY MINIMUM ₹5,000 ✓ ]`**.
+- Beat 2 ("Aisa karte hi interest-free period khatam ho jata hai..."):
+  Instantly flip a prominent toggle switch inside the UI from green to red:
+  **`INTEREST-FREE GRACE PERIOD: [ ON ] -> [ KILLED × ]`** with a sharp crimson
+  flash across the screen.
+- Beat 3 ("...aur bache hue bill wa har nayi khareed par pehle din se 42 se 45% byaaj aur 18% GST judne lagta hai"):
+  Cross-fade backdrop to `s5-02-red-warning-screen.png`. Expand a glowing
+  Crimson **Day-1 Penalty Engine Card**:
+  - `DAY-1 INTEREST RATE:` **`42% – 45% APR`**
+  - `TAX ON INTEREST:` **`+ 18% GST`**
+  - `NEW PURCHASES:` **`CHARGED FROM DAY 1 ⚠️`**
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *Moneycontrol / RBI Card Rules Explainer* screenshot:
+  **"Paying Only Minimum Amount Due Kills Your Interest-Free Period & Triggers Up to 45% APR + GST"**.
+  Crimson highlight sweeps across `Kills Your Interest-Free Period & Triggers Up to 45% APR`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Wipes sweat with a relieved smile after tapping `Pay Minimum ₹5,000`.
+  - Beats 2–3: Smile vanishes instantly into pure panic as alarms flash and
+    `45% + 18% GST` tags rain down around it.
+
+[Sound Design (SFX)]
+- Crisp `UI tap + positive chime` when clicking `Pay ₹5,000` -> abruptly
+  cut off by a `power-down / circuit-breaker snap` when `INTEREST-FREE` dies ->
+  urgent `ticking compound clock` + `marker swipe`.
+
+[Continuity Handoff -> Scene 6]
+- Execute a **6-frame vertical shopping-cart / checkout slide transition**
+  (`e-commerce checkout whoosh`) shifting directly into Scene 6's No-Cost EMI &
+  Amazon/Flipkart rotating discount trap.
+
+
+--------------------------------------------------------------------------------
+SCENE 6: THE EMI TRAP (GROCERIES TO iPHONES) & AMAZON/FLIPKART ROTATING OFFERS
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Electric Amber (`#F97316` EMI) +
+                  Cyber Cyan (`#06B6D4`) + Signal Crimson (`#FF3B30` Card Trap)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene6/`]
+1. `s6-01-grocery-iphone-checkout.png`:
+   Moody dark-mode flat-lay / studio shot showing a sleek flagship smartphone
+   alongside everyday grocery items and dark matte shopping bags on an obsidian
+   surface with glowing amber rim lighting—visualizing everyday essentials
+   converted into EMIs.
+2. `s6-02-online-sale-glow-dark.png`:
+   Cinematic night shot of an online shopping cart screen glowing with golden
+   and crimson festival-sale light reflections in a dimly lit room—deep black
+   negative space across the top and center for rotating bank-offer UI.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `No-Cost EMI` (Amber), `iPhone, TV... rashan aur
+  grocery` (Cyan-Amber), `Amazon wa Flipkart` (Gold), `SBI, HDFC, ICICI`
+  (Glowing Multi-Accent), and `naya credit card` (Crimson).
+
+[Zone 2 — Everyday EMI Stacker + Amazon/Flipkart Rotating Bank-Offer Roulette]
+- Beat 1 & 2 ("Doosri taraf hai no-cost EMI aur online sale ka jaal. Aaj log iPhone aur TV hi nahi, balki rashan aur grocery bhi EMI par khareed rahe hain"):
+  Over dimmed `s6-01-grocery-iphone-checkout.png`, animate a sleek **Dark-Mode
+  Checkout EMI Converter**:
+  - Top items pop in with crisp icons: `[ 📱 iPHONE • ₹79,900 ]` + `[ 📺 SMART TV • ₹45,000 ]`
+  - Then—with a shocked highlight—a third everyday tag drops in: **`[ 🛒 RASHAN & GROCERIES • ₹4,500 ]`**
+  - All three merge into a glowing Amber **`CONVERTED TO MONTHLY EMI ⬇️`** stack
+    piling onto the user's monthly bill!
+- Transition (Beat 2 -> 3): Crisp **5-frame horizontal whip-slide** into
+  `s6-02-online-sale-glow-dark.png`.
+- Beat 3 ("Aur Amazon wa Flipkart ki har sale mein kabhi SBI, kabhi HDFC, toh kabhi ICICI par instant discount ghumaya jaata hai—taaki aap 10% chhoot ke laalach mein har baar ek naya credit card banwa lein"):
+  Build an unforgettable **E-Commerce Sale "Bank-Offer Roulette" UI** (`MEGA
+  ONLINE SALE • 10% INSTANT DISCOUNT`):
+  - A sleek slot-wheel rotates rapidly through bank discount badges:
+    - `SALE 1:` **`[ 🔵 SBI CARD • 10% OFF ]`**
+    - `SALE 2:` **`[ 🔴 HDFC CARD • 10% OFF ]`**
+    - `SALE 3:` **`[ 🟠 ICICI CARD • 10% OFF ]`**
+  - Every rotation drops a new physical credit card into the user's wallet
+    counter: **`WALLET: 1 CARD -> 2 CARDS -> 3+ CARDS (TRAPPED IN FEES)`**.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`, strictly `rotate(0deg)`):
+  *Economic Times / Mint Consumer Credit Report* editorial screenshot:
+  **"From Smartphones to Groceries on EMI: How E-Commerce Bank Discounts Push Indians Into Multiple Credit Cards"**.
+  Amber/Crimson highlight sweeps across `Groceries on EMI` and `Multiple Credit Cards`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Pushes a tiny shopping cart filled with a phone and grocery bag,
+    looking stunned as an `EMI` sticker stamps onto the grocery bag.
+  - Beat 3: Scrambles back and forth trying to catch rotating `SBI`, `HDFC`, and
+    `ICICI` discount tags as new credit cards pile up in its hands.
+
+[Sound Design (SFX)]
+- Crisp `barcode scanner beeps` on iPhone, TV, and Groceries -> `slot-machine /
+  roulette ratchet clicks` as `SBI -> HDFC -> ICICI` offers rotate -> 3 rapid
+  `card-issue snaps` + `marker brush-swipe`.
+
+[Continuity Handoff -> Scene 7]
+- Execute a **6-frame violent red strobe / phone-vibration cut** (`loud phone
+  ringing + jarring buzz`) transitioning from stacked EMI bills straight into
+  the reality of aggressive recovery agent harassment.
+
+
+--------------------------------------------------------------------------------
+SCENE 7: RECOVERY AGENT TORTURE — EXTREME REAL NEWS CASES
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Blood Crimson (`#FF3B30`) +
+                  Cold Police/Siren Blue-Red (`#3B82F6` / `#EF4444`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene7/`]
+1. `s7-01-ringing-phone-dark.png`:
+   Moody, claustrophobic close-up of a smartphone vibrating on a dark bedside
+   table at night, screen glowing crimson with dozens of incoming call alerts,
+   dramatic shadows and cinematic depth of field.
+2. `s7-02-police-crackdown-night.png`:
+   Atmospheric, blurred night street scene in an Indian metro city with red
+   and blue police beacon reflections on wet asphalt—evoking the Pune arrest
+   and Mumbai call-center crackdown (journalistic, tasteful, non-graphic).
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `roz 300 tak dhamki bhare calls` (Crimson), `Pune ki
+  beech sadak par hamla... giraftari` (Signal Red), and `Mumbai police... farzi
+  call center ka bhandafod` (Police Blue-Crimson).
+
+[Zone 2 — 300-Call Barrage UI + Real 2026 Police Crackdown Cards]
+- Beat 1 ("Bill rukte hi shuru hota hai recovery agents ka torture. India Today ke mutabik defaulters ko roz 300 tak dhamki bhare calls aate hain aur agents ghar, office wa rishtedaaron tak pahunch jaate hain"):
+  Open over `s7-01-ringing-phone-dark.png` with subtle camera tension shake.
+  Animate a dark-mode **Incoming Call Flood UI** where red call notifications
+  stack rapidly (`+47`, `+128`, **`300+ CALLS / DAY`**) alongside pulsing icons:
+  `[ 📞 RELATIVES CALLED ]` & `[ 🏢 WORKPLACE VISITS ]`.
+- Beat 2 ("April 2026 mein Pune ki beech sadak par agents ne ek yuvak par hamla kar diya—jiska video viral hone par police ko giraftari karni padi"):
+  Cross-fade backdrop to `s7-02-police-crackdown-night.png`. Slide in a razor-
+  sharp, straight (`rotate(0deg)`) **Incident Dossier Card 01**:
+  - Header Tag: `APRIL 2026 • PUNE (VIRAL VIDEO)`
+  - Bold Summary: **`PUBLIC STREET ASSAULT OVER CARD DUES • AGENTS ARRESTED`**
+- Beat 3 ("Wahin June 2026 mein Mumbai police ne ek aise farzi call center ka bhandafod kiya jo parivaar waalon ko phone karke dhamkata tha"):
+  Display **Incident Dossier Card 02** with red-and-blue siren border glow:
+  - Header Tag: `JUNE 2026 • MUMBAI CRIME BRANCH`
+  - Bold Summary: **`ROGUE RECOVERY CALL CENTER BUSTED FOR THREATENING FAMILIES`**
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- News Clipping (`<NewsArticleCard />`):
+  *India Today / Times of India* style multi-headline news clipping:
+  **"300 Threat Calls a Day, Public Assault in Pune & Mumbai Call Center Bust: Inside India's Recovery Harassment Crisis"**.
+  Crimson highlight sweeps across `300 Threat Calls a Day, Public Assault in Pune`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Covers both ears tightly while 3 tiny ringing phone icons vibrate
+    around its head.
+  - Beats 2–3: Points firmly at the `AGENTS ARRESTED / BUSTED` police badges
+    with a serious, determined expression.
+
+[Sound Design (SFX)]
+- Harsh `phone vibration buzz + muffled overlapping ringtones` on Beat 1 ->
+  transitions into a `distant police siren pulse + heavy gavel/stamp thud` on
+  Beats 2 & 3 + `marker swipe`.
+
+[Continuity Handoff -> Scene 8]
+- Smooth **6-frame slow iris-fade / lens-blur transition** (`deep reflective
+  piano/synth chord`) calming the tension into Scene 8's final truth and debate.
+
+
+--------------------------------------------------------------------------------
+SCENE 8: CLOSING TRUTH, COMMENT DEBATE & DARK-MODE EPILOGUE
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B` Rich)
+                  vs. Emerald Mint (`#10B981` Full Bill) vs. Crimson (`#FF3B30` Min Due/EMI)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene8/`]
+1. `s8-01-wealth-transfer-scale.png`:
+   Minimalist dark-mode architectural still life: a sleek metallic credit card
+   resting on a dark balance scale against pure black with subtle gold light on
+   one side and crimson shadow on the other.
+2. `s8-02-dark-studio-finale.png`:
+   Ultra-clean obsidian architectural light-beam backdrop—subtle vertical gold
+   and emerald rim light fading seamlessly into pure `#000000` for the final
+   poll and Follow CTA.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `free rewards ameeron ko` (Champagne Gold),
+  `middle class ke 45% byaaj` (Crimson), `poora bill bharte hain` (Emerald),
+  and `minimum due aur EMI` (Crimson).
+
+[Zone 2 — The Wealth Transfer Truth -> 2-Option Comment Poll -> Dark Epilogue]
+- Beat 1 ("Kadwa sach yeh hai ki free rewards ameeron ko milte hain, aur unka kharch middle class ke 45% byaaj se nikalta hai"):
+  Open full-bleed on `s8-01-wealth-transfer-scale.png`. Animate a clean **Wealth
+  Transfer Flow Card**:
+  - Bottom (Crimson): `MIDDLE CLASS (45% APR INTEREST)` $\rightarrow$ funnels upward into $\rightarrow$ Top (Gold): **`RICH CARDHOLDERS (FREE LOUNGES & REWARDS)`**.
+- Transition (Beat 1 -> 2): Clean **6-frame center-split reveal** onto
+  `s8-02-dark-studio-finale.png`.
+- Beat 2 ("Comment mein batao—kya aap poora bill bharte hain ya minimum due aur EMI ke jaal mein phanse hain?"):
+  Spring-animate an ultra-crisp, high-contrast **2-Option Debate Card** (`rotate(0deg)`):
+  - Option A (Emerald glow):  **`OPTION A: PAY FULL BILL ✅`** (`Zero Interest`)
+  - Center Pulsing Badge:     **`VS`**
+  - Option B (Crimson glow):  **`OPTION B: MIN DUE & EMI TRAP ⚠️`** (`45% APR Spiral`)
+- Beat 3 ("Aise hi updates ke liye follow karo"):
+  Gracefully lift the debate card into a compact **`COMMENT A OR B 👇`** pill
+  while revealing the signature pure-black **Dark-Mode Epilogue**:
+  - Clean headline: **`Don't Miss the Next One`**
+  - Animated minimalist cursor glides over and clicks a glowing **`FOLLOW`**
+    pill -> flips crisply to **`FOLLOWING ✓`** with an emerald-gold burst ring.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure (Beats 1–2)]
+- News Clipping (`<NewsArticleCard />`, visible cleanly through Beats 1–2 before
+  fading gently for the Epilogue):
+  *RBI Financial Stability / Mint Analysis* clipping:
+  **"How Revolving Interest From Struggling Borrowers Subsidizes Premium Credit Card Rewards"**.
+  Gold/Crimson highlight sweeps across `Subsidizes Premium Credit Card Rewards`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Points knowingly at the upward wealth-transfer arrow with a "now you
+    know" nod.
+  - Beat 2: Holds hands out like a scale weighing `Full Bill` vs. `Min Due & EMI`.
+  - Beat 3: Points enthusiastically downward toward the comment box and flashes a
+    crisp thumbs-up right as the cursor clicks `FOLLOW`.
+
+[Sound Design (SFX)]
+- Clean `coin transfer chime` on the wealth-transfer funnel -> dual crisp `card
+  snap whooshes` for `OPTION A` vs. `OPTION B` -> `mouse click` + `notification
+  chime` on `FOLLOW` -> smooth 10-frame audio tail fade-out.
+
+================================================================================
+FINAL EXECUTION CHECKLIST FOR ANTIGRAVITY (`video-6`)
+================================================================================
+1. Audit & autonomously install any missing packages, Remotion plugins, charting/
+   animation libraries, AI image-generation tools, SFX packs, or agent skills.
+2. Read `WORKFLOW.md` and inspect `videos/video-5/` to maintain visual DNA
+   while making `video-6`'s kinetic UI, lighting, and cinematography 100x sharper.
+3. Generate all 16 cohesive dark-mode images in `public/images/scene1..8/`.
+4. Auto-sync exact scene and beat timings from Whisper word-level timestamps of
+   `videos/video-6/audio/` at native 1.0x speed.
+5. Verify zero TypeScript/Remotion errors and zero overlapping elements at true
+   4K (`2160x3840`, 30fps) with strictly `rotate(0deg)` UI alignment.
+6. Launch Remotion Studio (`npm run dev`) and provide the exact 4K render
+   command for `videos/video-6/output/final-4k.mp4`.
+================================================================================

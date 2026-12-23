@@ -1,0 +1,1647 @@
+[
+  {
+    "text": "At",
+    "startMs": 0,
+    "endMs": 260,
+    "timestampMs": 130,
+    "confidence": 0.8827
+  },
+  {
+    "text": " the",
+    "startMs": 260,
+    "endMs": 420,
+    "timestampMs": 340,
+    "confidence": 0.0005
+  },
+  {
+    "text": " 4:00",
+    "startMs": 420,
+    "endMs": 780,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " PM",
+    "startMs": 780,
+    "endMs": 1140,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " New",
+    "startMs": 1220,
+    "endMs": 1340,
+    "timestampMs": 1280,
+    "confidence": 0.8486
+  },
+  {
+    "text": " York",
+    "startMs": 1340,
+    "endMs": 1620,
+    "timestampMs": 1480,
+    "confidence": 0.9858
+  },
+  {
+    "text": " closing",
+    "startMs": 1620,
+    "endMs": 1940,
+    "timestampMs": 1780,
+    "confidence": 0.8782
+  },
+  {
+    "text": " bell",
+    "startMs": 1940,
+    "endMs": 2300,
+    "timestampMs": 2120,
+    "confidence": 0.9647
+  },
+  {
+    "text": " on",
+    "startMs": 2300,
+    "endMs": 2540,
+    "timestampMs": 2420,
+    "confidence": 0.9807
+  },
+  {
+    "text": " Thursday,",
+    "startMs": 2540,
+    "endMs": 2980,
+    "timestampMs": 2760,
+    "confidence": 0.7394
+  },
+  {
+    "text": " December",
+    "startMs": 2980,
+    "endMs": 3320,
+    "timestampMs": 3150,
+    "confidence": 0.131
+  },
+  {
+    "text": " 10th,",
+    "startMs": 3320,
+    "endMs": 4100,
+    "timestampMs": 3710,
+    "confidence": 0.8493
+  },
+  {
+    "text": " Wall",
+    "startMs": 4100,
+    "endMs": 4320,
+    "timestampMs": 4210,
+    "confidence": 0.9927
+  },
+  {
+    "text": " Street",
+    "startMs": 4320,
+    "endMs": 4660,
+    "timestampMs": 4490,
+    "confidence": 0.9953
+  },
+  {
+    "text": " suffered",
+    "startMs": 4660,
+    "endMs": 5080,
+    "timestampMs": 4870,
+    "confidence": 0.9921
+  },
+  {
+    "text": " its",
+    "startMs": 5080,
+    "endMs": 5360,
+    "timestampMs": 5220,
+    "confidence": 0.265
+  },
+  {
+    "text": " worst",
+    "startMs": 5360,
+    "endMs": 5760,
+    "timestampMs": 5560,
+    "confidence": 0.9449
+  },
+  {
+    "text": " crash",
+    "startMs": 5760,
+    "endMs": 6220,
+    "timestampMs": 5990,
+    "confidence": 0.9914
+  },
+  {
+    "text": " in",
+    "startMs": 6220,
+    "endMs": 6520,
+    "timestampMs": 6370,
+    "confidence": 0.9738
+  },
+  {
+    "text": " over",
+    "startMs": 6520,
+    "endMs": 6860,
+    "timestampMs": 6690,
+    "confidence": 0.993
+  },
+  {
+    "text": " a",
+    "startMs": 6860,
+    "endMs": 7020,
+    "timestampMs": 6940,
+    "confidence": 0.9961
+  },
+  {
+    "text": " month.",
+    "startMs": 7020,
+    "endMs": 7380,
+    "timestampMs": 7200,
+    "confidence": 0.9964
+  },
+  {
+    "text": " The",
+    "startMs": 7880,
+    "endMs": 7980,
+    "timestampMs": 7930,
+    "confidence": 0.9637
+  },
+  {
+    "text": " Dow",
+    "startMs": 7980,
+    "endMs": 8220,
+    "timestampMs": 8100,
+    "confidence": 0.9804
+  },
+  {
+    "text": " Jones",
+    "startMs": 8220,
+    "endMs": 8600,
+    "timestampMs": 8410,
+    "confidence": 0.996
+  },
+  {
+    "text": " plunged",
+    "startMs": 8600,
+    "endMs": 9100,
+    "timestampMs": 8850,
+    "confidence": 0.9943
+  },
+  {
+    "text": " 1,587",
+    "startMs": 9100,
+    "endMs": 11500,
+    "timestampMs": 10300,
+    "confidence": null
+  },
+  {
+    "text": " points,",
+    "startMs": 11500,
+    "endMs": 11920,
+    "timestampMs": 11710,
+    "confidence": 0.9734
+  },
+  {
+    "text": " while",
+    "startMs": 12160,
+    "endMs": 12360,
+    "timestampMs": 12260,
+    "confidence": 0.9847
+  },
+  {
+    "text": " the",
+    "startMs": 12360,
+    "endMs": 12480,
+    "timestampMs": 12420,
+    "confidence": 0.9854
+  },
+  {
+    "text": " S&P",
+    "startMs": 12480,
+    "endMs": 12900,
+    "timestampMs": 12690,
+    "confidence": null
+  },
+  {
+    "text": " 500",
+    "startMs": 12900,
+    "endMs": 13420,
+    "timestampMs": 13160,
+    "confidence": 0.9813
+  },
+  {
+    "text": " and",
+    "startMs": 13420,
+    "endMs": 13660,
+    "timestampMs": 13540,
+    "confidence": 0.987
+  },
+  {
+    "text": " Nasdaq",
+    "startMs": 13660,
+    "endMs": 14140,
+    "timestampMs": 13900,
+    "confidence": 0.7909
+  },
+  {
+    "text": " tumbled",
+    "startMs": 14140,
+    "endMs": 14400,
+    "timestampMs": 14270,
+    "confidence": 0.3196
+  },
+  {
+    "text": " 3",
+    "startMs": 14400,
+    "endMs": 14900,
+    "timestampMs": 14650,
+    "confidence": 0.9604
+  },
+  {
+    "text": " percent—dragging",
+    "startMs": 14900,
+    "endMs": 16100,
+    "timestampMs": 15500,
+    "confidence": null
+  },
+  {
+    "text": " nearly",
+    "startMs": 16100,
+    "endMs": 16420,
+    "timestampMs": 16260,
+    "confidence": 0.984
+  },
+  {
+    "text": " every",
+    "startMs": 16420,
+    "endMs": 17000,
+    "timestampMs": 16710,
+    "confidence": 0.984
+  },
+  {
+    "text": " major",
+    "startMs": 17000,
+    "endMs": 17340,
+    "timestampMs": 17170,
+    "confidence": 0.9925
+  },
+  {
+    "text": " stock",
+    "startMs": 17340,
+    "endMs": 17720,
+    "timestampMs": 17530,
+    "confidence": 0.99
+  },
+  {
+    "text": " into",
+    "startMs": 17720,
+    "endMs": 18020,
+    "timestampMs": 17870,
+    "confidence": 0.93
+  },
+  {
+    "text": " the",
+    "startMs": 18020,
+    "endMs": 18180,
+    "timestampMs": 18100,
+    "confidence": 0.9857
+  },
+  {
+    "text": " red.",
+    "startMs": 18180,
+    "endMs": 18400,
+    "timestampMs": 18290,
+    "confidence": 0.9799
+  },
+  {
+    "text": " Yesterday’s",
+    "startMs": 18940,
+    "endMs": 19420,
+    "timestampMs": 19180,
+    "confidence": 0.9127
+  },
+  {
+    "text": " wipeout",
+    "startMs": 19420,
+    "endMs": 19860,
+    "timestampMs": 19640,
+    "confidence": 0.9013
+  },
+  {
+    "text": " came",
+    "startMs": 19860,
+    "endMs": 20140,
+    "timestampMs": 20000,
+    "confidence": 0.9679
+  },
+  {
+    "text": " from",
+    "startMs": 20140,
+    "endMs": 20340,
+    "timestampMs": 20240,
+    "confidence": 0.9809
+  },
+  {
+    "text": " a",
+    "startMs": 20340,
+    "endMs": 20520,
+    "timestampMs": 20430,
+    "confidence": 0.9944
+  },
+  {
+    "text": " dangerous",
+    "startMs": 20520,
+    "endMs": 20920,
+    "timestampMs": 20720,
+    "confidence": 0.974
+  },
+  {
+    "text": " double",
+    "startMs": 20920,
+    "endMs": 21420,
+    "timestampMs": 21170,
+    "confidence": 0.8599
+  },
+  {
+    "text": " shock.",
+    "startMs": 21420,
+    "endMs": 21740,
+    "timestampMs": 21580,
+    "confidence": 0.9213
+  },
+  {
+    "text": " Hot",
+    "startMs": 22280,
+    "endMs": 22440,
+    "timestampMs": 22360,
+    "confidence": 0.9737
+  },
+  {
+    "text": " inflation",
+    "startMs": 22440,
+    "endMs": 22920,
+    "timestampMs": 22680,
+    "confidence": 0.9899
+  },
+  {
+    "text": " hit",
+    "startMs": 22920,
+    "endMs": 23240,
+    "timestampMs": 23080,
+    "confidence": 0.9936
+  },
+  {
+    "text": " right",
+    "startMs": 23240,
+    "endMs": 23560,
+    "timestampMs": 23400,
+    "confidence": 0.9901
+  },
+  {
+    "text": " after",
+    "startMs": 23560,
+    "endMs": 23860,
+    "timestampMs": 23710,
+    "confidence": 0.9954
+  },
+  {
+    "text": " a",
+    "startMs": 23860,
+    "endMs": 24020,
+    "timestampMs": 23940,
+    "confidence": 0.9976
+  },
+  {
+    "text": " Fed",
+    "startMs": 24020,
+    "endMs": 24160,
+    "timestampMs": 24090,
+    "confidence": 0.9497
+  },
+  {
+    "text": " rate",
+    "startMs": 24160,
+    "endMs": 24340,
+    "timestampMs": 24250,
+    "confidence": 0.8969
+  },
+  {
+    "text": " hike,",
+    "startMs": 24340,
+    "endMs": 24640,
+    "timestampMs": 24490,
+    "confidence": 0.9964
+  },
+  {
+    "text": " while",
+    "startMs": 24880,
+    "endMs": 25080,
+    "timestampMs": 24980,
+    "confidence": 0.9931
+  },
+  {
+    "text": " AI",
+    "startMs": 25080,
+    "endMs": 25460,
+    "timestampMs": 25270,
+    "confidence": 0.9299
+  },
+  {
+    "text": " builder",
+    "startMs": 25460,
+    "endMs": 25820,
+    "timestampMs": 25640,
+    "confidence": 0.4681
+  },
+  {
+    "text": " Nscale",
+    "startMs": 25820,
+    "endMs": 26380,
+    "timestampMs": 26100,
+    "confidence": 0.3652
+  },
+  {
+    "text": " paused",
+    "startMs": 26380,
+    "endMs": 26800,
+    "timestampMs": 26590,
+    "confidence": 0.0007
+  },
+  {
+    "text": " a",
+    "startMs": 26800,
+    "endMs": 27100,
+    "timestampMs": 26950,
+    "confidence": 0.9829
+  },
+  {
+    "text": " major",
+    "startMs": 27100,
+    "endMs": 27500,
+    "timestampMs": 27300,
+    "confidence": 0.9932
+  },
+  {
+    "text": " Anthropic",
+    "startMs": 27500,
+    "endMs": 28260,
+    "timestampMs": 27880,
+    "confidence": 0.429
+  },
+  {
+    "text": " data-center",
+    "startMs": 28260,
+    "endMs": 28700,
+    "timestampMs": 28480,
+    "confidence": null
+  },
+  {
+    "text": " project",
+    "startMs": 28700,
+    "endMs": 29160,
+    "timestampMs": 28930,
+    "confidence": 0.9982
+  },
+  {
+    "text": " over",
+    "startMs": 29160,
+    "endMs": 29460,
+    "timestampMs": 29310,
+    "confidence": 0.9781
+  },
+  {
+    "text": " funding—proving",
+    "startMs": 29460,
+    "endMs": 30560,
+    "timestampMs": 30010,
+    "confidence": null
+  },
+  {
+    "text": " expensive",
+    "startMs": 30560,
+    "endMs": 31120,
+    "timestampMs": 30840,
+    "confidence": 0.9502
+  },
+  {
+    "text": " debt",
+    "startMs": 31120,
+    "endMs": 31520,
+    "timestampMs": 31320,
+    "confidence": 0.9898
+  },
+  {
+    "text": " is",
+    "startMs": 31520,
+    "endMs": 31760,
+    "timestampMs": 31640,
+    "confidence": 0.9841
+  },
+  {
+    "text": " finally",
+    "startMs": 31760,
+    "endMs": 32320,
+    "timestampMs": 32040,
+    "confidence": 0.9574
+  },
+  {
+    "text": " choking",
+    "startMs": 32320,
+    "endMs": 32780,
+    "timestampMs": 32550,
+    "confidence": 0.8971
+  },
+  {
+    "text": " the",
+    "startMs": 32780,
+    "endMs": 33040,
+    "timestampMs": 32910,
+    "confidence": 0.9893
+  },
+  {
+    "text": " AI",
+    "startMs": 33040,
+    "endMs": 33280,
+    "timestampMs": 33160,
+    "confidence": 0.9548
+  },
+  {
+    "text": " boom.",
+    "startMs": 33280,
+    "endMs": 33660,
+    "timestampMs": 33470,
+    "confidence": 0.9814
+  },
+  {
+    "text": " AI",
+    "startMs": 34340,
+    "endMs": 34920,
+    "timestampMs": 34630,
+    "confidence": 0.9487
+  },
+  {
+    "text": " cloud",
+    "startMs": 34920,
+    "endMs": 35300,
+    "timestampMs": 35110,
+    "confidence": 0.7566
+  },
+  {
+    "text": " stocks",
+    "startMs": 35300,
+    "endMs": 35700,
+    "timestampMs": 35500,
+    "confidence": 0.9942
+  },
+  {
+    "text": " plunged",
+    "startMs": 35700,
+    "endMs": 36120,
+    "timestampMs": 35910,
+    "confidence": 0.9947
+  },
+  {
+    "text": " up",
+    "startMs": 36120,
+    "endMs": 36240,
+    "timestampMs": 36180,
+    "confidence": 0.9901
+  },
+  {
+    "text": " to",
+    "startMs": 36240,
+    "endMs": 36380,
+    "timestampMs": 36310,
+    "confidence": 0.9896
+  },
+  {
+    "text": " 10",
+    "startMs": 36380,
+    "endMs": 36740,
+    "timestampMs": 36560,
+    "confidence": 0.9566
+  },
+  {
+    "text": " percent,",
+    "startMs": 36740,
+    "endMs": 37200,
+    "timestampMs": 36970,
+    "confidence": 0.2347
+  },
+  {
+    "text": " and",
+    "startMs": 37620,
+    "endMs": 37720,
+    "timestampMs": 37670,
+    "confidence": 0.992
+  },
+  {
+    "text": " Intel,",
+    "startMs": 37720,
+    "endMs": 38080,
+    "timestampMs": 37900,
+    "confidence": 0.9852
+  },
+  {
+    "text": " AMD,",
+    "startMs": 38380,
+    "endMs": 38700,
+    "timestampMs": 38540,
+    "confidence": 0.9973
+  },
+  {
+    "text": " and",
+    "startMs": 39000,
+    "endMs": 39160,
+    "timestampMs": 39080,
+    "confidence": 0.9909
+  },
+  {
+    "text": " Nvidia",
+    "startMs": 39160,
+    "endMs": 39460,
+    "timestampMs": 39310,
+    "confidence": 0.5575
+  },
+  {
+    "text": " all",
+    "startMs": 39460,
+    "endMs": 39860,
+    "timestampMs": 39660,
+    "confidence": 0.9849
+  },
+  {
+    "text": " tumbled",
+    "startMs": 39860,
+    "endMs": 40320,
+    "timestampMs": 40090,
+    "confidence": 0.9876
+  },
+  {
+    "text": " as",
+    "startMs": 40720,
+    "endMs": 40880,
+    "timestampMs": 40800,
+    "confidence": 0.9957
+  },
+  {
+    "text": " Nvidia’s",
+    "startMs": 40880,
+    "endMs": 41440,
+    "timestampMs": 41160,
+    "confidence": 0.9814
+  },
+  {
+    "text": " delayed",
+    "startMs": 41440,
+    "endMs": 41780,
+    "timestampMs": 41610,
+    "confidence": 0.9903
+  },
+  {
+    "text": " filing",
+    "startMs": 41780,
+    "endMs": 42180,
+    "timestampMs": 41980,
+    "confidence": 0.9834
+  },
+  {
+    "text": " revealed",
+    "startMs": 42180,
+    "endMs": 42580,
+    "timestampMs": 42380,
+    "confidence": 0.9965
+  },
+  {
+    "text": " lawsuits",
+    "startMs": 42580,
+    "endMs": 43060,
+    "timestampMs": 42820,
+    "confidence": 0.9983
+  },
+  {
+    "text": " and",
+    "startMs": 43060,
+    "endMs": 43420,
+    "timestampMs": 43240,
+    "confidence": 0.9948
+  },
+  {
+    "text": " regulatory",
+    "startMs": 43420,
+    "endMs": 43940,
+    "timestampMs": 43680,
+    "confidence": 0.9976
+  },
+  {
+    "text": " risks.",
+    "startMs": 43940,
+    "endMs": 44520,
+    "timestampMs": 44230,
+    "confidence": 0.9946
+  },
+  {
+    "text": " This",
+    "startMs": 45100,
+    "endMs": 45300,
+    "timestampMs": 45200,
+    "confidence": 0.9819
+  },
+  {
+    "text": " bubble",
+    "startMs": 45300,
+    "endMs": 45540,
+    "timestampMs": 45420,
+    "confidence": 0.9987
+  },
+  {
+    "text": " actually",
+    "startMs": 45540,
+    "endMs": 46080,
+    "timestampMs": 45810,
+    "confidence": 0.981
+  },
+  {
+    "text": " started",
+    "startMs": 46080,
+    "endMs": 46400,
+    "timestampMs": 46240,
+    "confidence": 0.9925
+  },
+  {
+    "text": " cracking",
+    "startMs": 46400,
+    "endMs": 46740,
+    "timestampMs": 46570,
+    "confidence": 0.9926
+  },
+  {
+    "text": " on",
+    "startMs": 46740,
+    "endMs": 47040,
+    "timestampMs": 46890,
+    "confidence": 0.9858
+  },
+  {
+    "text": " October",
+    "startMs": 47040,
+    "endMs": 47260,
+    "timestampMs": 47150,
+    "confidence": 0.9117
+  },
+  {
+    "text": " 6th.",
+    "startMs": 47260,
+    "endMs": 47760,
+    "timestampMs": 47510,
+    "confidence": null
+  },
+  {
+    "text": " By",
+    "startMs": 48160,
+    "endMs": 48380,
+    "timestampMs": 48270,
+    "confidence": 0.9906
+  },
+  {
+    "text": " November",
+    "startMs": 48380,
+    "endMs": 48600,
+    "timestampMs": 48490,
+    "confidence": 0.9693
+  },
+  {
+    "text": " 5th,",
+    "startMs": 48600,
+    "endMs": 48940,
+    "timestampMs": 48770,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 49240,
+    "endMs": 49290,
+    "timestampMs": 49265,
+    "confidence": 0.9751
+  },
+  {
+    "text": " Dow",
+    "startMs": 49290,
+    "endMs": 49520,
+    "timestampMs": 49405,
+    "confidence": 0.9501
+  },
+  {
+    "text": " crashed",
+    "startMs": 49520,
+    "endMs": 50000,
+    "timestampMs": 49760,
+    "confidence": 0.9926
+  },
+  {
+    "text": " 1,833",
+    "startMs": 50000,
+    "endMs": 51560,
+    "timestampMs": 50780,
+    "confidence": null
+  },
+  {
+    "text": " points,",
+    "startMs": 51560,
+    "endMs": 52140,
+    "timestampMs": 51850,
+    "confidence": 0.9841
+  },
+  {
+    "text": " sparking",
+    "startMs": 52140,
+    "endMs": 52940,
+    "timestampMs": 52540,
+    "confidence": 0.5017
+  },
+  {
+    "text": " violent",
+    "startMs": 52940,
+    "endMs": 53480,
+    "timestampMs": 53210,
+    "confidence": 0.9688
+  },
+  {
+    "text": " gap-ups",
+    "startMs": 53480,
+    "endMs": 54140,
+    "timestampMs": 53810,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 54140,
+    "endMs": 54280,
+    "timestampMs": 54210,
+    "confidence": 0.9777
+  },
+  {
+    "text": " gap-downs",
+    "startMs": 54280,
+    "endMs": 55000,
+    "timestampMs": 54640,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 55000,
+    "endMs": 55080,
+    "timestampMs": 55040,
+    "confidence": 0.9855
+  },
+  {
+    "text": " the",
+    "startMs": 55080,
+    "endMs": 55180,
+    "timestampMs": 55130,
+    "confidence": 0.9284
+  },
+  {
+    "text": " 9:30",
+    "startMs": 55180,
+    "endMs": 55570,
+    "timestampMs": 55375,
+    "confidence": null
+  },
+  {
+    "text": " AM",
+    "startMs": 55570,
+    "endMs": 55960,
+    "timestampMs": 55765,
+    "confidence": null
+  },
+  {
+    "text": " New",
+    "startMs": 56040,
+    "endMs": 56120,
+    "timestampMs": 56080,
+    "confidence": 0.9156
+  },
+  {
+    "text": " York",
+    "startMs": 56120,
+    "endMs": 56320,
+    "timestampMs": 56220,
+    "confidence": 0.9973
+  },
+  {
+    "text": " open",
+    "startMs": 56320,
+    "endMs": 56600,
+    "timestampMs": 56460,
+    "confidence": 0.8747
+  },
+  {
+    "text": " as",
+    "startMs": 56860,
+    "endMs": 57040,
+    "timestampMs": 56950,
+    "confidence": 0.9959
+  },
+  {
+    "text": " big",
+    "startMs": 57040,
+    "endMs": 57400,
+    "timestampMs": 57220,
+    "confidence": 0.9912
+  },
+  {
+    "text": " institutions",
+    "startMs": 57400,
+    "endMs": 57960,
+    "timestampMs": 57680,
+    "confidence": 0.9955
+  },
+  {
+    "text": " used",
+    "startMs": 57960,
+    "endMs": 58380,
+    "timestampMs": 58170,
+    "confidence": 0.9855
+  },
+  {
+    "text": " morning",
+    "startMs": 58380,
+    "endMs": 58680,
+    "timestampMs": 58530,
+    "confidence": 0.9111
+  },
+  {
+    "text": " rebounds",
+    "startMs": 58680,
+    "endMs": 59140,
+    "timestampMs": 58910,
+    "confidence": 0.9923
+  },
+  {
+    "text": " to",
+    "startMs": 59140,
+    "endMs": 59320,
+    "timestampMs": 59230,
+    "confidence": 0.9982
+  },
+  {
+    "text": " unload",
+    "startMs": 59320,
+    "endMs": 59640,
+    "timestampMs": 59480,
+    "confidence": 0.9944
+  },
+  {
+    "text": " shares",
+    "startMs": 59640,
+    "endMs": 60020,
+    "timestampMs": 59830,
+    "confidence": 0.9932
+  },
+  {
+    "text": " onto",
+    "startMs": 60020,
+    "endMs": 60320,
+    "timestampMs": 60170,
+    "confidence": 0.8374
+  },
+  {
+    "text": " retail",
+    "startMs": 60320,
+    "endMs": 60840,
+    "timestampMs": 60580,
+    "confidence": 0.9934
+  },
+  {
+    "text": " dip-buyers.",
+    "startMs": 60840,
+    "endMs": 61500,
+    "timestampMs": 61170,
+    "confidence": null
+  },
+  {
+    "text": " Since",
+    "startMs": 62000,
+    "endMs": 62260,
+    "timestampMs": 62130,
+    "confidence": 0.9967
+  },
+  {
+    "text": " October’s",
+    "startMs": 62260,
+    "endMs": 62820,
+    "timestampMs": 62540,
+    "confidence": 0.9558
+  },
+  {
+    "text": " peak,",
+    "startMs": 62820,
+    "endMs": 62980,
+    "timestampMs": 62900,
+    "confidence": 0.9941
+  },
+  {
+    "text": " chip",
+    "startMs": 63400,
+    "endMs": 63520,
+    "timestampMs": 63460,
+    "confidence": 0.9694
+  },
+  {
+    "text": " stocks",
+    "startMs": 63520,
+    "endMs": 63740,
+    "timestampMs": 63630,
+    "confidence": 0.9802
+  },
+  {
+    "text": " have",
+    "startMs": 63740,
+    "endMs": 64000,
+    "timestampMs": 63870,
+    "confidence": 0.9946
+  },
+  {
+    "text": " fallen",
+    "startMs": 64000,
+    "endMs": 64240,
+    "timestampMs": 64120,
+    "confidence": 0.9962
+  },
+  {
+    "text": " 35",
+    "startMs": 64240,
+    "endMs": 64820,
+    "timestampMs": 64530,
+    "confidence": 0.9773
+  },
+  {
+    "text": " percent,",
+    "startMs": 64820,
+    "endMs": 65540,
+    "timestampMs": 65180,
+    "confidence": 0.2163
+  },
+  {
+    "text": " Nvidia",
+    "startMs": 65860,
+    "endMs": 66140,
+    "timestampMs": 66000,
+    "confidence": 0.5837
+  },
+  {
+    "text": " has",
+    "startMs": 66140,
+    "endMs": 66540,
+    "timestampMs": 66340,
+    "confidence": 0.9903
+  },
+  {
+    "text": " lost",
+    "startMs": 66540,
+    "endMs": 66740,
+    "timestampMs": 66640,
+    "confidence": 0.9965
+  },
+  {
+    "text": " 47",
+    "startMs": 66740,
+    "endMs": 67400,
+    "timestampMs": 67070,
+    "confidence": 0.9831
+  },
+  {
+    "text": " percent—erasing",
+    "startMs": 67400,
+    "endMs": 68400,
+    "timestampMs": 67900,
+    "confidence": null
+  },
+  {
+    "text": " 2.7",
+    "startMs": 68400,
+    "endMs": 69400,
+    "timestampMs": 68900,
+    "confidence": null
+  },
+  {
+    "text": " trillion",
+    "startMs": 69400,
+    "endMs": 69860,
+    "timestampMs": 69630,
+    "confidence": 0.9832
+  },
+  {
+    "text": " dollars—and",
+    "startMs": 70560,
+    "endMs": 70860,
+    "timestampMs": 70710,
+    "confidence": null
+  },
+  {
+    "text": " Intel",
+    "startMs": 70860,
+    "endMs": 71180,
+    "timestampMs": 71020,
+    "confidence": 0.9715
+  },
+  {
+    "text": " is",
+    "startMs": 71180,
+    "endMs": 71460,
+    "timestampMs": 71320,
+    "confidence": 0.9898
+  },
+  {
+    "text": " down",
+    "startMs": 71460,
+    "endMs": 71620,
+    "timestampMs": 71540,
+    "confidence": 0.9953
+  },
+  {
+    "text": " over",
+    "startMs": 71620,
+    "endMs": 71860,
+    "timestampMs": 71740,
+    "confidence": 0.9931
+  },
+  {
+    "text": " 60",
+    "startMs": 71860,
+    "endMs": 72280,
+    "timestampMs": 72070,
+    "confidence": 0.9892
+  },
+  {
+    "text": " percent.",
+    "startMs": 72280,
+    "endMs": 72760,
+    "timestampMs": 72520,
+    "confidence": 0.9736
+  },
+  {
+    "text": " AI",
+    "startMs": 73420,
+    "endMs": 73880,
+    "timestampMs": 73650,
+    "confidence": 0.866
+  },
+  {
+    "text": " giants",
+    "startMs": 73880,
+    "endMs": 74320,
+    "timestampMs": 74100,
+    "confidence": 0.9655
+  },
+  {
+    "text": " still",
+    "startMs": 74320,
+    "endMs": 74640,
+    "timestampMs": 74480,
+    "confidence": 0.9952
+  },
+  {
+    "text": " make",
+    "startMs": 74640,
+    "endMs": 74800,
+    "timestampMs": 74720,
+    "confidence": 0.9951
+  },
+  {
+    "text": " up",
+    "startMs": 74800,
+    "endMs": 74960,
+    "timestampMs": 74880,
+    "confidence": 0.9917
+  },
+  {
+    "text": " over",
+    "startMs": 74960,
+    "endMs": 75200,
+    "timestampMs": 75080,
+    "confidence": 0.9953
+  },
+  {
+    "text": " 40",
+    "startMs": 75200,
+    "endMs": 75680,
+    "timestampMs": 75440,
+    "confidence": 0.9805
+  },
+  {
+    "text": " percent",
+    "startMs": 75680,
+    "endMs": 76180,
+    "timestampMs": 75930,
+    "confidence": 0.9297
+  },
+  {
+    "text": " of",
+    "startMs": 76180,
+    "endMs": 76360,
+    "timestampMs": 76270,
+    "confidence": 0.9978
+  },
+  {
+    "text": " the",
+    "startMs": 76360,
+    "endMs": 76460,
+    "timestampMs": 76410,
+    "confidence": 0.9937
+  },
+  {
+    "text": " S&P",
+    "startMs": 76460,
+    "endMs": 77160,
+    "timestampMs": 76810,
+    "confidence": null
+  },
+  {
+    "text": " 500—more",
+    "startMs": 77160,
+    "endMs": 77860,
+    "timestampMs": 77510,
+    "confidence": null
+  },
+  {
+    "text": " concentrated",
+    "startMs": 77860,
+    "endMs": 78300,
+    "timestampMs": 78080,
+    "confidence": 0.9957
+  },
+  {
+    "text": " than",
+    "startMs": 78300,
+    "endMs": 78620,
+    "timestampMs": 78460,
+    "confidence": 0.0464
+  },
+  {
+    "text": " dot-com",
+    "startMs": 78620,
+    "endMs": 79160,
+    "timestampMs": 78890,
+    "confidence": null
+  },
+  {
+    "text": " stocks",
+    "startMs": 79160,
+    "endMs": 79460,
+    "timestampMs": 79310,
+    "confidence": 0.9929
+  },
+  {
+    "text": " in",
+    "startMs": 79460,
+    "endMs": 79660,
+    "timestampMs": 79560,
+    "confidence": 0.9909
+  },
+  {
+    "text": " 2000,",
+    "startMs": 79660,
+    "endMs": 80160,
+    "timestampMs": 79910,
+    "confidence": 0.9684
+  },
+  {
+    "text": " when",
+    "startMs": 80480,
+    "endMs": 80620,
+    "timestampMs": 80550,
+    "confidence": 0.994
+  },
+  {
+    "text": " the",
+    "startMs": 80620,
+    "endMs": 80720,
+    "timestampMs": 80670,
+    "confidence": 0.9908
+  },
+  {
+    "text": " Nasdaq",
+    "startMs": 80720,
+    "endMs": 81260,
+    "timestampMs": 80990,
+    "confidence": 0.9635
+  },
+  {
+    "text": " took",
+    "startMs": 81260,
+    "endMs": 81400,
+    "timestampMs": 81330,
+    "confidence": 0.9973
+  },
+  {
+    "text": " 15",
+    "startMs": 81400,
+    "endMs": 81960,
+    "timestampMs": 81680,
+    "confidence": 0.928
+  },
+  {
+    "text": " years",
+    "startMs": 81960,
+    "endMs": 82500,
+    "timestampMs": 82230,
+    "confidence": 0.9838
+  },
+  {
+    "text": " just",
+    "startMs": 82500,
+    "endMs": 82860,
+    "timestampMs": 82680,
+    "confidence": 0.942
+  },
+  {
+    "text": " to",
+    "startMs": 82860,
+    "endMs": 83060,
+    "timestampMs": 82960,
+    "confidence": 0.9988
+  },
+  {
+    "text": " recover.",
+    "startMs": 83060,
+    "endMs": 83380,
+    "timestampMs": 83220,
+    "confidence": 0.9983
+  },
+  {
+    "text": " If",
+    "startMs": 84060,
+    "endMs": 84160,
+    "timestampMs": 84110,
+    "confidence": 0.9926
+  },
+  {
+    "text": " AI",
+    "startMs": 84160,
+    "endMs": 84400,
+    "timestampMs": 84280,
+    "confidence": 0.9361
+  },
+  {
+    "text": " spending",
+    "startMs": 84400,
+    "endMs": 84760,
+    "timestampMs": 84580,
+    "confidence": 0.992
+  },
+  {
+    "text": " cracks",
+    "startMs": 84760,
+    "endMs": 85080,
+    "timestampMs": 84920,
+    "confidence": 0.986
+  },
+  {
+    "text": " further,",
+    "startMs": 85080,
+    "endMs": 85500,
+    "timestampMs": 85290,
+    "confidence": 0.9958
+  },
+  {
+    "text": " the",
+    "startMs": 85860,
+    "endMs": 85940,
+    "timestampMs": 85900,
+    "confidence": 0.979
+  },
+  {
+    "text": " shockwave",
+    "startMs": 85940,
+    "endMs": 86380,
+    "timestampMs": 86160,
+    "confidence": 0.8297
+  },
+  {
+    "text": " could",
+    "startMs": 86380,
+    "endMs": 86560,
+    "timestampMs": 86470,
+    "confidence": 0.989
+  },
+  {
+    "text": " hit",
+    "startMs": 86560,
+    "endMs": 86700,
+    "timestampMs": 86630,
+    "confidence": 0.9978
+  },
+  {
+    "text": " global",
+    "startMs": 86700,
+    "endMs": 87060,
+    "timestampMs": 86880,
+    "confidence": 0.9816
+  },
+  {
+    "text": " index",
+    "startMs": 87060,
+    "endMs": 87420,
+    "timestampMs": 87240,
+    "confidence": 0.9947
+  },
+  {
+    "text": " funds",
+    "startMs": 87420,
+    "endMs": 87780,
+    "timestampMs": 87600,
+    "confidence": 0.9973
+  },
+  {
+    "text": " and",
+    "startMs": 87780,
+    "endMs": 87940,
+    "timestampMs": 87860,
+    "confidence": 0.986
+  },
+  {
+    "text": " retirement",
+    "startMs": 87940,
+    "endMs": 88360,
+    "timestampMs": 88150,
+    "confidence": 0.9963
+  },
+  {
+    "text": " accounts",
+    "startMs": 88360,
+    "endMs": 88720,
+    "timestampMs": 88540,
+    "confidence": 0.9967
+  },
+  {
+    "text": " everywhere.",
+    "startMs": 88720,
+    "endMs": 89280,
+    "timestampMs": 89000,
+    "confidence": 0.9868
+  },
+  {
+    "text": " Don't",
+    "startMs": 90300,
+    "endMs": 90500,
+    "timestampMs": 90400,
+    "confidence": 0.9934
+  },
+  {
+    "text": " get",
+    "startMs": 90500,
+    "endMs": 90620,
+    "timestampMs": 90560,
+    "confidence": 0.9914
+  },
+  {
+    "text": " trapped",
+    "startMs": 90620,
+    "endMs": 90900,
+    "timestampMs": 90760,
+    "confidence": 0.9803
+  },
+  {
+    "text": " chasing",
+    "startMs": 90900,
+    "endMs": 91260,
+    "timestampMs": 91080,
+    "confidence": 0.9974
+  },
+  {
+    "text": " fake",
+    "startMs": 91260,
+    "endMs": 91620,
+    "timestampMs": 91440,
+    "confidence": 0.9893
+  },
+  {
+    "text": " morning",
+    "startMs": 91620,
+    "endMs": 91900,
+    "timestampMs": 91760,
+    "confidence": 0.4925
+  },
+  {
+    "text": " rebounds",
+    "startMs": 91900,
+    "endMs": 92440,
+    "timestampMs": 92170,
+    "confidence": 0.9929
+  },
+  {
+    "text": " while",
+    "startMs": 92440,
+    "endMs": 92620,
+    "timestampMs": 92530,
+    "confidence": 0.9266
+  },
+  {
+    "text": " institutions",
+    "startMs": 92620,
+    "endMs": 93100,
+    "timestampMs": 92860,
+    "confidence": 0.9896
+  },
+  {
+    "text": " head",
+    "startMs": 93100,
+    "endMs": 93520,
+    "timestampMs": 93310,
+    "confidence": 0.9972
+  },
+  {
+    "text": " for",
+    "startMs": 93520,
+    "endMs": 93700,
+    "timestampMs": 93610,
+    "confidence": 0.9895
+  },
+  {
+    "text": " the",
+    "startMs": 93700,
+    "endMs": 93780,
+    "timestampMs": 93740,
+    "confidence": 0.9875
+  },
+  {
+    "text": " exit.",
+    "startMs": 93780,
+    "endMs": 94080,
+    "timestampMs": 93930,
+    "confidence": 0.9951
+  },
+  {
+    "text": " Are",
+    "startMs": 94620,
+    "endMs": 94700,
+    "timestampMs": 94660,
+    "confidence": 0.9949
+  },
+  {
+    "text": " you",
+    "startMs": 94700,
+    "endMs": 94820,
+    "timestampMs": 94760,
+    "confidence": 0.9976
+  },
+  {
+    "text": " protecting",
+    "startMs": 94820,
+    "endMs": 95200,
+    "timestampMs": 95010,
+    "confidence": 0.9966
+  },
+  {
+    "text": " your",
+    "startMs": 95200,
+    "endMs": 95400,
+    "timestampMs": 95300,
+    "confidence": 0.9966
+  },
+  {
+    "text": " cash",
+    "startMs": 95400,
+    "endMs": 95660,
+    "timestampMs": 95530,
+    "confidence": 0.9968
+  },
+  {
+    "text": " right",
+    "startMs": 95660,
+    "endMs": 95860,
+    "timestampMs": 95760,
+    "confidence": 0.9793
+  },
+  {
+    "text": " now—or",
+    "startMs": 95860,
+    "endMs": 96480,
+    "timestampMs": 96170,
+    "confidence": null
+  },
+  {
+    "text": " still",
+    "startMs": 96480,
+    "endMs": 96700,
+    "timestampMs": 96590,
+    "confidence": 0.9544
+  },
+  {
+    "text": " betting",
+    "startMs": 96700,
+    "endMs": 97040,
+    "timestampMs": 96870,
+    "confidence": 0.9712
+  },
+  {
+    "text": " on",
+    "startMs": 97040,
+    "endMs": 97280,
+    "timestampMs": 97160,
+    "confidence": 0.9973
+  },
+  {
+    "text": " AI?",
+    "startMs": 97280,
+    "endMs": 97500,
+    "timestampMs": 97390,
+    "confidence": 0.9938
+  }
+]

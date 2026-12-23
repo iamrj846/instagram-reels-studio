@@ -1,0 +1,1612 @@
+[
+  {
+    "text": "On",
+    "startMs": 0,
+    "endMs": 120,
+    "timestampMs": 60,
+    "confidence": 0.9531
+  },
+  {
+    "text": " December",
+    "startMs": 120,
+    "endMs": 300,
+    "timestampMs": 210,
+    "confidence": 0.9794
+  },
+  {
+    "text": " 8,",
+    "startMs": 300,
+    "endMs": 700,
+    "timestampMs": 500,
+    "confidence": 0.9841
+  },
+  {
+    "text": " Pakistani",
+    "startMs": 860,
+    "endMs": 1300,
+    "timestampMs": 1080,
+    "confidence": 0.9871
+  },
+  {
+    "text": " fighter",
+    "startMs": 1300,
+    "endMs": 1620,
+    "timestampMs": 1460,
+    "confidence": 0.997
+  },
+  {
+    "text": " jets",
+    "startMs": 1620,
+    "endMs": 1960,
+    "timestampMs": 1790,
+    "confidence": 0.9943
+  },
+  {
+    "text": " carried",
+    "startMs": 1960,
+    "endMs": 2260,
+    "timestampMs": 2110,
+    "confidence": 0.9979
+  },
+  {
+    "text": " out",
+    "startMs": 2260,
+    "endMs": 2460,
+    "timestampMs": 2360,
+    "confidence": 0.987
+  },
+  {
+    "text": " airstrikes",
+    "startMs": 2460,
+    "endMs": 3100,
+    "timestampMs": 2780,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 3100,
+    "endMs": 3780,
+    "timestampMs": 3440,
+    "confidence": 0.9931
+  },
+  {
+    "text": " Afghanistan—and",
+    "startMs": 3780,
+    "endMs": 5140,
+    "timestampMs": 4460,
+    "confidence": null
+  },
+  {
+    "text": " within",
+    "startMs": 5140,
+    "endMs": 5340,
+    "timestampMs": 5240,
+    "confidence": 0.9767
+  },
+  {
+    "text": " twenty-four",
+    "startMs": 5340,
+    "endMs": 5800,
+    "timestampMs": 5570,
+    "confidence": null
+  },
+  {
+    "text": " hours,",
+    "startMs": 5800,
+    "endMs": 6180,
+    "timestampMs": 5990,
+    "confidence": 0.9905
+  },
+  {
+    "text": " cross-border",
+    "startMs": 6520,
+    "endMs": 7000,
+    "timestampMs": 6760,
+    "confidence": null
+  },
+  {
+    "text": " drones",
+    "startMs": 7000,
+    "endMs": 7420,
+    "timestampMs": 7210,
+    "confidence": 0.9987
+  },
+  {
+    "text": " targeted",
+    "startMs": 7420,
+    "endMs": 7800,
+    "timestampMs": 7610,
+    "confidence": 0.9972
+  },
+  {
+    "text": " a",
+    "startMs": 7800,
+    "endMs": 8080,
+    "timestampMs": 7940,
+    "confidence": 0.9967
+  },
+  {
+    "text": " Pakistani",
+    "startMs": 8080,
+    "endMs": 8500,
+    "timestampMs": 8290,
+    "confidence": 0.9949
+  },
+  {
+    "text": " intelligence",
+    "startMs": 8500,
+    "endMs": 9040,
+    "timestampMs": 8770,
+    "confidence": 0.9845
+  },
+  {
+    "text": " facility",
+    "startMs": 9040,
+    "endMs": 9620,
+    "timestampMs": 9330,
+    "confidence": 0.9979
+  },
+  {
+    "text": " in",
+    "startMs": 9620,
+    "endMs": 9860,
+    "timestampMs": 9740,
+    "confidence": 0.9882
+  },
+  {
+    "text": " response.",
+    "startMs": 9860,
+    "endMs": 10160,
+    "timestampMs": 10010,
+    "confidence": 0.9955
+  },
+  {
+    "text": " These",
+    "startMs": 10920,
+    "endMs": 11100,
+    "timestampMs": 11010,
+    "confidence": 0.9963
+  },
+  {
+    "text": " neighbors",
+    "startMs": 11100,
+    "endMs": 11400,
+    "timestampMs": 11250,
+    "confidence": 0.9816
+  },
+  {
+    "text": " have",
+    "startMs": 11400,
+    "endMs": 11680,
+    "timestampMs": 11540,
+    "confidence": 0.9925
+  },
+  {
+    "text": " now",
+    "startMs": 11680,
+    "endMs": 11860,
+    "timestampMs": 11770,
+    "confidence": 0.9974
+  },
+  {
+    "text": " fought",
+    "startMs": 11860,
+    "endMs": 12140,
+    "timestampMs": 12000,
+    "confidence": 0.9951
+  },
+  {
+    "text": " over",
+    "startMs": 12140,
+    "endMs": 12440,
+    "timestampMs": 12290,
+    "confidence": 0.9981
+  },
+  {
+    "text": " 100",
+    "startMs": 12440,
+    "endMs": 13080,
+    "timestampMs": 12760,
+    "confidence": 0.9693
+  },
+  {
+    "text": " border",
+    "startMs": 13080,
+    "endMs": 13400,
+    "timestampMs": 13240,
+    "confidence": 0.9656
+  },
+  {
+    "text": " skirmishes,",
+    "startMs": 13400,
+    "endMs": 13920,
+    "timestampMs": 13660,
+    "confidence": 0.9767
+  },
+  {
+    "text": " sliding",
+    "startMs": 14320,
+    "endMs": 14600,
+    "timestampMs": 14460,
+    "confidence": 0.9988
+  },
+  {
+    "text": " into",
+    "startMs": 14600,
+    "endMs": 14900,
+    "timestampMs": 14750,
+    "confidence": 0.997
+  },
+  {
+    "text": " an",
+    "startMs": 14900,
+    "endMs": 15060,
+    "timestampMs": 14980,
+    "confidence": 0.9952
+  },
+  {
+    "text": " undeclared",
+    "startMs": 15060,
+    "endMs": 15640,
+    "timestampMs": 15350,
+    "confidence": 0.9931
+  },
+  {
+    "text": " conflict",
+    "startMs": 15640,
+    "endMs": 16160,
+    "timestampMs": 15900,
+    "confidence": 0.9985
+  },
+  {
+    "text": " on",
+    "startMs": 16160,
+    "endMs": 16420,
+    "timestampMs": 16290,
+    "confidence": 0.9863
+  },
+  {
+    "text": " February",
+    "startMs": 16420,
+    "endMs": 16760,
+    "timestampMs": 16590,
+    "confidence": 0.9006
+  },
+  {
+    "text": " 21,",
+    "startMs": 16760,
+    "endMs": 17400,
+    "timestampMs": 17080,
+    "confidence": 0.9964
+  },
+  {
+    "text": " 2026,",
+    "startMs": 17620,
+    "endMs": 18340,
+    "timestampMs": 17980,
+    "confidence": 0.9892
+  },
+  {
+    "text": " after",
+    "startMs": 18700,
+    "endMs": 18920,
+    "timestampMs": 18810,
+    "confidence": 0.9975
+  },
+  {
+    "text": " two",
+    "startMs": 18920,
+    "endMs": 19220,
+    "timestampMs": 19070,
+    "confidence": 0.9887
+  },
+  {
+    "text": " truces",
+    "startMs": 19220,
+    "endMs": 19740,
+    "timestampMs": 19480,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 19740,
+    "endMs": 19920,
+    "timestampMs": 19830,
+    "confidence": 0.995
+  },
+  {
+    "text": " Chinese-mediated",
+    "startMs": 19920,
+    "endMs": 20800,
+    "timestampMs": 20360,
+    "confidence": null
+  },
+  {
+    "text": " talks",
+    "startMs": 20800,
+    "endMs": 21140,
+    "timestampMs": 20970,
+    "confidence": 0.9867
+  },
+  {
+    "text": " collapsed.",
+    "startMs": 21140,
+    "endMs": 21600,
+    "timestampMs": 21370,
+    "confidence": 0.9964
+  },
+  {
+    "text": " Then",
+    "startMs": 22280,
+    "endMs": 22500,
+    "timestampMs": 22390,
+    "confidence": 0.9799
+  },
+  {
+    "text": " came",
+    "startMs": 22500,
+    "endMs": 22740,
+    "timestampMs": 22620,
+    "confidence": 0.8934
+  },
+  {
+    "text": " December.",
+    "startMs": 22740,
+    "endMs": 23120,
+    "timestampMs": 22930,
+    "confidence": 0.9986
+  },
+  {
+    "text": " On",
+    "startMs": 23740,
+    "endMs": 23860,
+    "timestampMs": 23800,
+    "confidence": 0.9929
+  },
+  {
+    "text": " December",
+    "startMs": 23860,
+    "endMs": 24080,
+    "timestampMs": 23970,
+    "confidence": 0.9936
+  },
+  {
+    "text": " 5,",
+    "startMs": 24080,
+    "endMs": 24380,
+    "timestampMs": 24230,
+    "confidence": 0.9929
+  },
+  {
+    "text": " armed",
+    "startMs": 24600,
+    "endMs": 24860,
+    "timestampMs": 24730,
+    "confidence": 0.9952
+  },
+  {
+    "text": " attackers",
+    "startMs": 24860,
+    "endMs": 25240,
+    "timestampMs": 25050,
+    "confidence": 0.9836
+  },
+  {
+    "text": " targeted",
+    "startMs": 25240,
+    "endMs": 25720,
+    "timestampMs": 25480,
+    "confidence": 0.9972
+  },
+  {
+    "text": " Pakistan’s",
+    "startMs": 25720,
+    "endMs": 26460,
+    "timestampMs": 26090,
+    "confidence": 0.9983
+  },
+  {
+    "text": " foreign-run",
+    "startMs": 26460,
+    "endMs": 26853,
+    "timestampMs": 26656,
+    "confidence": null
+  },
+  {
+    "text": " Reko",
+    "startMs": 26853,
+    "endMs": 27247,
+    "timestampMs": 27050,
+    "confidence": null
+  },
+  {
+    "text": " Diq",
+    "startMs": 27247,
+    "endMs": 27640,
+    "timestampMs": 27443,
+    "confidence": null
+  },
+  {
+    "text": " gold",
+    "startMs": 27640,
+    "endMs": 27900,
+    "timestampMs": 27770,
+    "confidence": 0.6099
+  },
+  {
+    "text": " mine,",
+    "startMs": 27900,
+    "endMs": 28180,
+    "timestampMs": 28040,
+    "confidence": 0.7758
+  },
+  {
+    "text": " leaving",
+    "startMs": 28420,
+    "endMs": 28680,
+    "timestampMs": 28550,
+    "confidence": 0.999
+  },
+  {
+    "text": " eight",
+    "startMs": 28680,
+    "endMs": 28940,
+    "timestampMs": 28810,
+    "confidence": 0.133
+  },
+  {
+    "text": " workers",
+    "startMs": 28940,
+    "endMs": 29340,
+    "timestampMs": 29140,
+    "confidence": 0.9965
+  },
+  {
+    "text": " dead.",
+    "startMs": 29340,
+    "endMs": 29660,
+    "timestampMs": 29500,
+    "confidence": 0.9549
+  },
+  {
+    "text": " Days",
+    "startMs": 30200,
+    "endMs": 30400,
+    "timestampMs": 30300,
+    "confidence": 0.9819
+  },
+  {
+    "text": " later,",
+    "startMs": 30400,
+    "endMs": 30700,
+    "timestampMs": 30550,
+    "confidence": 0.9982
+  },
+  {
+    "text": " Pakistani",
+    "startMs": 30860,
+    "endMs": 31240,
+    "timestampMs": 31050,
+    "confidence": 0.9842
+  },
+  {
+    "text": " jets",
+    "startMs": 31240,
+    "endMs": 31520,
+    "timestampMs": 31380,
+    "confidence": 0.9523
+  },
+  {
+    "text": " struck",
+    "startMs": 31520,
+    "endMs": 31840,
+    "timestampMs": 31680,
+    "confidence": 0.997
+  },
+  {
+    "text": " Nimroz—and",
+    "startMs": 31840,
+    "endMs": 32820,
+    "timestampMs": 32330,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 32820,
+    "endMs": 32960,
+    "timestampMs": 32890,
+    "confidence": 0.9924
+  },
+  {
+    "text": " next",
+    "startMs": 32960,
+    "endMs": 33120,
+    "timestampMs": 33040,
+    "confidence": 0.9962
+  },
+  {
+    "text": " night,",
+    "startMs": 33120,
+    "endMs": 33400,
+    "timestampMs": 33260,
+    "confidence": 0.9992
+  },
+  {
+    "text": " drones",
+    "startMs": 33620,
+    "endMs": 33860,
+    "timestampMs": 33740,
+    "confidence": 0.9881
+  },
+  {
+    "text": " launched",
+    "startMs": 33860,
+    "endMs": 34260,
+    "timestampMs": 34060,
+    "confidence": 0.9866
+  },
+  {
+    "text": " from",
+    "startMs": 34260,
+    "endMs": 34460,
+    "timestampMs": 34360,
+    "confidence": 0.9955
+  },
+  {
+    "text": " across",
+    "startMs": 34460,
+    "endMs": 34760,
+    "timestampMs": 34610,
+    "confidence": 0.992
+  },
+  {
+    "text": " the",
+    "startMs": 34760,
+    "endMs": 35020,
+    "timestampMs": 34890,
+    "confidence": 0.9515
+  },
+  {
+    "text": " border",
+    "startMs": 35020,
+    "endMs": 35260,
+    "timestampMs": 35140,
+    "confidence": 0.9969
+  },
+  {
+    "text": " hit",
+    "startMs": 35260,
+    "endMs": 35540,
+    "timestampMs": 35400,
+    "confidence": 0.9928
+  },
+  {
+    "text": " Balochistan,",
+    "startMs": 35540,
+    "endMs": 36180,
+    "timestampMs": 35860,
+    "confidence": 0.8498
+  },
+  {
+    "text": " with",
+    "startMs": 36520,
+    "endMs": 36660,
+    "timestampMs": 36590,
+    "confidence": 0.997
+  },
+  {
+    "text": " Kabul",
+    "startMs": 36660,
+    "endMs": 36920,
+    "timestampMs": 36790,
+    "confidence": 0.9964
+  },
+  {
+    "text": " claiming",
+    "startMs": 36920,
+    "endMs": 37280,
+    "timestampMs": 37100,
+    "confidence": 0.9974
+  },
+  {
+    "text": " 24",
+    "startMs": 37280,
+    "endMs": 37900,
+    "timestampMs": 37590,
+    "confidence": 0.9361
+  },
+  {
+    "text": " Pakistani",
+    "startMs": 37900,
+    "endMs": 38440,
+    "timestampMs": 38170,
+    "confidence": 0.9818
+  },
+  {
+    "text": " intelligence",
+    "startMs": 38440,
+    "endMs": 39000,
+    "timestampMs": 38720,
+    "confidence": 0.9327
+  },
+  {
+    "text": " casualties.",
+    "startMs": 39000,
+    "endMs": 39560,
+    "timestampMs": 39280,
+    "confidence": 0.9895
+  },
+  {
+    "text": " Islamabad",
+    "startMs": 40040,
+    "endMs": 40640,
+    "timestampMs": 40340,
+    "confidence": 0.9941
+  },
+  {
+    "text": " denied",
+    "startMs": 40640,
+    "endMs": 41020,
+    "timestampMs": 40830,
+    "confidence": 0.9946
+  },
+  {
+    "text": " the",
+    "startMs": 41020,
+    "endMs": 41240,
+    "timestampMs": 41130,
+    "confidence": 0.9931
+  },
+  {
+    "text": " toll,",
+    "startMs": 41240,
+    "endMs": 41460,
+    "timestampMs": 41350,
+    "confidence": 0.9507
+  },
+  {
+    "text": " saying",
+    "startMs": 41720,
+    "endMs": 41920,
+    "timestampMs": 41820,
+    "confidence": 0.9977
+  },
+  {
+    "text": " it",
+    "startMs": 41920,
+    "endMs": 42100,
+    "timestampMs": 42010,
+    "confidence": 0.9803
+  },
+  {
+    "text": " jammed",
+    "startMs": 42100,
+    "endMs": 42480,
+    "timestampMs": 42290,
+    "confidence": 0.9787
+  },
+  {
+    "text": " the",
+    "startMs": 42480,
+    "endMs": 42580,
+    "timestampMs": 42530,
+    "confidence": 0.9948
+  },
+  {
+    "text": " drones",
+    "startMs": 42580,
+    "endMs": 42820,
+    "timestampMs": 42700,
+    "confidence": 0.9461
+  },
+  {
+    "text": " mid-air.",
+    "startMs": 42820,
+    "endMs": 43260,
+    "timestampMs": 43040,
+    "confidence": null
+  },
+  {
+    "text": " Days",
+    "startMs": 43800,
+    "endMs": 44060,
+    "timestampMs": 43930,
+    "confidence": 0.9885
+  },
+  {
+    "text": " later,",
+    "startMs": 44060,
+    "endMs": 44360,
+    "timestampMs": 44210,
+    "confidence": 0.9977
+  },
+  {
+    "text": " insurgents",
+    "startMs": 44620,
+    "endMs": 45000,
+    "timestampMs": 44810,
+    "confidence": 0.9828
+  },
+  {
+    "text": " overran",
+    "startMs": 45000,
+    "endMs": 45460,
+    "timestampMs": 45230,
+    "confidence": 0.9782
+  },
+  {
+    "text": " three",
+    "startMs": 45460,
+    "endMs": 45820,
+    "timestampMs": 45640,
+    "confidence": 0.9288
+  },
+  {
+    "text": " checkpoints",
+    "startMs": 45820,
+    "endMs": 46380,
+    "timestampMs": 46100,
+    "confidence": 0.9609
+  },
+  {
+    "text": " and",
+    "startMs": 46380,
+    "endMs": 46600,
+    "timestampMs": 46490,
+    "confidence": 0.9847
+  },
+  {
+    "text": " captured",
+    "startMs": 46600,
+    "endMs": 46940,
+    "timestampMs": 46770,
+    "confidence": 0.9985
+  },
+  {
+    "text": " ten",
+    "startMs": 46940,
+    "endMs": 47320,
+    "timestampMs": 47130,
+    "confidence": null
+  },
+  {
+    "text": " personnel.",
+    "startMs": 47320,
+    "endMs": 47800,
+    "timestampMs": 47560,
+    "confidence": 0.9514
+  },
+  {
+    "text": " Both",
+    "startMs": 48340,
+    "endMs": 48600,
+    "timestampMs": 48470,
+    "confidence": 0.9939
+  },
+  {
+    "text": " economies",
+    "startMs": 48600,
+    "endMs": 49000,
+    "timestampMs": 48800,
+    "confidence": 0.9988
+  },
+  {
+    "text": " are",
+    "startMs": 49000,
+    "endMs": 49340,
+    "timestampMs": 49170,
+    "confidence": 0.9944
+  },
+  {
+    "text": " under",
+    "startMs": 49340,
+    "endMs": 49520,
+    "timestampMs": 49430,
+    "confidence": 0.9993
+  },
+  {
+    "text": " severe",
+    "startMs": 49520,
+    "endMs": 49920,
+    "timestampMs": 49720,
+    "confidence": 0.9917
+  },
+  {
+    "text": " strain.",
+    "startMs": 49920,
+    "endMs": 50460,
+    "timestampMs": 50190,
+    "confidence": 0.9948
+  },
+  {
+    "text": " Over",
+    "startMs": 50860,
+    "endMs": 51040,
+    "timestampMs": 50950,
+    "confidence": 0.9972
+  },
+  {
+    "text": " 1,800",
+    "startMs": 51040,
+    "endMs": 51860,
+    "timestampMs": 51450,
+    "confidence": null
+  },
+  {
+    "text": " civilians",
+    "startMs": 51860,
+    "endMs": 52300,
+    "timestampMs": 52080,
+    "confidence": 0.9985
+  },
+  {
+    "text": " have",
+    "startMs": 52300,
+    "endMs": 52560,
+    "timestampMs": 52430,
+    "confidence": 0.9977
+  },
+  {
+    "text": " become",
+    "startMs": 52560,
+    "endMs": 52760,
+    "timestampMs": 52660,
+    "confidence": 0.9954
+  },
+  {
+    "text": " casualties,",
+    "startMs": 52760,
+    "endMs": 53260,
+    "timestampMs": 53010,
+    "confidence": 0.9951
+  },
+  {
+    "text": " 118,000",
+    "startMs": 53260,
+    "endMs": 55140,
+    "timestampMs": 54200,
+    "confidence": null
+  },
+  {
+    "text": " are",
+    "startMs": 55140,
+    "endMs": 55300,
+    "timestampMs": 55220,
+    "confidence": 0.958
+  },
+  {
+    "text": " displaced,",
+    "startMs": 55300,
+    "endMs": 55660,
+    "timestampMs": 55480,
+    "confidence": 0.9926
+  },
+  {
+    "text": " and",
+    "startMs": 56000,
+    "endMs": 56180,
+    "timestampMs": 56090,
+    "confidence": 0.9703
+  },
+  {
+    "text": " 22",
+    "startMs": 56180,
+    "endMs": 56640,
+    "timestampMs": 56410,
+    "confidence": 0.9943
+  },
+  {
+    "text": " million",
+    "startMs": 56640,
+    "endMs": 57080,
+    "timestampMs": 56860,
+    "confidence": 0.9779
+  },
+  {
+    "text": " Afghans",
+    "startMs": 57080,
+    "endMs": 57660,
+    "timestampMs": 57370,
+    "confidence": 0.9823
+  },
+  {
+    "text": " face",
+    "startMs": 57660,
+    "endMs": 57900,
+    "timestampMs": 57780,
+    "confidence": 0.9956
+  },
+  {
+    "text": " winter",
+    "startMs": 57900,
+    "endMs": 58280,
+    "timestampMs": 58090,
+    "confidence": 0.9707
+  },
+  {
+    "text": " short",
+    "startMs": 58280,
+    "endMs": 58700,
+    "timestampMs": 58490,
+    "confidence": 0.9667
+  },
+  {
+    "text": " on",
+    "startMs": 58700,
+    "endMs": 58920,
+    "timestampMs": 58810,
+    "confidence": 0.9759
+  },
+  {
+    "text": " aid.",
+    "startMs": 58920,
+    "endMs": 59180,
+    "timestampMs": 59050,
+    "confidence": 0.9833
+  },
+  {
+    "text": " Behind",
+    "startMs": 59680,
+    "endMs": 59960,
+    "timestampMs": 59820,
+    "confidence": 0.9728
+  },
+  {
+    "text": " the",
+    "startMs": 59960,
+    "endMs": 60140,
+    "timestampMs": 60050,
+    "confidence": 0.9428
+  },
+  {
+    "text": " smoke,",
+    "startMs": 60140,
+    "endMs": 60360,
+    "timestampMs": 60250,
+    "confidence": 0.9647
+  },
+  {
+    "text": " Islamabad",
+    "startMs": 60500,
+    "endMs": 60940,
+    "timestampMs": 60720,
+    "confidence": 0.9912
+  },
+  {
+    "text": " accuses",
+    "startMs": 60940,
+    "endMs": 61380,
+    "timestampMs": 61160,
+    "confidence": 0.9853
+  },
+  {
+    "text": " Kabul",
+    "startMs": 61380,
+    "endMs": 61600,
+    "timestampMs": 61490,
+    "confidence": 0.9459
+  },
+  {
+    "text": " of",
+    "startMs": 61600,
+    "endMs": 61880,
+    "timestampMs": 61740,
+    "confidence": 0.9946
+  },
+  {
+    "text": " sheltering",
+    "startMs": 61880,
+    "endMs": 62360,
+    "timestampMs": 62120,
+    "confidence": 0.9858
+  },
+  {
+    "text": " 25",
+    "startMs": 62360,
+    "endMs": 62860,
+    "timestampMs": 62610,
+    "confidence": 0.9817
+  },
+  {
+    "text": " outlawed",
+    "startMs": 62860,
+    "endMs": 63540,
+    "timestampMs": 63200,
+    "confidence": 0.9883
+  },
+  {
+    "text": " armed",
+    "startMs": 63540,
+    "endMs": 63820,
+    "timestampMs": 63680,
+    "confidence": 0.9655
+  },
+  {
+    "text": " networks",
+    "startMs": 63820,
+    "endMs": 64280,
+    "timestampMs": 64050,
+    "confidence": 0.9835
+  },
+  {
+    "text": " to",
+    "startMs": 64280,
+    "endMs": 64720,
+    "timestampMs": 64500,
+    "confidence": 0.9897
+  },
+  {
+    "text": " sabotage",
+    "startMs": 64720,
+    "endMs": 65380,
+    "timestampMs": 65050,
+    "confidence": 0.9979
+  },
+  {
+    "text": " foreign",
+    "startMs": 65380,
+    "endMs": 65680,
+    "timestampMs": 65530,
+    "confidence": 0.9966
+  },
+  {
+    "text": " mining",
+    "startMs": 65680,
+    "endMs": 66020,
+    "timestampMs": 65850,
+    "confidence": 0.987
+  },
+  {
+    "text": " deals,",
+    "startMs": 66020,
+    "endMs": 66360,
+    "timestampMs": 66190,
+    "confidence": 0.9977
+  },
+  {
+    "text": " while",
+    "startMs": 66680,
+    "endMs": 66860,
+    "timestampMs": 66770,
+    "confidence": 0.997
+  },
+  {
+    "text": " Kabul",
+    "startMs": 66860,
+    "endMs": 67220,
+    "timestampMs": 67040,
+    "confidence": 0.9886
+  },
+  {
+    "text": " accuses",
+    "startMs": 67220,
+    "endMs": 67620,
+    "timestampMs": 67420,
+    "confidence": 0.9959
+  },
+  {
+    "text": " Pakistan",
+    "startMs": 67620,
+    "endMs": 68040,
+    "timestampMs": 67830,
+    "confidence": 0.9991
+  },
+  {
+    "text": " of",
+    "startMs": 68040,
+    "endMs": 68580,
+    "timestampMs": 68310,
+    "confidence": 0.9979
+  },
+  {
+    "text": " allowing",
+    "startMs": 68580,
+    "endMs": 68820,
+    "timestampMs": 68700,
+    "confidence": 0.9935
+  },
+  {
+    "text": " extremist",
+    "startMs": 68820,
+    "endMs": 69460,
+    "timestampMs": 69140,
+    "confidence": 0.9715
+  },
+  {
+    "text": " fighters",
+    "startMs": 69460,
+    "endMs": 69780,
+    "timestampMs": 69620,
+    "confidence": 0.9958
+  },
+  {
+    "text": " across",
+    "startMs": 69780,
+    "endMs": 70120,
+    "timestampMs": 69950,
+    "confidence": 0.9862
+  },
+  {
+    "text": " the",
+    "startMs": 70120,
+    "endMs": 70440,
+    "timestampMs": 70280,
+    "confidence": 0.9955
+  },
+  {
+    "text": " border.",
+    "startMs": 70440,
+    "endMs": 70660,
+    "timestampMs": 70550,
+    "confidence": 0.9985
+  },
+  {
+    "text": " Critics",
+    "startMs": 71140,
+    "endMs": 71520,
+    "timestampMs": 71330,
+    "confidence": 0.9858
+  },
+  {
+    "text": " suspect",
+    "startMs": 71520,
+    "endMs": 71820,
+    "timestampMs": 71670,
+    "confidence": 0.986
+  },
+  {
+    "text": " Islamabad’s",
+    "startMs": 71820,
+    "endMs": 72560,
+    "timestampMs": 72190,
+    "confidence": 0.9927
+  },
+  {
+    "text": " warning",
+    "startMs": 72560,
+    "endMs": 72820,
+    "timestampMs": 72690,
+    "confidence": 0.9951
+  },
+  {
+    "text": " to",
+    "startMs": 72820,
+    "endMs": 73020,
+    "timestampMs": 72920,
+    "confidence": 0.9976
+  },
+  {
+    "text": " Washington",
+    "startMs": 73020,
+    "endMs": 73480,
+    "timestampMs": 73250,
+    "confidence": 0.9987
+  },
+  {
+    "text": " is",
+    "startMs": 73480,
+    "endMs": 73760,
+    "timestampMs": 73620,
+    "confidence": 0.9956
+  },
+  {
+    "text": " a",
+    "startMs": 73760,
+    "endMs": 73880,
+    "timestampMs": 73820,
+    "confidence": 0.9934
+  },
+  {
+    "text": " calculated",
+    "startMs": 73880,
+    "endMs": 74420,
+    "timestampMs": 74150,
+    "confidence": 0.9706
+  },
+  {
+    "text": " play",
+    "startMs": 74420,
+    "endMs": 74820,
+    "timestampMs": 74620,
+    "confidence": 0.9943
+  },
+  {
+    "text": " to",
+    "startMs": 74820,
+    "endMs": 75220,
+    "timestampMs": 75020,
+    "confidence": 0.9969
+  },
+  {
+    "text": " pull",
+    "startMs": 75220,
+    "endMs": 75420,
+    "timestampMs": 75320,
+    "confidence": 0.9723
+  },
+  {
+    "text": " U.S.",
+    "startMs": 75420,
+    "endMs": 75820,
+    "timestampMs": 75620,
+    "confidence": null
+  },
+  {
+    "text": " backing",
+    "startMs": 75820,
+    "endMs": 76120,
+    "timestampMs": 75970,
+    "confidence": 0.9828
+  },
+  {
+    "text": " back",
+    "startMs": 76120,
+    "endMs": 76460,
+    "timestampMs": 76290,
+    "confidence": 0.9893
+  },
+  {
+    "text": " into",
+    "startMs": 76460,
+    "endMs": 76720,
+    "timestampMs": 76590,
+    "confidence": 0.9924
+  },
+  {
+    "text": " its",
+    "startMs": 76720,
+    "endMs": 76860,
+    "timestampMs": 76790,
+    "confidence": 0.9933
+  },
+  {
+    "text": " corner.",
+    "startMs": 76860,
+    "endMs": 77200,
+    "timestampMs": 77030,
+    "confidence": 0.9957
+  },
+  {
+    "text": " Full",
+    "startMs": 77700,
+    "endMs": 77960,
+    "timestampMs": 77830,
+    "confidence": 0.9808
+  },
+  {
+    "text": " escalation",
+    "startMs": 77960,
+    "endMs": 78540,
+    "timestampMs": 78250,
+    "confidence": 0.9505
+  },
+  {
+    "text": " risks",
+    "startMs": 78540,
+    "endMs": 78800,
+    "timestampMs": 78670,
+    "confidence": 0.9887
+  },
+  {
+    "text": " a",
+    "startMs": 78800,
+    "endMs": 79040,
+    "timestampMs": 78920,
+    "confidence": 0.9916
+  },
+  {
+    "text": " blockade",
+    "startMs": 79040,
+    "endMs": 79500,
+    "timestampMs": 79270,
+    "confidence": 0.9968
+  },
+  {
+    "text": " cutting",
+    "startMs": 79500,
+    "endMs": 79780,
+    "timestampMs": 79640,
+    "confidence": 0.98
+  },
+  {
+    "text": " off",
+    "startMs": 79780,
+    "endMs": 80040,
+    "timestampMs": 79910,
+    "confidence": 0.9757
+  },
+  {
+    "text": " landlocked",
+    "startMs": 80040,
+    "endMs": 80640,
+    "timestampMs": 80340,
+    "confidence": 0.8823
+  },
+  {
+    "text": " Afghanistan,",
+    "startMs": 80640,
+    "endMs": 81100,
+    "timestampMs": 80870,
+    "confidence": 0.9754
+  },
+  {
+    "text": " a",
+    "startMs": 81560,
+    "endMs": 81660,
+    "timestampMs": 81610,
+    "confidence": 0.986
+  },
+  {
+    "text": " refugee",
+    "startMs": 81660,
+    "endMs": 82040,
+    "timestampMs": 81850,
+    "confidence": 0.9932
+  },
+  {
+    "text": " surge,",
+    "startMs": 82040,
+    "endMs": 82500,
+    "timestampMs": 82270,
+    "confidence": 0.9881
+  },
+  {
+    "text": " and",
+    "startMs": 82760,
+    "endMs": 82840,
+    "timestampMs": 82800,
+    "confidence": 0.9685
+  },
+  {
+    "text": " multi-front",
+    "startMs": 82840,
+    "endMs": 83400,
+    "timestampMs": 83120,
+    "confidence": null
+  },
+  {
+    "text": " unrest",
+    "startMs": 83400,
+    "endMs": 83860,
+    "timestampMs": 83630,
+    "confidence": 0.9207
+  },
+  {
+    "text": " destabilizing",
+    "startMs": 83860,
+    "endMs": 84780,
+    "timestampMs": 84320,
+    "confidence": 0.9459
+  },
+  {
+    "text": " nuclear-capable",
+    "startMs": 84780,
+    "endMs": 85700,
+    "timestampMs": 85240,
+    "confidence": null
+  },
+  {
+    "text": " Pakistan",
+    "startMs": 85700,
+    "endMs": 86240,
+    "timestampMs": 85970,
+    "confidence": 0.9979
+  },
+  {
+    "text": " -",
+    "startMs": 86240,
+    "endMs": 86620,
+    "timestampMs": 86430,
+    "confidence": null
+  },
+  {
+    "text": " pulling",
+    "startMs": 86620,
+    "endMs": 86800,
+    "timestampMs": 86710,
+    "confidence": 0.9916
+  },
+  {
+    "text": " China,",
+    "startMs": 86800,
+    "endMs": 87180,
+    "timestampMs": 86990,
+    "confidence": 0.997
+  },
+  {
+    "text": " Iran,",
+    "startMs": 87440,
+    "endMs": 87620,
+    "timestampMs": 87530,
+    "confidence": 0.9988
+  },
+  {
+    "text": " and",
+    "startMs": 87900,
+    "endMs": 88040,
+    "timestampMs": 87970,
+    "confidence": 0.9939
+  },
+  {
+    "text": " the",
+    "startMs": 88040,
+    "endMs": 88160,
+    "timestampMs": 88100,
+    "confidence": 0.9969
+  },
+  {
+    "text": " U.S.",
+    "startMs": 88160,
+    "endMs": 88560,
+    "timestampMs": 88360,
+    "confidence": null
+  },
+  {
+    "text": " into",
+    "startMs": 88680,
+    "endMs": 88940,
+    "timestampMs": 88810,
+    "confidence": 0.9851
+  },
+  {
+    "text": " a",
+    "startMs": 88940,
+    "endMs": 89080,
+    "timestampMs": 89010,
+    "confidence": 0.9977
+  },
+  {
+    "text": " wider",
+    "startMs": 89080,
+    "endMs": 89400,
+    "timestampMs": 89240,
+    "confidence": 0.9935
+  },
+  {
+    "text": " regional",
+    "startMs": 89400,
+    "endMs": 89860,
+    "timestampMs": 89630,
+    "confidence": 0.9822
+  },
+  {
+    "text": " clash.",
+    "startMs": 89860,
+    "endMs": 90320,
+    "timestampMs": 90090,
+    "confidence": 0.9849
+  },
+  {
+    "text": " When",
+    "startMs": 90920,
+    "endMs": 91120,
+    "timestampMs": 91020,
+    "confidence": 0.9839
+  },
+  {
+    "text": " a",
+    "startMs": 91120,
+    "endMs": 91220,
+    "timestampMs": 91170,
+    "confidence": 0.9973
+  },
+  {
+    "text": " twenty-year",
+    "startMs": 91220,
+    "endMs": 91940,
+    "timestampMs": 91580,
+    "confidence": null
+  },
+  {
+    "text": " geopolitical",
+    "startMs": 91940,
+    "endMs": 92600,
+    "timestampMs": 92270,
+    "confidence": 0.9879
+  },
+  {
+    "text": " strategy",
+    "startMs": 92600,
+    "endMs": 93000,
+    "timestampMs": 92800,
+    "confidence": 0.9989
+  },
+  {
+    "text": " turns",
+    "startMs": 93000,
+    "endMs": 93320,
+    "timestampMs": 93160,
+    "confidence": 0.9968
+  },
+  {
+    "text": " into",
+    "startMs": 93320,
+    "endMs": 93500,
+    "timestampMs": 93410,
+    "confidence": 0.9932
+  },
+  {
+    "text": " drone",
+    "startMs": 93500,
+    "endMs": 93800,
+    "timestampMs": 93650,
+    "confidence": 0.9977
+  },
+  {
+    "text": " strikes",
+    "startMs": 93800,
+    "endMs": 94100,
+    "timestampMs": 93950,
+    "confidence": 0.9977
+  },
+  {
+    "text": " on",
+    "startMs": 94100,
+    "endMs": 94320,
+    "timestampMs": 94210,
+    "confidence": 0.9968
+  },
+  {
+    "text": " your",
+    "startMs": 94320,
+    "endMs": 94420,
+    "timestampMs": 94370,
+    "confidence": 0.9923
+  },
+  {
+    "text": " own",
+    "startMs": 94420,
+    "endMs": 94560,
+    "timestampMs": 94490,
+    "confidence": 0.9965
+  },
+  {
+    "text": " soil",
+    "startMs": 94560,
+    "endMs": 94900,
+    "timestampMs": 94730,
+    "confidence": 0.9993
+  },
+  {
+    "text": " -",
+    "startMs": 94900,
+    "endMs": 95380,
+    "timestampMs": 95140,
+    "confidence": null
+  },
+  {
+    "text": " who",
+    "startMs": 95380,
+    "endMs": 95540,
+    "timestampMs": 95460,
+    "confidence": 0.9954
+  },
+  {
+    "text": " is",
+    "startMs": 95540,
+    "endMs": 95760,
+    "timestampMs": 95650,
+    "confidence": 0.9682
+  },
+  {
+    "text": " really",
+    "startMs": 95760,
+    "endMs": 96160,
+    "timestampMs": 95960,
+    "confidence": 0.9687
+  },
+  {
+    "text": " in",
+    "startMs": 96160,
+    "endMs": 96340,
+    "timestampMs": 96250,
+    "confidence": 0.999
+  },
+  {
+    "text": " control?",
+    "startMs": 96340,
+    "endMs": 96680,
+    "timestampMs": 96510,
+    "confidence": 0.9989
+  }
+]

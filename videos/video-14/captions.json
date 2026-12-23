@@ -1,0 +1,1500 @@
+[
+  {
+    "text": "One",
+    "startMs": 0,
+    "endMs": 140,
+    "timestampMs": 70,
+    "confidence": 0.9031
+  },
+  {
+    "text": " of",
+    "startMs": 140,
+    "endMs": 260,
+    "timestampMs": 200,
+    "confidence": 0.9979
+  },
+  {
+    "text": " the",
+    "startMs": 260,
+    "endMs": 360,
+    "timestampMs": 310,
+    "confidence": 0.9994
+  },
+  {
+    "text": " richest",
+    "startMs": 360,
+    "endMs": 760,
+    "timestampMs": 560,
+    "confidence": 0.9972
+  },
+  {
+    "text": " energy",
+    "startMs": 760,
+    "endMs": 1260,
+    "timestampMs": 1010,
+    "confidence": 0.9917
+  },
+  {
+    "text": " superpowers",
+    "startMs": 1260,
+    "endMs": 1940,
+    "timestampMs": 1600,
+    "confidence": 0.9581
+  },
+  {
+    "text": " on",
+    "startMs": 1940,
+    "endMs": 2200,
+    "timestampMs": 2070,
+    "confidence": 0.9953
+  },
+  {
+    "text": " Earth",
+    "startMs": 2200,
+    "endMs": 2540,
+    "timestampMs": 2370,
+    "confidence": 0.3932
+  },
+  {
+    "text": " just",
+    "startMs": 2540,
+    "endMs": 2940,
+    "timestampMs": 2740,
+    "confidence": 0.8739
+  },
+  {
+    "text": " shut",
+    "startMs": 2940,
+    "endMs": 3360,
+    "timestampMs": 3150,
+    "confidence": 0.9913
+  },
+  {
+    "text": " down",
+    "startMs": 3360,
+    "endMs": 3940,
+    "timestampMs": 3650,
+    "confidence": null
+  },
+  {
+    "text": " twice",
+    "startMs": 3940,
+    "endMs": 4520,
+    "timestampMs": 4230,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 4520,
+    "endMs": 4840,
+    "timestampMs": 4680,
+    "confidence": 0.5953
+  },
+  {
+    "text": " four",
+    "startMs": 4840,
+    "endMs": 5060,
+    "timestampMs": 4950,
+    "confidence": 0.9215
+  },
+  {
+    "text": " days.",
+    "startMs": 5060,
+    "endMs": 5280,
+    "timestampMs": 5170,
+    "confidence": 0.9979
+  },
+  {
+    "text": " Iran",
+    "startMs": 5940,
+    "endMs": 6420,
+    "timestampMs": 6180,
+    "confidence": 0.999
+  },
+  {
+    "text": " sits",
+    "startMs": 6420,
+    "endMs": 6720,
+    "timestampMs": 6570,
+    "confidence": 0.9909
+  },
+  {
+    "text": " on",
+    "startMs": 6720,
+    "endMs": 6900,
+    "timestampMs": 6810,
+    "confidence": 0.9947
+  },
+  {
+    "text": " the",
+    "startMs": 6900,
+    "endMs": 7020,
+    "timestampMs": 6960,
+    "confidence": 0.9877
+  },
+  {
+    "text": " world’s",
+    "startMs": 7020,
+    "endMs": 7340,
+    "timestampMs": 7180,
+    "confidence": 0.9905
+  },
+  {
+    "text": " second-largest",
+    "startMs": 7340,
+    "endMs": 7960,
+    "timestampMs": 7650,
+    "confidence": null
+  },
+  {
+    "text": " natural",
+    "startMs": 7960,
+    "endMs": 8280,
+    "timestampMs": 8120,
+    "confidence": 0.9761
+  },
+  {
+    "text": " gas",
+    "startMs": 8280,
+    "endMs": 8620,
+    "timestampMs": 8450,
+    "confidence": 0.9993
+  },
+  {
+    "text": " reserves.",
+    "startMs": 8620,
+    "endMs": 8980,
+    "timestampMs": 8800,
+    "confidence": 0.9947
+  },
+  {
+    "text": " Yet",
+    "startMs": 9500,
+    "endMs": 9680,
+    "timestampMs": 9590,
+    "confidence": 0.9955
+  },
+  {
+    "text": " Tehran",
+    "startMs": 9680,
+    "endMs": 10220,
+    "timestampMs": 9950,
+    "confidence": 0.9948
+  },
+  {
+    "text": " closed",
+    "startMs": 10220,
+    "endMs": 10600,
+    "timestampMs": 10410,
+    "confidence": 0.9941
+  },
+  {
+    "text": " offices,",
+    "startMs": 10600,
+    "endMs": 11060,
+    "timestampMs": 10830,
+    "confidence": 0.9876
+  },
+  {
+    "text": " schools,",
+    "startMs": 11460,
+    "endMs": 11700,
+    "timestampMs": 11580,
+    "confidence": 0.9985
+  },
+  {
+    "text": " and",
+    "startMs": 11940,
+    "endMs": 12060,
+    "timestampMs": 12000,
+    "confidence": 0.9958
+  },
+  {
+    "text": " factories",
+    "startMs": 12060,
+    "endMs": 12480,
+    "timestampMs": 12270,
+    "confidence": 0.9996
+  },
+  {
+    "text": " just",
+    "startMs": 12480,
+    "endMs": 12900,
+    "timestampMs": 12690,
+    "confidence": 0.914
+  },
+  {
+    "text": " to",
+    "startMs": 12900,
+    "endMs": 13040,
+    "timestampMs": 12970,
+    "confidence": 0.9954
+  },
+  {
+    "text": " keep",
+    "startMs": 13040,
+    "endMs": 13240,
+    "timestampMs": 13140,
+    "confidence": 0.9988
+  },
+  {
+    "text": " homes",
+    "startMs": 13240,
+    "endMs": 13520,
+    "timestampMs": 13380,
+    "confidence": 0.9893
+  },
+  {
+    "text": " warm—sparking",
+    "startMs": 13520,
+    "endMs": 14600,
+    "timestampMs": 14060,
+    "confidence": null
+  },
+  {
+    "text": " fury",
+    "startMs": 14600,
+    "endMs": 15020,
+    "timestampMs": 14810,
+    "confidence": 0.9834
+  },
+  {
+    "text": " across",
+    "startMs": 15020,
+    "endMs": 15360,
+    "timestampMs": 15190,
+    "confidence": 0.9909
+  },
+  {
+    "text": " the",
+    "startMs": 15360,
+    "endMs": 15580,
+    "timestampMs": 15470,
+    "confidence": 0.9975
+  },
+  {
+    "text": " country.",
+    "startMs": 15580,
+    "endMs": 15840,
+    "timestampMs": 15710,
+    "confidence": 0.999
+  },
+  {
+    "text": " On",
+    "startMs": 16500,
+    "endMs": 16660,
+    "timestampMs": 16580,
+    "confidence": 0.9946
+  },
+  {
+    "text": " December",
+    "startMs": 16660,
+    "endMs": 16920,
+    "timestampMs": 16790,
+    "confidence": 0.8562
+  },
+  {
+    "text": " 9th",
+    "startMs": 16920,
+    "endMs": 17220,
+    "timestampMs": 17070,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 17220,
+    "endMs": 17560,
+    "timestampMs": 17390,
+    "confidence": 0.3774
+  },
+  {
+    "text": " 12th,",
+    "startMs": 17560,
+    "endMs": 17820,
+    "timestampMs": 17690,
+    "confidence": null
+  },
+  {
+    "text": " officials",
+    "startMs": 18180,
+    "endMs": 18380,
+    "timestampMs": 18280,
+    "confidence": 0.9993
+  },
+  {
+    "text": " ordered",
+    "startMs": 18380,
+    "endMs": 18780,
+    "timestampMs": 18580,
+    "confidence": 0.9947
+  },
+  {
+    "text": " nationwide",
+    "startMs": 18780,
+    "endMs": 19340,
+    "timestampMs": 19060,
+    "confidence": 0.9792
+  },
+  {
+    "text": " shutdowns",
+    "startMs": 19340,
+    "endMs": 20220,
+    "timestampMs": 19780,
+    "confidence": 0.9562
+  },
+  {
+    "text": " to",
+    "startMs": 20220,
+    "endMs": 20300,
+    "timestampMs": 20260,
+    "confidence": 0.9985
+  },
+  {
+    "text": " cut",
+    "startMs": 20300,
+    "endMs": 20480,
+    "timestampMs": 20390,
+    "confidence": 0.9984
+  },
+  {
+    "text": " energy",
+    "startMs": 20480,
+    "endMs": 20780,
+    "timestampMs": 20630,
+    "confidence": 0.999
+  },
+  {
+    "text": " use",
+    "startMs": 20780,
+    "endMs": 21100,
+    "timestampMs": 20940,
+    "confidence": 0.9746
+  },
+  {
+    "text": " by",
+    "startMs": 21100,
+    "endMs": 21300,
+    "timestampMs": 21200,
+    "confidence": 0.9978
+  },
+  {
+    "text": " 20",
+    "startMs": 21300,
+    "endMs": 21660,
+    "timestampMs": 21480,
+    "confidence": 0.9794
+  },
+  {
+    "text": " percent.",
+    "startMs": 21660,
+    "endMs": 22100,
+    "timestampMs": 21880,
+    "confidence": 0.2635
+  },
+  {
+    "text": " Classes",
+    "startMs": 22740,
+    "endMs": 23140,
+    "timestampMs": 22940,
+    "confidence": 0.9831
+  },
+  {
+    "text": " moved",
+    "startMs": 23140,
+    "endMs": 23300,
+    "timestampMs": 23220,
+    "confidence": 0.9949
+  },
+  {
+    "text": " online",
+    "startMs": 23300,
+    "endMs": 23700,
+    "timestampMs": 23500,
+    "confidence": 0.9874
+  },
+  {
+    "text": " across",
+    "startMs": 23700,
+    "endMs": 23940,
+    "timestampMs": 23820,
+    "confidence": 0.9913
+  },
+  {
+    "text": " 29",
+    "startMs": 23940,
+    "endMs": 24540,
+    "timestampMs": 24240,
+    "confidence": 0.9872
+  },
+  {
+    "text": " of",
+    "startMs": 24540,
+    "endMs": 24800,
+    "timestampMs": 24670,
+    "confidence": 0.9695
+  },
+  {
+    "text": " Iran’s",
+    "startMs": 24800,
+    "endMs": 25180,
+    "timestampMs": 24990,
+    "confidence": 0.9983
+  },
+  {
+    "text": " 31",
+    "startMs": 25180,
+    "endMs": 25600,
+    "timestampMs": 25390,
+    "confidence": 0.9918
+  },
+  {
+    "text": " provinces,",
+    "startMs": 25600,
+    "endMs": 26140,
+    "timestampMs": 25870,
+    "confidence": 0.9983
+  },
+  {
+    "text": " with",
+    "startMs": 26600,
+    "endMs": 26780,
+    "timestampMs": 26690,
+    "confidence": 0.9972
+  },
+  {
+    "text": " unheated",
+    "startMs": 26780,
+    "endMs": 27300,
+    "timestampMs": 27040,
+    "confidence": null
+  },
+  {
+    "text": " student",
+    "startMs": 27300,
+    "endMs": 27600,
+    "timestampMs": 27450,
+    "confidence": 0.9759
+  },
+  {
+    "text": " dorms",
+    "startMs": 27600,
+    "endMs": 28060,
+    "timestampMs": 27830,
+    "confidence": 0.9942
+  },
+  {
+    "text": " locked",
+    "startMs": 28060,
+    "endMs": 28300,
+    "timestampMs": 28180,
+    "confidence": 0.4175
+  },
+  {
+    "text": " down",
+    "startMs": 28300,
+    "endMs": 28580,
+    "timestampMs": 28440,
+    "confidence": 0.9853
+  },
+  {
+    "text": " until",
+    "startMs": 28580,
+    "endMs": 28820,
+    "timestampMs": 28700,
+    "confidence": 0.9797
+  },
+  {
+    "text": " December",
+    "startMs": 28820,
+    "endMs": 29120,
+    "timestampMs": 28970,
+    "confidence": 0.8212
+  },
+  {
+    "text": " 21st.",
+    "startMs": 29120,
+    "endMs": 29640,
+    "timestampMs": 29380,
+    "confidence": null
+  },
+  {
+    "text": " Meanwhile,",
+    "startMs": 30300,
+    "endMs": 30680,
+    "timestampMs": 30490,
+    "confidence": 0.9856
+  },
+  {
+    "text": " factories",
+    "startMs": 31120,
+    "endMs": 31360,
+    "timestampMs": 31240,
+    "confidence": 0.9924
+  },
+  {
+    "text": " took",
+    "startMs": 31360,
+    "endMs": 31620,
+    "timestampMs": 31490,
+    "confidence": 0.9962
+  },
+  {
+    "text": " 60",
+    "startMs": 31620,
+    "endMs": 32020,
+    "timestampMs": 31820,
+    "confidence": 0.9803
+  },
+  {
+    "text": " percent",
+    "startMs": 32020,
+    "endMs": 32320,
+    "timestampMs": 32170,
+    "confidence": 0.3426
+  },
+  {
+    "text": " of",
+    "startMs": 32320,
+    "endMs": 32440,
+    "timestampMs": 32380,
+    "confidence": 0.986
+  },
+  {
+    "text": " power",
+    "startMs": 32440,
+    "endMs": 32700,
+    "timestampMs": 32570,
+    "confidence": 0.9848
+  },
+  {
+    "text": " rationing—and",
+    "startMs": 32700,
+    "endMs": 33680,
+    "timestampMs": 33190,
+    "confidence": null
+  },
+  {
+    "text": " President",
+    "startMs": 33680,
+    "endMs": 34020,
+    "timestampMs": 33850,
+    "confidence": 0.9399
+  },
+  {
+    "text": " Masoud",
+    "startMs": 34020,
+    "endMs": 34400,
+    "timestampMs": 34210,
+    "confidence": 0.5866
+  },
+  {
+    "text": " Pezeshkian",
+    "startMs": 34400,
+    "endMs": 34980,
+    "timestampMs": 34690,
+    "confidence": null
+  },
+  {
+    "text": " was",
+    "startMs": 34980,
+    "endMs": 35240,
+    "timestampMs": 35110,
+    "confidence": 0.9948
+  },
+  {
+    "text": " mocked",
+    "startMs": 35240,
+    "endMs": 35600,
+    "timestampMs": 35420,
+    "confidence": 0.9843
+  },
+  {
+    "text": " online",
+    "startMs": 35600,
+    "endMs": 36060,
+    "timestampMs": 35830,
+    "confidence": 0.9959
+  },
+  {
+    "text": " after",
+    "startMs": 36060,
+    "endMs": 36420,
+    "timestampMs": 36240,
+    "confidence": 0.9834
+  },
+  {
+    "text": " posing",
+    "startMs": 36420,
+    "endMs": 36740,
+    "timestampMs": 36580,
+    "confidence": 0.9884
+  },
+  {
+    "text": " by",
+    "startMs": 36740,
+    "endMs": 36940,
+    "timestampMs": 36840,
+    "confidence": 0.9849
+  },
+  {
+    "text": " a",
+    "startMs": 36940,
+    "endMs": 37080,
+    "timestampMs": 37010,
+    "confidence": 0.9949
+  },
+  {
+    "text": " single",
+    "startMs": 37080,
+    "endMs": 37340,
+    "timestampMs": 37210,
+    "confidence": 0.9952
+  },
+  {
+    "text": " desk",
+    "startMs": 37340,
+    "endMs": 37600,
+    "timestampMs": 37470,
+    "confidence": 0.9281
+  },
+  {
+    "text": " lamp",
+    "startMs": 37600,
+    "endMs": 37820,
+    "timestampMs": 37710,
+    "confidence": 0.9494
+  },
+  {
+    "text": " in",
+    "startMs": 37820,
+    "endMs": 38000,
+    "timestampMs": 37910,
+    "confidence": 0.9966
+  },
+  {
+    "text": " a",
+    "startMs": 38000,
+    "endMs": 38100,
+    "timestampMs": 38050,
+    "confidence": 0.9205
+  },
+  {
+    "text": " dark",
+    "startMs": 38100,
+    "endMs": 38260,
+    "timestampMs": 38180,
+    "confidence": 0.9952
+  },
+  {
+    "text": " office,",
+    "startMs": 38260,
+    "endMs": 38640,
+    "timestampMs": 38450,
+    "confidence": 0.9897
+  },
+  {
+    "text": " accused",
+    "startMs": 39120,
+    "endMs": 39440,
+    "timestampMs": 39280,
+    "confidence": 0.993
+  },
+  {
+    "text": " of",
+    "startMs": 39440,
+    "endMs": 39760,
+    "timestampMs": 39600,
+    "confidence": 0.999
+  },
+  {
+    "text": " \"normalizing",
+    "startMs": 39760,
+    "endMs": 40380,
+    "timestampMs": 40070,
+    "confidence": 0.9226
+  },
+  {
+    "text": " poverty.\"",
+    "startMs": 40380,
+    "endMs": 40780,
+    "timestampMs": 40580,
+    "confidence": 0.9987
+  },
+  {
+    "text": " So",
+    "startMs": 41480,
+    "endMs": 41660,
+    "timestampMs": 41570,
+    "confidence": 0.9479
+  },
+  {
+    "text": " why",
+    "startMs": 41660,
+    "endMs": 41860,
+    "timestampMs": 41760,
+    "confidence": 0.8654
+  },
+  {
+    "text": " is",
+    "startMs": 41860,
+    "endMs": 42020,
+    "timestampMs": 41940,
+    "confidence": 0.9909
+  },
+  {
+    "text": " an",
+    "startMs": 42020,
+    "endMs": 42160,
+    "timestampMs": 42090,
+    "confidence": 0.9924
+  },
+  {
+    "text": " oil",
+    "startMs": 42160,
+    "endMs": 42340,
+    "timestampMs": 42250,
+    "confidence": 0.9956
+  },
+  {
+    "text": " giant",
+    "startMs": 42340,
+    "endMs": 42740,
+    "timestampMs": 42540,
+    "confidence": 0.9989
+  },
+  {
+    "text": " running",
+    "startMs": 42740,
+    "endMs": 43040,
+    "timestampMs": 42890,
+    "confidence": 0.996
+  },
+  {
+    "text": " on",
+    "startMs": 43040,
+    "endMs": 43220,
+    "timestampMs": 43130,
+    "confidence": 0.9904
+  },
+  {
+    "text": " empty?",
+    "startMs": 43220,
+    "endMs": 43400,
+    "timestampMs": 43310,
+    "confidence": 0.9912
+  },
+  {
+    "text": " First,",
+    "startMs": 44240,
+    "endMs": 44460,
+    "timestampMs": 44350,
+    "confidence": 0.9691
+  },
+  {
+    "text": " U.S.",
+    "startMs": 44800,
+    "endMs": 45140,
+    "timestampMs": 44970,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 45160,
+    "endMs": 45220,
+    "timestampMs": 45190,
+    "confidence": 0.9889
+  },
+  {
+    "text": " Israeli",
+    "startMs": 45220,
+    "endMs": 45440,
+    "timestampMs": 45330,
+    "confidence": 0.9647
+  },
+  {
+    "text": " strikes",
+    "startMs": 45440,
+    "endMs": 45980,
+    "timestampMs": 45710,
+    "confidence": 0.9728
+  },
+  {
+    "text": " damaged",
+    "startMs": 45980,
+    "endMs": 46380,
+    "timestampMs": 46180,
+    "confidence": 0.9955
+  },
+  {
+    "text": " gas",
+    "startMs": 46380,
+    "endMs": 46700,
+    "timestampMs": 46540,
+    "confidence": 0.9991
+  },
+  {
+    "text": " processing",
+    "startMs": 46700,
+    "endMs": 47140,
+    "timestampMs": 46920,
+    "confidence": 0.755
+  },
+  {
+    "text": " plants",
+    "startMs": 47140,
+    "endMs": 47620,
+    "timestampMs": 47380,
+    "confidence": 0.9949
+  },
+  {
+    "text": " at",
+    "startMs": 47620,
+    "endMs": 47780,
+    "timestampMs": 47700,
+    "confidence": 0.9932
+  },
+  {
+    "text": " South",
+    "startMs": 47780,
+    "endMs": 48000,
+    "timestampMs": 47890,
+    "confidence": 0.8505
+  },
+  {
+    "text": " Pars,",
+    "startMs": 48000,
+    "endMs": 48260,
+    "timestampMs": 48130,
+    "confidence": 0.1786
+  },
+  {
+    "text": " while",
+    "startMs": 48860,
+    "endMs": 49040,
+    "timestampMs": 48950,
+    "confidence": 0.9951
+  },
+  {
+    "text": " Washington’s",
+    "startMs": 49040,
+    "endMs": 49600,
+    "timestampMs": 49320,
+    "confidence": 0.9939
+  },
+  {
+    "text": " naval",
+    "startMs": 49600,
+    "endMs": 49800,
+    "timestampMs": 49700,
+    "confidence": 0.5616
+  },
+  {
+    "text": " blockade",
+    "startMs": 49800,
+    "endMs": 50320,
+    "timestampMs": 50060,
+    "confidence": 0.9962
+  },
+  {
+    "text": " choked",
+    "startMs": 50320,
+    "endMs": 50660,
+    "timestampMs": 50490,
+    "confidence": 0.9866
+  },
+  {
+    "text": " off",
+    "startMs": 50660,
+    "endMs": 50840,
+    "timestampMs": 50750,
+    "confidence": 0.9895
+  },
+  {
+    "text": " oil",
+    "startMs": 50840,
+    "endMs": 51120,
+    "timestampMs": 50980,
+    "confidence": 0.9952
+  },
+  {
+    "text": " exports—crashing",
+    "startMs": 51120,
+    "endMs": 52200,
+    "timestampMs": 51660,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 52200,
+    "endMs": 52380,
+    "timestampMs": 52290,
+    "confidence": 0.5054
+  },
+  {
+    "text": " rial",
+    "startMs": 52380,
+    "endMs": 52660,
+    "timestampMs": 52520,
+    "confidence": null
+  },
+  {
+    "text": " past",
+    "startMs": 52660,
+    "endMs": 53000,
+    "timestampMs": 52830,
+    "confidence": 0.8054
+  },
+  {
+    "text": " 3",
+    "startMs": 53000,
+    "endMs": 53400,
+    "timestampMs": 53200,
+    "confidence": 0.681
+  },
+  {
+    "text": " million",
+    "startMs": 53400,
+    "endMs": 53720,
+    "timestampMs": 53560,
+    "confidence": 0.9744
+  },
+  {
+    "text": " per",
+    "startMs": 53720,
+    "endMs": 53940,
+    "timestampMs": 53830,
+    "confidence": 0.7888
+  },
+  {
+    "text": " dollar.",
+    "startMs": 53940,
+    "endMs": 54220,
+    "timestampMs": 54080,
+    "confidence": 0.9891
+  },
+  {
+    "text": " Second,",
+    "startMs": 54740,
+    "endMs": 55120,
+    "timestampMs": 54930,
+    "confidence": 0.9023
+  },
+  {
+    "text": " critics",
+    "startMs": 55500,
+    "endMs": 55680,
+    "timestampMs": 55590,
+    "confidence": 0.9606
+  },
+  {
+    "text": " point",
+    "startMs": 55680,
+    "endMs": 55960,
+    "timestampMs": 55820,
+    "confidence": 0.9989
+  },
+  {
+    "text": " to",
+    "startMs": 55960,
+    "endMs": 56100,
+    "timestampMs": 56030,
+    "confidence": 0.9952
+  },
+  {
+    "text": " massive",
+    "startMs": 56100,
+    "endMs": 56460,
+    "timestampMs": 56280,
+    "confidence": 0.9952
+  },
+  {
+    "text": " state",
+    "startMs": 56460,
+    "endMs": 56720,
+    "timestampMs": 56590,
+    "confidence": 0.9709
+  },
+  {
+    "text": " waste:",
+    "startMs": 56720,
+    "endMs": 57060,
+    "timestampMs": 56890,
+    "confidence": 0.9768
+  },
+  {
+    "text": " billions",
+    "startMs": 57540,
+    "endMs": 57900,
+    "timestampMs": 57720,
+    "confidence": 0.9894
+  },
+  {
+    "text": " of",
+    "startMs": 57900,
+    "endMs": 58200,
+    "timestampMs": 58050,
+    "confidence": 0.9922
+  },
+  {
+    "text": " cubic",
+    "startMs": 58200,
+    "endMs": 58420,
+    "timestampMs": 58310,
+    "confidence": 0.9974
+  },
+  {
+    "text": " meters",
+    "startMs": 58420,
+    "endMs": 58780,
+    "timestampMs": 58600,
+    "confidence": 0.8676
+  },
+  {
+    "text": " of",
+    "startMs": 58780,
+    "endMs": 58960,
+    "timestampMs": 58870,
+    "confidence": 0.9975
+  },
+  {
+    "text": " gas",
+    "startMs": 58960,
+    "endMs": 59200,
+    "timestampMs": 59080,
+    "confidence": 0.9975
+  },
+  {
+    "text": " flared",
+    "startMs": 59200,
+    "endMs": 59540,
+    "timestampMs": 59370,
+    "confidence": 0.9893
+  },
+  {
+    "text": " off",
+    "startMs": 59540,
+    "endMs": 59720,
+    "timestampMs": 59630,
+    "confidence": 0.9852
+  },
+  {
+    "text": " every",
+    "startMs": 59720,
+    "endMs": 60020,
+    "timestampMs": 59870,
+    "confidence": 0.9946
+  },
+  {
+    "text": " year,",
+    "startMs": 60020,
+    "endMs": 60340,
+    "timestampMs": 60180,
+    "confidence": 0.9993
+  },
+  {
+    "text": " unauthorized",
+    "startMs": 60840,
+    "endMs": 61360,
+    "timestampMs": 61100,
+    "confidence": 0.9833
+  },
+  {
+    "text": " crypto-mining",
+    "startMs": 61360,
+    "endMs": 61900,
+    "timestampMs": 61630,
+    "confidence": null
+  },
+  {
+    "text": " farms",
+    "startMs": 61900,
+    "endMs": 62240,
+    "timestampMs": 62070,
+    "confidence": 0.9945
+  },
+  {
+    "text": " draining",
+    "startMs": 62240,
+    "endMs": 62560,
+    "timestampMs": 62400,
+    "confidence": 0.9961
+  },
+  {
+    "text": " power,",
+    "startMs": 62560,
+    "endMs": 63020,
+    "timestampMs": 62790,
+    "confidence": 0.9976
+  },
+  {
+    "text": " toxic",
+    "startMs": 63500,
+    "endMs": 63860,
+    "timestampMs": 63680,
+    "confidence": 0.9414
+  },
+  {
+    "text": " fuel",
+    "startMs": 63860,
+    "endMs": 64200,
+    "timestampMs": 64030,
+    "confidence": 0.9896
+  },
+  {
+    "text": " oil",
+    "startMs": 64200,
+    "endMs": 64520,
+    "timestampMs": 64360,
+    "confidence": 0.9049
+  },
+  {
+    "text": " choking",
+    "startMs": 64520,
+    "endMs": 64840,
+    "timestampMs": 64680,
+    "confidence": 0.9212
+  },
+  {
+    "text": " cities,",
+    "startMs": 64840,
+    "endMs": 65260,
+    "timestampMs": 65050,
+    "confidence": 0.9958
+  },
+  {
+    "text": " and",
+    "startMs": 65680,
+    "endMs": 65880,
+    "timestampMs": 65780,
+    "confidence": 0.9947
+  },
+  {
+    "text": " gas",
+    "startMs": 65880,
+    "endMs": 66120,
+    "timestampMs": 66000,
+    "confidence": 0.9928
+  },
+  {
+    "text": " still",
+    "startMs": 66120,
+    "endMs": 66360,
+    "timestampMs": 66240,
+    "confidence": 0.9925
+  },
+  {
+    "text": " piped",
+    "startMs": 66360,
+    "endMs": 66740,
+    "timestampMs": 66550,
+    "confidence": 0.9885
+  },
+  {
+    "text": " to",
+    "startMs": 66740,
+    "endMs": 66900,
+    "timestampMs": 66820,
+    "confidence": 0.9833
+  },
+  {
+    "text": " Turkey",
+    "startMs": 66900,
+    "endMs": 67100,
+    "timestampMs": 67000,
+    "confidence": 0.9591
+  },
+  {
+    "text": " and",
+    "startMs": 67100,
+    "endMs": 67380,
+    "timestampMs": 67240,
+    "confidence": 0.997
+  },
+  {
+    "text": " Iraq",
+    "startMs": 67380,
+    "endMs": 67620,
+    "timestampMs": 67500,
+    "confidence": 0.9975
+  },
+  {
+    "text": " for",
+    "startMs": 67620,
+    "endMs": 67780,
+    "timestampMs": 67700,
+    "confidence": 0.997
+  },
+  {
+    "text": " cash.",
+    "startMs": 67780,
+    "endMs": 68020,
+    "timestampMs": 67900,
+    "confidence": 0.9939
+  },
+  {
+    "text": " Officially,",
+    "startMs": 68700,
+    "endMs": 69200,
+    "timestampMs": 68950,
+    "confidence": 0.9936
+  },
+  {
+    "text": " Tehran",
+    "startMs": 69580,
+    "endMs": 69840,
+    "timestampMs": 69710,
+    "confidence": 0.9963
+  },
+  {
+    "text": " blames",
+    "startMs": 69840,
+    "endMs": 70120,
+    "timestampMs": 69980,
+    "confidence": 0.9896
+  },
+  {
+    "text": " cold",
+    "startMs": 70120,
+    "endMs": 70360,
+    "timestampMs": 70240,
+    "confidence": 0.9846
+  },
+  {
+    "text": " weather",
+    "startMs": 70360,
+    "endMs": 70620,
+    "timestampMs": 70490,
+    "confidence": 0.9852
+  },
+  {
+    "text": " and",
+    "startMs": 70620,
+    "endMs": 70840,
+    "timestampMs": 70730,
+    "confidence": 0.996
+  },
+  {
+    "text": " the",
+    "startMs": 70840,
+    "endMs": 70960,
+    "timestampMs": 70900,
+    "confidence": 0.995
+  },
+  {
+    "text": " flu.",
+    "startMs": 70960,
+    "endMs": 71260,
+    "timestampMs": 71110,
+    "confidence": 0.9946
+  },
+  {
+    "text": " Yet",
+    "startMs": 71660,
+    "endMs": 71880,
+    "timestampMs": 71770,
+    "confidence": 0.977
+  },
+  {
+    "text": " students",
+    "startMs": 71880,
+    "endMs": 72160,
+    "timestampMs": 72020,
+    "confidence": 0.967
+  },
+  {
+    "text": " suspect",
+    "startMs": 72160,
+    "endMs": 72560,
+    "timestampMs": 72360,
+    "confidence": 0.9938
+  },
+  {
+    "text": " officials",
+    "startMs": 72560,
+    "endMs": 72940,
+    "timestampMs": 72750,
+    "confidence": 0.9973
+  },
+  {
+    "text": " are",
+    "startMs": 72940,
+    "endMs": 73140,
+    "timestampMs": 73040,
+    "confidence": 0.9974
+  },
+  {
+    "text": " emptying",
+    "startMs": 73140,
+    "endMs": 73460,
+    "timestampMs": 73300,
+    "confidence": 0.9895
+  },
+  {
+    "text": " campuses",
+    "startMs": 73460,
+    "endMs": 73820,
+    "timestampMs": 73640,
+    "confidence": 0.9956
+  },
+  {
+    "text": " to",
+    "startMs": 73820,
+    "endMs": 74080,
+    "timestampMs": 73950,
+    "confidence": 0.9987
+  },
+  {
+    "text": " crush",
+    "startMs": 74080,
+    "endMs": 74360,
+    "timestampMs": 74220,
+    "confidence": 0.9927
+  },
+  {
+    "text": " protests",
+    "startMs": 74360,
+    "endMs": 74860,
+    "timestampMs": 74610,
+    "confidence": 0.9895
+  },
+  {
+    "text": " before",
+    "startMs": 74860,
+    "endMs": 75220,
+    "timestampMs": 75040,
+    "confidence": 0.9953
+  },
+  {
+    "text": " they",
+    "startMs": 75220,
+    "endMs": 75400,
+    "timestampMs": 75310,
+    "confidence": 0.9941
+  },
+  {
+    "text": " start—while",
+    "startMs": 75400,
+    "endMs": 76380,
+    "timestampMs": 75890,
+    "confidence": null
+  },
+  {
+    "text": " military",
+    "startMs": 76380,
+    "endMs": 76740,
+    "timestampMs": 76560,
+    "confidence": 0.9989
+  },
+  {
+    "text": " bases",
+    "startMs": 76740,
+    "endMs": 77060,
+    "timestampMs": 76900,
+    "confidence": 0.9953
+  },
+  {
+    "text": " stay",
+    "startMs": 77060,
+    "endMs": 77340,
+    "timestampMs": 77200,
+    "confidence": 0.9905
+  },
+  {
+    "text": " fully",
+    "startMs": 77340,
+    "endMs": 77660,
+    "timestampMs": 77500,
+    "confidence": 0.996
+  },
+  {
+    "text": " powered.",
+    "startMs": 77660,
+    "endMs": 77980,
+    "timestampMs": 77820,
+    "confidence": 0.7741
+  },
+  {
+    "text": " Is",
+    "startMs": 77980,
+    "endMs": 78860,
+    "timestampMs": 78420,
+    "confidence": 0.8113
+  },
+  {
+    "text": " Iran’s",
+    "startMs": 78860,
+    "endMs": 79280,
+    "timestampMs": 79070,
+    "confidence": 0.9772
+  },
+  {
+    "text": " grid",
+    "startMs": 79280,
+    "endMs": 79460,
+    "timestampMs": 79370,
+    "confidence": 0.9749
+  },
+  {
+    "text": " collapsing",
+    "startMs": 79460,
+    "endMs": 79980,
+    "timestampMs": 79720,
+    "confidence": 0.9975
+  },
+  {
+    "text": " from",
+    "startMs": 79980,
+    "endMs": 80220,
+    "timestampMs": 80100,
+    "confidence": 0.9941
+  },
+  {
+    "text": " war",
+    "startMs": 80220,
+    "endMs": 80500,
+    "timestampMs": 80360,
+    "confidence": 0.9939
+  },
+  {
+    "text": " and",
+    "startMs": 80500,
+    "endMs": 80640,
+    "timestampMs": 80570,
+    "confidence": 0.8946
+  },
+  {
+    "text": " sanctions—or",
+    "startMs": 80640,
+    "endMs": 81740,
+    "timestampMs": 81190,
+    "confidence": null
+  },
+  {
+    "text": " decades",
+    "startMs": 81740,
+    "endMs": 82060,
+    "timestampMs": 81900,
+    "confidence": 0.9523
+  },
+  {
+    "text": " of",
+    "startMs": 82060,
+    "endMs": 82340,
+    "timestampMs": 82200,
+    "confidence": 0.9964
+  },
+  {
+    "text": " regime",
+    "startMs": 82340,
+    "endMs": 82700,
+    "timestampMs": 82520,
+    "confidence": 0.9994
+  },
+  {
+    "text": " mismanagement?",
+    "startMs": 82700,
+    "endMs": 83260,
+    "timestampMs": 82980,
+    "confidence": 0.9884
+  }
+]

@@ -1,0 +1,1500 @@
+[
+  {
+    "text": "At",
+    "startMs": 0,
+    "endMs": 140,
+    "timestampMs": 70,
+    "confidence": 0.7485
+  },
+  {
+    "text": " 3:40",
+    "startMs": 140,
+    "endMs": 700,
+    "timestampMs": 420,
+    "confidence": null
+  },
+  {
+    "text": " AM",
+    "startMs": 700,
+    "endMs": 1260,
+    "timestampMs": 980,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 1360,
+    "endMs": 1460,
+    "timestampMs": 1410,
+    "confidence": 0.9782
+  },
+  {
+    "text": " Saturday,",
+    "startMs": 1460,
+    "endMs": 1920,
+    "timestampMs": 1690,
+    "confidence": 0.9952
+  },
+  {
+    "text": " December",
+    "startMs": 1920,
+    "endMs": 2220,
+    "timestampMs": 2070,
+    "confidence": 0.3299
+  },
+  {
+    "text": " 12th,",
+    "startMs": 2220,
+    "endMs": 3140,
+    "timestampMs": 2680,
+    "confidence": 0.847
+  },
+  {
+    "text": " a",
+    "startMs": 3140,
+    "endMs": 3280,
+    "timestampMs": 3210,
+    "confidence": 0.9622
+  },
+  {
+    "text": " catastrophic",
+    "startMs": 3280,
+    "endMs": 3920,
+    "timestampMs": 3600,
+    "confidence": 0.997
+  },
+  {
+    "text": " blast",
+    "startMs": 3920,
+    "endMs": 4520,
+    "timestampMs": 4220,
+    "confidence": 0.9992
+  },
+  {
+    "text": " leveled",
+    "startMs": 4520,
+    "endMs": 5060,
+    "timestampMs": 4790,
+    "confidence": 0.9411
+  },
+  {
+    "text": " a",
+    "startMs": 5060,
+    "endMs": 5110,
+    "timestampMs": 5085,
+    "confidence": 0.9861
+  },
+  {
+    "text": " high-explosives",
+    "startMs": 5110,
+    "endMs": 5880,
+    "timestampMs": 5495,
+    "confidence": null
+  },
+  {
+    "text": " factory",
+    "startMs": 5880,
+    "endMs": 6180,
+    "timestampMs": 6030,
+    "confidence": 0.981
+  },
+  {
+    "text": " just",
+    "startMs": 6180,
+    "endMs": 6620,
+    "timestampMs": 6400,
+    "confidence": 0.9955
+  },
+  {
+    "text": " outside",
+    "startMs": 6620,
+    "endMs": 6980,
+    "timestampMs": 6800,
+    "confidence": 0.9995
+  },
+  {
+    "text": " Serbia’s",
+    "startMs": 6980,
+    "endMs": 7560,
+    "timestampMs": 7270,
+    "confidence": 0.9918
+  },
+  {
+    "text": " capital,",
+    "startMs": 7560,
+    "endMs": 7840,
+    "timestampMs": 7700,
+    "confidence": 0.9841
+  },
+  {
+    "text": " Belgrade.",
+    "startMs": 8060,
+    "endMs": 8400,
+    "timestampMs": 8230,
+    "confidence": 0.992
+  },
+  {
+    "text": " The",
+    "startMs": 9120,
+    "endMs": 9280,
+    "timestampMs": 9200,
+    "confidence": 0.9949
+  },
+  {
+    "text": " detonation",
+    "startMs": 9280,
+    "endMs": 9740,
+    "timestampMs": 9510,
+    "confidence": 0.9962
+  },
+  {
+    "text": " triggered",
+    "startMs": 9740,
+    "endMs": 10100,
+    "timestampMs": 9920,
+    "confidence": 0.9987
+  },
+  {
+    "text": " a",
+    "startMs": 10100,
+    "endMs": 10300,
+    "timestampMs": 10200,
+    "confidence": 0.9958
+  },
+  {
+    "text": " 2.8-magnitude",
+    "startMs": 10300,
+    "endMs": 11500,
+    "timestampMs": 10900,
+    "confidence": null
+  },
+  {
+    "text": " earthquake",
+    "startMs": 11500,
+    "endMs": 12020,
+    "timestampMs": 11760,
+    "confidence": 0.9989
+  },
+  {
+    "text": " recorded",
+    "startMs": 12020,
+    "endMs": 12700,
+    "timestampMs": 12360,
+    "confidence": 0.8344
+  },
+  {
+    "text": " over",
+    "startMs": 12700,
+    "endMs": 12900,
+    "timestampMs": 12800,
+    "confidence": 0.997
+  },
+  {
+    "text": " 700",
+    "startMs": 12900,
+    "endMs": 13400,
+    "timestampMs": 13150,
+    "confidence": 0.9766
+  },
+  {
+    "text": " kilometers",
+    "startMs": 13400,
+    "endMs": 13960,
+    "timestampMs": 13680,
+    "confidence": 0.8443
+  },
+  {
+    "text": " away—killing",
+    "startMs": 13960,
+    "endMs": 15200,
+    "timestampMs": 14580,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 15200,
+    "endMs": 15420,
+    "timestampMs": 15310,
+    "confidence": 0.9978
+  },
+  {
+    "text": " least",
+    "startMs": 15420,
+    "endMs": 15580,
+    "timestampMs": 15500,
+    "confidence": 0.9985
+  },
+  {
+    "text": " 11",
+    "startMs": 15580,
+    "endMs": 15920,
+    "timestampMs": 15750,
+    "confidence": 0.9568
+  },
+  {
+    "text": " people,",
+    "startMs": 15920,
+    "endMs": 16300,
+    "timestampMs": 16110,
+    "confidence": 0.9995
+  },
+  {
+    "text": " including",
+    "startMs": 16560,
+    "endMs": 16860,
+    "timestampMs": 16710,
+    "confidence": 0.9992
+  },
+  {
+    "text": " a",
+    "startMs": 16860,
+    "endMs": 17060,
+    "timestampMs": 16960,
+    "confidence": 0.996
+  },
+  {
+    "text": " firefighter,",
+    "startMs": 17060,
+    "endMs": 17580,
+    "timestampMs": 17320,
+    "confidence": 0.9952
+  },
+  {
+    "text": " and",
+    "startMs": 17860,
+    "endMs": 18000,
+    "timestampMs": 17930,
+    "confidence": 0.9954
+  },
+  {
+    "text": " injuring",
+    "startMs": 18000,
+    "endMs": 18340,
+    "timestampMs": 18170,
+    "confidence": 0.9972
+  },
+  {
+    "text": " 1,772",
+    "startMs": 18340,
+    "endMs": 20280,
+    "timestampMs": 19310,
+    "confidence": null
+  },
+  {
+    "text": " others.",
+    "startMs": 20280,
+    "endMs": 20600,
+    "timestampMs": 20440,
+    "confidence": 0.9957
+  },
+  {
+    "text": " The",
+    "startMs": 21460,
+    "endMs": 21640,
+    "timestampMs": 21550,
+    "confidence": 0.9977
+  },
+  {
+    "text": " disaster",
+    "startMs": 21640,
+    "endMs": 22000,
+    "timestampMs": 21820,
+    "confidence": 0.9995
+  },
+  {
+    "text": " struck",
+    "startMs": 22000,
+    "endMs": 22400,
+    "timestampMs": 22200,
+    "confidence": 0.9991
+  },
+  {
+    "text": " the",
+    "startMs": 22400,
+    "endMs": 22560,
+    "timestampMs": 22480,
+    "confidence": 0.9958
+  },
+  {
+    "text": " state-owned",
+    "startMs": 22560,
+    "endMs": 22967,
+    "timestampMs": 22763,
+    "confidence": null
+  },
+  {
+    "text": " Prva",
+    "startMs": 22967,
+    "endMs": 23373,
+    "timestampMs": 23170,
+    "confidence": null
+  },
+  {
+    "text": " Iskra",
+    "startMs": 23373,
+    "endMs": 23780,
+    "timestampMs": 23576,
+    "confidence": null
+  },
+  {
+    "text": " plant",
+    "startMs": 23780,
+    "endMs": 24080,
+    "timestampMs": 23930,
+    "confidence": 0.9951
+  },
+  {
+    "text": " in",
+    "startMs": 24080,
+    "endMs": 24280,
+    "timestampMs": 24180,
+    "confidence": 0.9957
+  },
+  {
+    "text": " Barič—one",
+    "startMs": 24280,
+    "endMs": 25340,
+    "timestampMs": 24810,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 25340,
+    "endMs": 25460,
+    "timestampMs": 25400,
+    "confidence": 0.969
+  },
+  {
+    "text": " few",
+    "startMs": 25460,
+    "endMs": 25680,
+    "timestampMs": 25570,
+    "confidence": 0.9646
+  },
+  {
+    "text": " facilities",
+    "startMs": 25680,
+    "endMs": 26080,
+    "timestampMs": 25880,
+    "confidence": 0.9975
+  },
+  {
+    "text": " worldwide",
+    "startMs": 26080,
+    "endMs": 26800,
+    "timestampMs": 26440,
+    "confidence": 0.9887
+  },
+  {
+    "text": " making",
+    "startMs": 26800,
+    "endMs": 27100,
+    "timestampMs": 26950,
+    "confidence": 0.8152
+  },
+  {
+    "text": " specialized",
+    "startMs": 27100,
+    "endMs": 27680,
+    "timestampMs": 27390,
+    "confidence": 0.986
+  },
+  {
+    "text": " military",
+    "startMs": 27680,
+    "endMs": 28080,
+    "timestampMs": 27880,
+    "confidence": 0.9981
+  },
+  {
+    "text": " explosives",
+    "startMs": 28080,
+    "endMs": 28800,
+    "timestampMs": 28440,
+    "confidence": 0.991
+  },
+  {
+    "text": " like",
+    "startMs": 28800,
+    "endMs": 29100,
+    "timestampMs": 28950,
+    "confidence": 0.9232
+  },
+  {
+    "text": " TNT.",
+    "startMs": 29100,
+    "endMs": 29560,
+    "timestampMs": 29330,
+    "confidence": 0.9892
+  },
+  {
+    "text": " Within",
+    "startMs": 30420,
+    "endMs": 30640,
+    "timestampMs": 30530,
+    "confidence": 0.9861
+  },
+  {
+    "text": " fifteen",
+    "startMs": 30640,
+    "endMs": 31100,
+    "timestampMs": 30870,
+    "confidence": null
+  },
+  {
+    "text": " minutes,",
+    "startMs": 31100,
+    "endMs": 31480,
+    "timestampMs": 31290,
+    "confidence": 0.9921
+  },
+  {
+    "text": " more",
+    "startMs": 31820,
+    "endMs": 31880,
+    "timestampMs": 31850,
+    "confidence": 0.995
+  },
+  {
+    "text": " than",
+    "startMs": 31880,
+    "endMs": 32020,
+    "timestampMs": 31950,
+    "confidence": 0.9985
+  },
+  {
+    "text": " ten",
+    "startMs": 32020,
+    "endMs": 32280,
+    "timestampMs": 32150,
+    "confidence": null
+  },
+  {
+    "text": " consecutive",
+    "startMs": 32280,
+    "endMs": 32840,
+    "timestampMs": 32560,
+    "confidence": 0.9979
+  },
+  {
+    "text": " explosions",
+    "startMs": 32840,
+    "endMs": 33460,
+    "timestampMs": 33150,
+    "confidence": 0.9975
+  },
+  {
+    "text": " ripped",
+    "startMs": 33460,
+    "endMs": 33760,
+    "timestampMs": 33610,
+    "confidence": 0.9777
+  },
+  {
+    "text": " through",
+    "startMs": 33760,
+    "endMs": 33960,
+    "timestampMs": 33860,
+    "confidence": 0.996
+  },
+  {
+    "text": " the",
+    "startMs": 33960,
+    "endMs": 34080,
+    "timestampMs": 34020,
+    "confidence": 0.9894
+  },
+  {
+    "text": " site—shattering",
+    "startMs": 34080,
+    "endMs": 35000,
+    "timestampMs": 34540,
+    "confidence": null
+  },
+  {
+    "text": " homes,",
+    "startMs": 35000,
+    "endMs": 35380,
+    "timestampMs": 35190,
+    "confidence": 0.9988
+  },
+  {
+    "text": " contaminating",
+    "startMs": 35740,
+    "endMs": 36260,
+    "timestampMs": 36000,
+    "confidence": 0.9936
+  },
+  {
+    "text": " local",
+    "startMs": 36260,
+    "endMs": 36500,
+    "timestampMs": 36380,
+    "confidence": 0.9984
+  },
+  {
+    "text": " water,",
+    "startMs": 36500,
+    "endMs": 36920,
+    "timestampMs": 36710,
+    "confidence": 0.9979
+  },
+  {
+    "text": " and",
+    "startMs": 37280,
+    "endMs": 37360,
+    "timestampMs": 37320,
+    "confidence": 0.9951
+  },
+  {
+    "text": " forcing",
+    "startMs": 37360,
+    "endMs": 37640,
+    "timestampMs": 37500,
+    "confidence": 0.9949
+  },
+  {
+    "text": " the",
+    "startMs": 37640,
+    "endMs": 37840,
+    "timestampMs": 37740,
+    "confidence": 0.9981
+  },
+  {
+    "text": " evacuation",
+    "startMs": 37840,
+    "endMs": 38300,
+    "timestampMs": 38070,
+    "confidence": 0.9979
+  },
+  {
+    "text": " of",
+    "startMs": 38300,
+    "endMs": 38580,
+    "timestampMs": 38440,
+    "confidence": 0.9989
+  },
+  {
+    "text": " all",
+    "startMs": 38580,
+    "endMs": 38740,
+    "timestampMs": 38660,
+    "confidence": 0.9943
+  },
+  {
+    "text": " 6,000",
+    "startMs": 38740,
+    "endMs": 39480,
+    "timestampMs": 39110,
+    "confidence": null
+  },
+  {
+    "text": " residents",
+    "startMs": 39480,
+    "endMs": 39940,
+    "timestampMs": 39710,
+    "confidence": 0.9987
+  },
+  {
+    "text": " as",
+    "startMs": 39940,
+    "endMs": 40440,
+    "timestampMs": 40190,
+    "confidence": 0.7267
+  },
+  {
+    "text": " Serbia",
+    "startMs": 40440,
+    "endMs": 40740,
+    "timestampMs": 40590,
+    "confidence": 0.9852
+  },
+  {
+    "text": " declared",
+    "startMs": 40740,
+    "endMs": 41200,
+    "timestampMs": 40970,
+    "confidence": 0.9979
+  },
+  {
+    "text": " three",
+    "startMs": 41200,
+    "endMs": 41480,
+    "timestampMs": 41340,
+    "confidence": 0.849
+  },
+  {
+    "text": " days",
+    "startMs": 41480,
+    "endMs": 41740,
+    "timestampMs": 41610,
+    "confidence": 0.9975
+  },
+  {
+    "text": " of",
+    "startMs": 41740,
+    "endMs": 41920,
+    "timestampMs": 41830,
+    "confidence": 0.9964
+  },
+  {
+    "text": " mourning.",
+    "startMs": 41920,
+    "endMs": 42160,
+    "timestampMs": 42040,
+    "confidence": 0.9946
+  },
+  {
+    "text": " Firefighters",
+    "startMs": 43140,
+    "endMs": 43460,
+    "timestampMs": 43300,
+    "confidence": 0.97
+  },
+  {
+    "text": " barely",
+    "startMs": 43460,
+    "endMs": 43780,
+    "timestampMs": 43620,
+    "confidence": 0.9918
+  },
+  {
+    "text": " stopped",
+    "startMs": 43780,
+    "endMs": 44120,
+    "timestampMs": 43950,
+    "confidence": 0.9734
+  },
+  {
+    "text": " the",
+    "startMs": 44120,
+    "endMs": 44320,
+    "timestampMs": 44220,
+    "confidence": 0.9979
+  },
+  {
+    "text": " blaze",
+    "startMs": 44320,
+    "endMs": 44580,
+    "timestampMs": 44450,
+    "confidence": 0.9806
+  },
+  {
+    "text": " from",
+    "startMs": 44580,
+    "endMs": 44700,
+    "timestampMs": 44640,
+    "confidence": 0.989
+  },
+  {
+    "text": " reaching",
+    "startMs": 44700,
+    "endMs": 44940,
+    "timestampMs": 44820,
+    "confidence": 0.9991
+  },
+  {
+    "text": " an",
+    "startMs": 44940,
+    "endMs": 45160,
+    "timestampMs": 45050,
+    "confidence": 0.9645
+  },
+  {
+    "text": " adjacent",
+    "startMs": 45160,
+    "endMs": 45420,
+    "timestampMs": 45290,
+    "confidence": 0.998
+  },
+  {
+    "text": " vault",
+    "startMs": 45420,
+    "endMs": 45740,
+    "timestampMs": 45580,
+    "confidence": 0.9902
+  },
+  {
+    "text": " holding",
+    "startMs": 45740,
+    "endMs": 46080,
+    "timestampMs": 45910,
+    "confidence": 0.8753
+  },
+  {
+    "text": " far",
+    "startMs": 46080,
+    "endMs": 46380,
+    "timestampMs": 46230,
+    "confidence": 0.9954
+  },
+  {
+    "text": " more",
+    "startMs": 46380,
+    "endMs": 46560,
+    "timestampMs": 46470,
+    "confidence": 0.9949
+  },
+  {
+    "text": " explosives.",
+    "startMs": 46560,
+    "endMs": 47060,
+    "timestampMs": 46810,
+    "confidence": 0.9992
+  },
+  {
+    "text": " Now,",
+    "startMs": 47840,
+    "endMs": 48100,
+    "timestampMs": 47970,
+    "confidence": 0.9937
+  },
+  {
+    "text": " Serbia’s",
+    "startMs": 48320,
+    "endMs": 48760,
+    "timestampMs": 48540,
+    "confidence": 0.9951
+  },
+  {
+    "text": " Prosecutor",
+    "startMs": 48760,
+    "endMs": 49180,
+    "timestampMs": 48970,
+    "confidence": 0.9381
+  },
+  {
+    "text": " for",
+    "startMs": 49180,
+    "endMs": 49520,
+    "timestampMs": 49350,
+    "confidence": 0.996
+  },
+  {
+    "text": " Organized",
+    "startMs": 49520,
+    "endMs": 49820,
+    "timestampMs": 49670,
+    "confidence": 0.9874
+  },
+  {
+    "text": " Crime",
+    "startMs": 49820,
+    "endMs": 50280,
+    "timestampMs": 50050,
+    "confidence": 0.9952
+  },
+  {
+    "text": " has",
+    "startMs": 50280,
+    "endMs": 50420,
+    "timestampMs": 50350,
+    "confidence": 0.9732
+  },
+  {
+    "text": " joined",
+    "startMs": 50420,
+    "endMs": 50600,
+    "timestampMs": 50510,
+    "confidence": 0.9977
+  },
+  {
+    "text": " the",
+    "startMs": 50600,
+    "endMs": 50720,
+    "timestampMs": 50660,
+    "confidence": 0.9978
+  },
+  {
+    "text": " investigation.",
+    "startMs": 50720,
+    "endMs": 51300,
+    "timestampMs": 51010,
+    "confidence": 0.9992
+  },
+  {
+    "text": " President",
+    "startMs": 51300,
+    "endMs": 52140,
+    "timestampMs": 51720,
+    "confidence": 0.8433
+  },
+  {
+    "text": " Aleksandar",
+    "startMs": 52140,
+    "endMs": 52820,
+    "timestampMs": 52480,
+    "confidence": 0.6953
+  },
+  {
+    "text": " Vučić",
+    "startMs": 52820,
+    "endMs": 53220,
+    "timestampMs": 53020,
+    "confidence": null
+  },
+  {
+    "text": " called",
+    "startMs": 53220,
+    "endMs": 53460,
+    "timestampMs": 53340,
+    "confidence": 0.9036
+  },
+  {
+    "text": " the",
+    "startMs": 53460,
+    "endMs": 53600,
+    "timestampMs": 53530,
+    "confidence": 0.9897
+  },
+  {
+    "text": " blasts",
+    "startMs": 53600,
+    "endMs": 54060,
+    "timestampMs": 53830,
+    "confidence": 0.8301
+  },
+  {
+    "text": " \"very",
+    "startMs": 54060,
+    "endMs": 54540,
+    "timestampMs": 54300,
+    "confidence": 0.1418
+  },
+  {
+    "text": " suspicious,\"",
+    "startMs": 54540,
+    "endMs": 55060,
+    "timestampMs": 54800,
+    "confidence": 0.9425
+  },
+  {
+    "text": " and",
+    "startMs": 55460,
+    "endMs": 55820,
+    "timestampMs": 55640,
+    "confidence": 0.9926
+  },
+  {
+    "text": " Defense",
+    "startMs": 55820,
+    "endMs": 56080,
+    "timestampMs": 55950,
+    "confidence": 0.78
+  },
+  {
+    "text": " Minister",
+    "startMs": 56080,
+    "endMs": 56400,
+    "timestampMs": 56240,
+    "confidence": 0.9783
+  },
+  {
+    "text": " Bratislav",
+    "startMs": 56400,
+    "endMs": 57040,
+    "timestampMs": 56720,
+    "confidence": 0.8072
+  },
+  {
+    "text": " Gašić",
+    "startMs": 57040,
+    "endMs": 57460,
+    "timestampMs": 57250,
+    "confidence": null
+  },
+  {
+    "text": " refused",
+    "startMs": 57460,
+    "endMs": 57840,
+    "timestampMs": 57650,
+    "confidence": 0.9875
+  },
+  {
+    "text": " to",
+    "startMs": 57840,
+    "endMs": 58160,
+    "timestampMs": 58000,
+    "confidence": 0.9989
+  },
+  {
+    "text": " rule",
+    "startMs": 58160,
+    "endMs": 58280,
+    "timestampMs": 58220,
+    "confidence": 0.9958
+  },
+  {
+    "text": " out",
+    "startMs": 58280,
+    "endMs": 58460,
+    "timestampMs": 58370,
+    "confidence": 0.9973
+  },
+  {
+    "text": " sabotage.",
+    "startMs": 58460,
+    "endMs": 59020,
+    "timestampMs": 58740,
+    "confidence": 0.9671
+  },
+  {
+    "text": " Look",
+    "startMs": 59560,
+    "endMs": 59960,
+    "timestampMs": 59760,
+    "confidence": 0.9594
+  },
+  {
+    "text": " at",
+    "startMs": 59960,
+    "endMs": 60100,
+    "timestampMs": 60030,
+    "confidence": 0.9991
+  },
+  {
+    "text": " the",
+    "startMs": 60100,
+    "endMs": 60200,
+    "timestampMs": 60150,
+    "confidence": 0.9928
+  },
+  {
+    "text": " red",
+    "startMs": 60200,
+    "endMs": 60340,
+    "timestampMs": 60270,
+    "confidence": 0.986
+  },
+  {
+    "text": " flags:",
+    "startMs": 60340,
+    "endMs": 60620,
+    "timestampMs": 60480,
+    "confidence": 0.9987
+  },
+  {
+    "text": " Hours",
+    "startMs": 61200,
+    "endMs": 61480,
+    "timestampMs": 61340,
+    "confidence": 0.9138
+  },
+  {
+    "text": " later,",
+    "startMs": 61480,
+    "endMs": 61760,
+    "timestampMs": 61620,
+    "confidence": 0.9986
+  },
+  {
+    "text": " a",
+    "startMs": 62000,
+    "endMs": 62080,
+    "timestampMs": 62040,
+    "confidence": 0.9953
+  },
+  {
+    "text": " second",
+    "startMs": 62080,
+    "endMs": 62380,
+    "timestampMs": 62230,
+    "confidence": 0.9908
+  },
+  {
+    "text": " fire",
+    "startMs": 62380,
+    "endMs": 62720,
+    "timestampMs": 62550,
+    "confidence": 0.9945
+  },
+  {
+    "text": " hit",
+    "startMs": 62720,
+    "endMs": 62980,
+    "timestampMs": 62850,
+    "confidence": null
+  },
+  {
+    "text": " Zastava",
+    "startMs": 62980,
+    "endMs": 63460,
+    "timestampMs": 63220,
+    "confidence": 0.9381
+  },
+  {
+    "text": " TERVO,",
+    "startMs": 63460,
+    "endMs": 63920,
+    "timestampMs": 63690,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 64320,
+    "endMs": 64440,
+    "timestampMs": 64380,
+    "confidence": 0.9957
+  },
+  {
+    "text": " Serbian",
+    "startMs": 64440,
+    "endMs": 64720,
+    "timestampMs": 64580,
+    "confidence": 0.9652
+  },
+  {
+    "text": " military",
+    "startMs": 64720,
+    "endMs": 65080,
+    "timestampMs": 64900,
+    "confidence": 0.9901
+  },
+  {
+    "text": " vehicle",
+    "startMs": 65080,
+    "endMs": 65500,
+    "timestampMs": 65290,
+    "confidence": 0.9911
+  },
+  {
+    "text": " plant.",
+    "startMs": 65500,
+    "endMs": 65820,
+    "timestampMs": 65660,
+    "confidence": 0.9846
+  },
+  {
+    "text": " Moscow",
+    "startMs": 66320,
+    "endMs": 66720,
+    "timestampMs": 66520,
+    "confidence": 0.9829
+  },
+  {
+    "text": " has",
+    "startMs": 66720,
+    "endMs": 66980,
+    "timestampMs": 66850,
+    "confidence": 0.9917
+  },
+  {
+    "text": " repeatedly",
+    "startMs": 66980,
+    "endMs": 67360,
+    "timestampMs": 67170,
+    "confidence": 0.9977
+  },
+  {
+    "text": " criticized",
+    "startMs": 67360,
+    "endMs": 67920,
+    "timestampMs": 67640,
+    "confidence": 0.9833
+  },
+  {
+    "text": " Belgrade",
+    "startMs": 67920,
+    "endMs": 68380,
+    "timestampMs": 68150,
+    "confidence": 0.9834
+  },
+  {
+    "text": " over",
+    "startMs": 68380,
+    "endMs": 68660,
+    "timestampMs": 68520,
+    "confidence": 0.9941
+  },
+  {
+    "text": " Serbian-made",
+    "startMs": 68660,
+    "endMs": 69280,
+    "timestampMs": 68970,
+    "confidence": null
+  },
+  {
+    "text": " ammunition",
+    "startMs": 69280,
+    "endMs": 69800,
+    "timestampMs": 69540,
+    "confidence": 0.995
+  },
+  {
+    "text": " reaching",
+    "startMs": 69800,
+    "endMs": 70100,
+    "timestampMs": 69950,
+    "confidence": 0.9906
+  },
+  {
+    "text": " Ukraine.",
+    "startMs": 70100,
+    "endMs": 70500,
+    "timestampMs": 70300,
+    "confidence": 0.9983
+  },
+  {
+    "text": " And",
+    "startMs": 71140,
+    "endMs": 71300,
+    "timestampMs": 71220,
+    "confidence": 0.9948
+  },
+  {
+    "text": " the",
+    "startMs": 71300,
+    "endMs": 71400,
+    "timestampMs": 71350,
+    "confidence": 0.995
+  },
+  {
+    "text": " blasts",
+    "startMs": 71400,
+    "endMs": 71820,
+    "timestampMs": 71610,
+    "confidence": 0.9648
+  },
+  {
+    "text": " struck",
+    "startMs": 71820,
+    "endMs": 72120,
+    "timestampMs": 71970,
+    "confidence": 0.9908
+  },
+  {
+    "text": " under",
+    "startMs": 72120,
+    "endMs": 72400,
+    "timestampMs": 72260,
+    "confidence": 0.9978
+  },
+  {
+    "text": " a",
+    "startMs": 72400,
+    "endMs": 72580,
+    "timestampMs": 72490,
+    "confidence": 0.9935
+  },
+  {
+    "text": " caretaker",
+    "startMs": 72580,
+    "endMs": 72940,
+    "timestampMs": 72760,
+    "confidence": 0.9941
+  },
+  {
+    "text": " government—just",
+    "startMs": 72940,
+    "endMs": 73740,
+    "timestampMs": 73340,
+    "confidence": null
+  },
+  {
+    "text": " two",
+    "startMs": 73740,
+    "endMs": 74020,
+    "timestampMs": 73880,
+    "confidence": 0.9738
+  },
+  {
+    "text": " weeks",
+    "startMs": 74020,
+    "endMs": 74200,
+    "timestampMs": 74110,
+    "confidence": 0.9993
+  },
+  {
+    "text": " before",
+    "startMs": 74200,
+    "endMs": 74420,
+    "timestampMs": 74310,
+    "confidence": 0.9989
+  },
+  {
+    "text": " Serbia’s",
+    "startMs": 74420,
+    "endMs": 74960,
+    "timestampMs": 74690,
+    "confidence": 0.9947
+  },
+  {
+    "text": " December",
+    "startMs": 74960,
+    "endMs": 75300,
+    "timestampMs": 75130,
+    "confidence": 0.9685
+  },
+  {
+    "text": " 27th",
+    "startMs": 75300,
+    "endMs": 76080,
+    "timestampMs": 75690,
+    "confidence": 0.7623
+  },
+  {
+    "text": " presidential",
+    "startMs": 76080,
+    "endMs": 76400,
+    "timestampMs": 76240,
+    "confidence": 0.9305
+  },
+  {
+    "text": " election.",
+    "startMs": 76400,
+    "endMs": 76900,
+    "timestampMs": 76650,
+    "confidence": 0.999
+  },
+  {
+    "text": " While",
+    "startMs": 77460,
+    "endMs": 77840,
+    "timestampMs": 77650,
+    "confidence": 0.8523
+  },
+  {
+    "text": " the",
+    "startMs": 77840,
+    "endMs": 77980,
+    "timestampMs": 77910,
+    "confidence": 0.9977
+  },
+  {
+    "text": " plant",
+    "startMs": 77980,
+    "endMs": 78180,
+    "timestampMs": 78080,
+    "confidence": 0.9374
+  },
+  {
+    "text": " suffered",
+    "startMs": 78180,
+    "endMs": 78400,
+    "timestampMs": 78290,
+    "confidence": 0.9983
+  },
+  {
+    "text": " fatal",
+    "startMs": 78400,
+    "endMs": 78780,
+    "timestampMs": 78590,
+    "confidence": 0.9994
+  },
+  {
+    "text": " accidents",
+    "startMs": 78780,
+    "endMs": 79180,
+    "timestampMs": 78980,
+    "confidence": 0.994
+  },
+  {
+    "text": " in",
+    "startMs": 79180,
+    "endMs": 79440,
+    "timestampMs": 79310,
+    "confidence": 0.9893
+  },
+  {
+    "text": " 1996",
+    "startMs": 79440,
+    "endMs": 79940,
+    "timestampMs": 79690,
+    "confidence": 0.9957
+  },
+  {
+    "text": " and",
+    "startMs": 79940,
+    "endMs": 80420,
+    "timestampMs": 80180,
+    "confidence": 0.9897
+  },
+  {
+    "text": " 2006,",
+    "startMs": 80420,
+    "endMs": 81100,
+    "timestampMs": 80760,
+    "confidence": 0.9944
+  },
+  {
+    "text": " investigators",
+    "startMs": 81540,
+    "endMs": 81940,
+    "timestampMs": 81740,
+    "confidence": 0.9922
+  },
+  {
+    "text": " are",
+    "startMs": 81940,
+    "endMs": 82380,
+    "timestampMs": 82160,
+    "confidence": 0.9988
+  },
+  {
+    "text": " actively",
+    "startMs": 82380,
+    "endMs": 82840,
+    "timestampMs": 82610,
+    "confidence": 0.9892
+  },
+  {
+    "text": " probing",
+    "startMs": 82840,
+    "endMs": 83300,
+    "timestampMs": 83070,
+    "confidence": 0.9987
+  },
+  {
+    "text": " a",
+    "startMs": 83300,
+    "endMs": 83420,
+    "timestampMs": 83360,
+    "confidence": 0.9981
+  },
+  {
+    "text": " coordinated",
+    "startMs": 83420,
+    "endMs": 83780,
+    "timestampMs": 83600,
+    "confidence": 0.9949
+  },
+  {
+    "text": " strike.",
+    "startMs": 83780,
+    "endMs": 84260,
+    "timestampMs": 84020,
+    "confidence": 0.9991
+  },
+  {
+    "text": " Two",
+    "startMs": 85080,
+    "endMs": 85240,
+    "timestampMs": 85160,
+    "confidence": 0.9754
+  },
+  {
+    "text": " defense",
+    "startMs": 85240,
+    "endMs": 85520,
+    "timestampMs": 85380,
+    "confidence": 0.9361
+  },
+  {
+    "text": " plants",
+    "startMs": 85520,
+    "endMs": 85920,
+    "timestampMs": 85720,
+    "confidence": 0.9925
+  },
+  {
+    "text": " hit",
+    "startMs": 85920,
+    "endMs": 86180,
+    "timestampMs": 86050,
+    "confidence": 0.9965
+  },
+  {
+    "text": " in",
+    "startMs": 86180,
+    "endMs": 86380,
+    "timestampMs": 86280,
+    "confidence": 0.9893
+  },
+  {
+    "text": " one",
+    "startMs": 86380,
+    "endMs": 86600,
+    "timestampMs": 86490,
+    "confidence": 0.9962
+  },
+  {
+    "text": " morning—right",
+    "startMs": 86600,
+    "endMs": 87520,
+    "timestampMs": 87060,
+    "confidence": null
+  },
+  {
+    "text": " before",
+    "startMs": 87520,
+    "endMs": 87780,
+    "timestampMs": 87650,
+    "confidence": 0.9991
+  },
+  {
+    "text": " a",
+    "startMs": 87780,
+    "endMs": 87940,
+    "timestampMs": 87860,
+    "confidence": 0.9968
+  },
+  {
+    "text": " pivotal",
+    "startMs": 87940,
+    "endMs": 88180,
+    "timestampMs": 88060,
+    "confidence": 0.992
+  },
+  {
+    "text": " election.",
+    "startMs": 88180,
+    "endMs": 88640,
+    "timestampMs": 88410,
+    "confidence": 0.9986
+  },
+  {
+    "text": " Was",
+    "startMs": 89360,
+    "endMs": 89520,
+    "timestampMs": 89440,
+    "confidence": 0.9944
+  },
+  {
+    "text": " this",
+    "startMs": 89520,
+    "endMs": 89680,
+    "timestampMs": 89600,
+    "confidence": 0.994
+  },
+  {
+    "text": " a",
+    "startMs": 89680,
+    "endMs": 89860,
+    "timestampMs": 89770,
+    "confidence": 0.9956
+  },
+  {
+    "text": " tragic",
+    "startMs": 89860,
+    "endMs": 90200,
+    "timestampMs": 90030,
+    "confidence": 0.9982
+  },
+  {
+    "text": " industrial",
+    "startMs": 90200,
+    "endMs": 90580,
+    "timestampMs": 90390,
+    "confidence": 0.9852
+  },
+  {
+    "text": " accident—or",
+    "startMs": 90580,
+    "endMs": 91740,
+    "timestampMs": 91160,
+    "confidence": null
+  },
+  {
+    "text": " deliberate",
+    "startMs": 91740,
+    "endMs": 92120,
+    "timestampMs": 91930,
+    "confidence": 0.9909
+  },
+  {
+    "text": " sabotage?",
+    "startMs": 92120,
+    "endMs": 92740,
+    "timestampMs": 92430,
+    "confidence": 0.9826
+  }
+]

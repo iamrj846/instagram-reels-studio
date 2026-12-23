@@ -1,0 +1,384 @@
+================================================================================
+VIDEO-7 MASTER PRODUCTION BLUEPRINT (4K VERTICAL DOCUMENTARY REEL)
+Topic: The ₹2 Airport Lounge Illusion (Who Really Pays?)
+Target System: Antigravity + Remotion (2160x3840, 30fps, 9:16, Pure Black Theme)
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION 1: COMPLETE SCRIPT (SINGLE PARAGRAPH — SARVAM AI PLAYGROUND READY)
+--------------------------------------------------------------------------------
+
+सर, बोर्डिंग पास और बस 2 रुपये स्वाइप कीजिए। कार्ड टच हुआ, और सामने वी आई पी लाउंज का 2,500 रुपये वाला अनलिमिटेड बुफे। लगा न, जैसे सिस्टम हैक कर लिया? गलत। असली खेल तो अब शुरू होता है। आगे का सच जानने से पहले फॉलो करो, और ट्रैवल करने वाले दोस्तों को शेयर करो। सोचो, जहाँ एक एयरपोर्ट समोसा 300 रुपये का है, वहाँ पूरा बुफे 2 रुपये में कैसे मिला? क्योंकि वो 2 रुपये फीस नहीं, सिर्फ कार्ड चेक करने का टेस्ट है। पहली प्लेट उठाते ही लाउंज आपके बैंक को 800 से 1,500 रुपये का बिल भेज देता है। और इंटरनेशनल लाउंज में सीधा 3,000 रुपये। बैंकों ने सोचा था, सिर्फ गिने चुने लोग लाउंज जाएँगे। पर भारत ने उनका पूरा गणित उड़ा दिया। 2015 में भारत में साढ़े 13 करोड़ हवाई यात्री थे। 2026 में यह लगभग दोगुने होकर साढ़े 24 करोड़ पार हो गए, और कुल एयरपोर्ट फुटफॉल 42 करोड़। लाखों लोगों ने फ्री कार्ड सिर्फ लाउंज के लिए रख लिए। शॉपिंग ज़ीरो, बुफे फुल। नतीजा? वी आई पी लाउंज शादी का बुफे बन गया, और बाहर 30 मिनट की लाइनें। पर सबसे बड़ा ड्रामा पर्दे के पीछे हुआ। एक मिडिलमैन कंपनी ड्रीमफोक्स 95 प्रतिशत कार्ड लाउंज चलाती थी। इसी 2 रुपये के गेम से उसने 1,292 करोड़ रुपये कमा लिए। फिर अडानी और बड़े ऑपरेटर्स ने कहा, मिडिलमैन बाहर, हम डायरेक्ट डील करेंगे। ड्रीमफोक्स का डोमेस्टिक बिज़नेस बंद, और 2 साल में शेयर 84 प्रतिशत क्रैश। अब आई बैंकों के बदले की बारी। मान लो रोहित आज 50,000 खर्च करके एयरपोर्ट पहुँचा। कार्ड स्वाइप किया, बीप, डिक्लाइंड। क्यों? क्योंकि आई सी आई सी आई ने 75,000, और एच डी एफ सी ने 50,000 तक की शर्त लगा दी है। असली ट्विस्ट? यह खर्च पिछली तिमाही का गिना जाता है, आज का नहीं। और रेंट, वॉलेट लोड या टैक्स पेमेंट इसमें गिने ही नहीं जाते। मतलब 1,000 के फ्री खाने के लिए बैंक आपसे 75,000 खर्च करवा रहा है। इसलिए फ्लाइट से पहले कार्ड ऐप में एलिजिबिलिटी चेक करो, और लाउंज के लिए फालतू शॉपिंग मत करो। कमेंट में सच बताओ, क्या कभी लाउंज के गेट पर आपका कार्ड डिक्लाइन हुआ है?
+
+
+--------------------------------------------------------------------------------
+SECTION 2: SCENE-BY-SCENE SCRIPT SEGREGATION
+--------------------------------------------------------------------------------
+*Note for Antigravity: Auto-sync exact scene start/end frames and micro-beat
+transitions from Whisper word-level timestamps of the voiceover in
+`videos/video-7/audio/` (target brisk 1.12x–1.16x pace, ~1:28–1:35 total, with
+dead-silence gaps trimmed cleanly). Never let any static screen linger.*
+
+[Scene 1 | POV Hook — The ₹2 Illusion]
+"सर, बोर्डिंग पास और बस 2 रुपये स्वाइप कीजिए।"
+कार्ड टच हुआ—और सामने वीआईपी लाउंज का 2,500 रुपये वाला अनलिमिटेड बुफे!
+लगा न, जैसे सिस्टम हैक कर लिया?
+गलत। असली खेल तो अब शुरू होता है।
+
+[Bridge | Early Follow & Share (2.5–3.0 Seconds Max)]
+आगे का सच जानने से पहले फॉलो करो, और ट्रैवल करने वाले दोस्तों को शेयर करो।
+
+[Scene 2 | The ₹300 Samosa Paradox (Who Really Pays?)]
+सोचो—जहाँ एक एयरपोर्ट समोसा 300 रुपये का है,
+वहाँ पूरा बुफे 2 रुपये में कैसे मिला?
+क्योंकि वो 2 रुपये फीस नहीं, सिर्फ कार्ड चेक करने का टेस्ट है।
+पहली प्लेट उठाते ही लाउंज आपके बैंक को 800 से 1,500 रुपये का बिल भेज देता है।
+और इंटरनेशनल लाउंज में? सीधा 3,000 रुपये!
+
+[Scene 3 | The Flyer Explosion — How India Broke the Math]
+बैंकों ने सोचा था—सिर्फ गिने-चुने लोग लाउंज जाएँगे।
+पर भारत ने उनका पूरा गणित उड़ा दिया।
+2015 में भारत में साढ़े 13 करोड़ हवाई यात्री थे।
+2026 में यह लगभग दोगुने होकर साढ़े 24 करोड़ पार हो गए—और कुल एयरपोर्ट फुटफॉल 42 करोड़!
+लाखों लोगों ने फ्री कार्ड सिर्फ लाउंज के लिए रख लिए।
+शॉपिंग ज़ीरो। बुफे फुल!
+नतीजा? वीआईपी लाउंज शादी का बुफे बन गया—और बाहर 30 मिनट की लाइनें!
+
+[Scene 4 | The ₹1,292 Crore Middleman Crash (DreamFolks)]
+पर सबसे बड़ा ड्रामा पर्दे के पीछे हुआ।
+एक मिडिलमैन कंपनी 'ड्रीमफोक्स' 95 प्रतिशत कार्ड लाउंज चलाती थी।
+इसी 2 रुपये के गेम से उसने 1,292 करोड़ रुपये कमा लिए।
+फिर अडानी और बड़े ऑपरेटर्स ने कहा—"मिडिलमैन बाहर, हम डायरेक्ट डील करेंगे।"
+ड्रीमफोक्स का डोमेस्टिक बिज़नेस बंद—और 2 साल में शेयर 84 प्रतिशत क्रैश!
+
+[Scene 5 | Rohit's "Declined!" Trap (2026 Bank Revenge)]
+अब आई बैंकों के बदले की बारी।
+मान लो रोहित आज 50,000 खर्च करके एयरपोर्ट पहुँचा।
+कार्ड स्वाइप किया—*बीप! डिक्लाइंड!*
+क्यों?
+क्योंकि आई सी आई सी आई ने 75,000, और एच डी एफ सी ने 50,000 तक की शर्त लगा दी है।
+असली ट्विस्ट? यह खर्च पिछली तिमाही का गिना जाता है—आज का नहीं!
+और रेंट, वॉलेट लोड या टैक्स पेमेंट इसमें गिने ही नहीं जाते।
+
+[Scene 6 | Smart Hack & Punchy Exit]
+मतलब 1,000 के फ्री खाने के लिए बैंक आपसे 75,000 खर्च करवा रहा है।
+इसलिए फ्लाइट से पहले कार्ड ऐप में एलिजिबिलिटी चेक करो—और लाउंज के लिए फालतू शॉपिंग मत करो।
+कमेंट में सच बताओ—क्या कभी लाउंज के गेट पर आपका कार्ड डिक्लाइन हुआ है?
+
+
+--------------------------------------------------------------------------------
+SECTION 3: NEXT-GEN UPGRADE MANDATE, CREATIVE FREEDOM & VISUAL SYSTEM
+--------------------------------------------------------------------------------
+
+1. AUTONOMOUS TOOL, PACKAGE & SKILL INSTALLATION (MANDATORY):
+   Before writing code, inspect your environment and autonomously install any
+   missing npm/Python packages, Remotion plugins, 3D/CSS perspective helpers,
+   charting libraries, AI image-generation tools, BGM/SFX audio packs, or agent
+   skills needed to deliver cinema-grade 4K documentary quality.
+
+2. CREATIVE FREEDOM DIRECTIVE:
+   **IMPORTANT:** Every scene breakdown in Section 4 is a **creative suggestion
+   and high-level blueprint—NOT a rigid rulebook**. Use your own professional
+   video editing instincts, camera choreography, lighting sweeps, and motion
+   design creativity to make this **100x better** than standard explainer Reels.
+
+3. MANDATORY UPGRADES FROM VIDEO-6 AUDIT (NON-NEGOTIABLE):
+   - **NO Dashboard-Box Fatigue:** Do NOT repeat the same *news card + dark UI
+     box* template across scenes. Reset the visual layout every 5–7 seconds by
+     alternating full-bleed cinematic visuals, realistic POS/phone mockups,
+     3D object reveals, split-screens, and bold kinetic typography.
+   - **Visible Cinematic Backgrounds (30%–45% Opacity):** Never bury AI images
+     at 5% opacity behind giant opaque boxes. Let moody airport, lounge, and
+     terminal visuals breathe at 30–45% visibility with directional vignettes.
+   - **Photorealistic 3D Hero Assets:** Use glossy metallic 3D credit cards,
+     realistic POS swipe machines, glowing boarding passes, and 3D coins—never
+     flat plain SVG rectangles.
+   - **Continuous Camera Motion:** Zero static cameras! Apply subtle continuous
+     micro-zooms (`1.00x -> 1.05x`), punch-ins (`1.0x -> 1.12x`) on shock stats,
+     and 3D perspective card tilts on transitions.
+   - **Dark Cinematic BGM Bed (MANDATORY):** Layer an investigative dark synth /
+     heist-thriller BGM track at **-18dB to -22dB** across the entire Reel,
+     shifting intensity during the DreamFolks crash and Rohit's `DECLINED!`
+     moment. Never leave dry voiceover-only stretches.
+   - **Color-Coded Power Words in Captions:** Keep Hinglish captions short
+     (3–5 words per chunk) and highlight shocking numbers/triggers in **Gold
+     (`#F59E0B`)** or **Electric Crimson (`#FF3B30`)** instead of plain white.
+   - **Strict Safe Zones (4K: 2160x3840, 30fps):** Keep ALL hero stats, badges,
+     and punchlines strictly above the **bottom 22%** (`~840px` from bottom at
+     4K) and clear of the right-side Reels icon column (`~180px`) and top bar
+     (`~240px+`). Keep UI cards straight (`rotate(0deg)`).
+   - **Interactive Character Rule:** Only use the expressive character when it
+     physically interacts with the scene (e.g., Rohit swiping his card and
+     getting shocked by `DECLINED!`), never parked passively in a corner.
+
+4. MULTI-ACCENT COLOR DESIGN SYSTEM (PURE BLACK `#000000` BASE):
+   - VIP Lounge Luxury / ₹2 Bait / Buffet:   Champagne Gold (`#F59E0B`) & Emerald (`#10B981`)
+   - Hidden Bank Bill / Crash / Declined:    Electric Crimson (`#FF3B30`) & Signal Red (`#EF4444`)
+   - Aviation / Airport Data / App UI:       Cyber Cyan (`#06B6D4`) & Sky Blue (`#38BDF8`)
+   - Typography:                             Pure White (`#FFFFFF`), Cool Silver (`#9CA3AF`)
+
+
+================================================================================
+SECTION 4: IN-DEPTH CINEMATIC SCENE DESIGNS (SCENE 1 + BRIDGE + SCENES 2–6)
+================================================================================
+
+--------------------------------------------------------------------------------
+SCENE 1: POV HOOK — THE ₹2 ILLUSION (FULL-BLEED CINEMATIC OPEN)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) ->
+                  Sharp Flip to Electric Crimson (`#FF3B30`)
+Layout Style:     Full-bleed POV cinematic sequence (NO dashboard boxes, NO
+                  news clipping, NO stick figure).
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene1/`]
+1. `s1-01-pos-tap-lounge.png`:
+   Moody first-person POV close-up of a sleek matte-black metallic credit card
+   tapping a glowing dark POS swipe machine next to an Indian airport boarding
+   pass on a polished marble reception counter; warm gold ambient airport
+   lights in shallow bokeh background, generous dark space at top for captions.
+2. `s1-02-luxury-lounge-buffet.png`:
+   Cinematic, atmospheric wide shot of a glowing luxury Indian airport VIP
+   lounge buffet at night—warm amber spotlights illuminating gourmet dishes and
+   glassware with runway lights softly blurred outside floor-to-ceiling windows.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Sir, boarding pass aur bas ₹2 swipe kijiye"):
+  Open full-bleed on `s1-01-pos-tap-lounge.png` (45%–60% rich cinematic clarity)
+  with a brisk forward push-in. Overlay a crisp, realistic glowing POS screen
+  pill right in the focal zone: **`AMOUNT: ₹2.00`** -> **`✓ APPROVED`**.
+- Beat 2 ("Card touch hua—aur saamne VIP lounge ka ₹2,500 wala unlimited buffet!"):
+  Execute a silky **5-frame golden light-sweep transition** into
+  `s1-02-luxury-lounge-buffet.png`. Pop a glossy luxury price tag at center:
+  **`VIP BUFFET: ₹2,500`** crossed cleanly into **`YOU PAID: ₹2`** (Emerald glow).
+- Beat 3 ("Laga na, jaise system hack kar liya? Galat. Asli khel toh ab shuru hota hai"):
+  On *"Galat."*, hit a **4-frame camera micro-shake + crimson vignette flash**!
+  Slam a kinetic red stamp across the frame: **`ILLUSION ×`** as the golden
+  lights dim into investigative thriller red.
+
+[Sound Design (BGM + SFX)]
+- Start with a sleek, upscale `contactless card tap beep` + `chime` on `₹2.00`.
+- Right on *"Galat."*, drop a heavy `cinematic sub-bass boom + record/glitch stop`
+  and launch the **dark investigative synth BGM bed (`-20dB`)**.
+
+
+--------------------------------------------------------------------------------
+BRIDGE: EARLY FOLLOW & SHARE (FAST 2.5s PATTERN INTERRUPT)
+--------------------------------------------------------------------------------
+- ("Aage ka sach jaanne se pehle follow karo, aur travel karne waale doston ko share karo"):
+  Keep the momentum high—do NOT stop on a boring static screen. Over a fast
+  blurred runway-light zoom, glide a sleek glass **Boarding-Pass Style CTA Strip**
+  across center screen:
+  - Animated cursor clicks **`+ FOLLOW`** -> flips to **`FOLLOWING ✓`**
+  - Mini paper-plane icon zips right: **`SHARE WITH TRAVELERS ✈️`**
+- SFX: Crisp `mouse click` + `air-whoosh` straight into Scene 2.
+
+
+--------------------------------------------------------------------------------
+SCENE 2: THE ₹300 SAMOSA PARADOX (WHO REALLY PAYS?)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Warm Amber (`#F59E0B`) +
+                  Electric Crimson (`#FF3B30`)
+Layout Style:     Split-Screen Visual Contrast -> Invisible Money-Chain Flow
+                  (ZERO heavy dashboard boxes).
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene2/`]
+1. `s2-01-airport-samosa-300.png`:
+   Moody, editorial studio close-up of a single crispy Indian samosa on a small
+   airport cafe plate under a dramatic overhead spotlight against a dark cafe
+   background—ironic luxury fine-dining lighting.
+2. `s2-02-bank-vault-bill.png`:
+   Dark-mode cinematic architectural shot of a sleek glass corporate bank tower
+   at night illuminated by subtle crimson light streaks—clean negative space
+   for glowing money-flow lines.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Socho—jahan ek airport samosa ₹300 ka hai, wahan poora buffet ₹2 mein kaise mila?"):
+  Split the frame cleanly (top/bottom or side-by-side) with `s2-01-airport-samosa-300.png`
+  visible at 45%+:
+  - Top/Left: **`1 SAMOSA = ₹300`** (Amber tag)
+  - Bottom/Right: **`FULL BUFFET = ₹2`** (Glowing Emerald `?` tag)
+- Beat 2 ("Kyunki woh ₹2 fees nahi, sirf card check karne ka test hai"):
+  Zoom into a glossy 3D **₹2 Coin** that dissolves into a sleek cyan terminal
+  badge: **`CARD VALIDATION TEST ONLY`**.
+- Beat 3 ("Pehli plate uthate hi lounge aapke bank ko ₹800 se ₹1,500 ka bill bhej deta hai. Aur international lounge mein? Seedha ₹3,000!"):
+  Cross-fade to `s2-02-bank-vault-bill.png` (35% opacity). Animate a **Glowing
+  Money-Flow Beam** firing from `[ LOUNGE ]` straight into `[ YOUR BANK ]`
+  with red invoice cards slamming in:
+  - **`DOMESTIC BILL: ₹800 – ₹1,500`**
+  - **`INTERNATIONAL BILL: ₹3,000`** (punch-in zoom `1.0x -> 1.12x` on `₹3,000!`).
+
+[Sound Design (SFX)]
+- `Cash register ding` on `₹300` -> `digital scan blip` on `VALIDATION TEST` ->
+  2 heavy `invoice-stamp thuds` + `ascending bass hit` on `₹1,500` and `₹3,000`.
+
+
+--------------------------------------------------------------------------------
+SCENE 3: THE FLYER EXPLOSION — HOW INDIA BROKE THE MATH
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Cyber Cyan (`#06B6D4`) ->
+                  Overcrowded Signal Crimson (`#FF3B30`)
+Layout Style:     Full-Bleed Documentary Photography + Clean Kinetic Flight-Path
+                  Numbers (NO cluttered multi-panel dashboard).
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene3/`]
+1. `s3-01-indian-airport-runway-night.png`:
+   Dramatic wide-angle night shot of commercial passenger airplanes lined up at
+   a bustling Indian international airport terminal with glowing cyan and amber
+   runway lights against a deep black sky.
+2. `s3-02-crowded-lounge-queue.png`:
+   Moody photojournalistic shot of a long, packed queue of Indian travelers
+   with rolling suitcases waiting outside a glowing glass airport lounge entrance—
+   subtle warm-crimson tension lighting, shallow depth of field.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Bankon ne socha tha—sirf gine-chune log lounge jayenge. Par Bharat ne unka poora ganit uda diya"):
+  Open on `s3-01-indian-airport-runway-night.png` (40% visible) with a tiny
+  glowing airplane silhouette soaring across a sleek trajectory arc.
+- Beat 2 ("2015 mein Bharat mein 13.5 crore hawai yatri the. 2026 mein lagbhag dogune hokar 24.6 crore paar ho gaye—aur kul airport footfall 42 crore!"):
+  Animate two ultra-clean, high-contrast **Aviation Pillars** (no box border,
+  floating cleanly over the dark runway):
+  - `2015 FLYERS:` **`13.5 CRORE`** (Cyan)
+  - `2026 FLYERS:` **`24.6 CRORE (2X ↑)`** (Bright Gold)
+  - Then pop a bold glowing hero callout above the bottom safe zone:
+    **`42 CRORE TOTAL AIRPORT FOOTFALL • FY26`** (`SOURCE: AAI / DGCA`).
+- Beat 3 ("Laakhon logon ne free card sirf lounge ke liye rakh liye. Shopping zero. Buffet full! Natija? VIP lounge shaadi ka buffet ban gaya—aur bahar 30 minute ki linein!"):
+  Whip-pan cleanly into `s3-02-crowded-lounge-queue.png` (45% visible).
+  Flash two crisp rhythmic verdict pills:
+  - **`SPENDING: ₹0`** | **`BUFFET: 100% FULL`**
+  - Followed by a pulsing crimson timer badge: **`WAIT TIME: 30+ MINS ⏳`**
+    as the camera slowly pushes into the crowded queue.
+
+[Sound Design (SFX)]
+- Subtle `jet engine whoosh` on `2015 -> 2026` -> rapid `ticker climb` to `42 CRORE`
+  -> faint `airport terminal crowd murmur` + `clock ticking` on `30+ MINS`.
+
+
+--------------------------------------------------------------------------------
+SCENE 4: THE ₹1,292 CRORE MIDDLEMAN CRASH (DREAMFOLKS)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B` Monopoly)
+                  -> Blood Crimson (`#FF3B30` -84% Crash)
+Layout Style:     Clean 3-Node Network Cutout Diagram + Live Candlestick Crash
+                  (Inspired by top financial Reels—ZERO cramped text boxes).
+
+[AI Image Generation Plan — 1 Cohesive Still in `public/images/scene4/`]
+1. `s4-01-stock-crash-terminal-dark.png`:
+   Sleek dark-mode financial backdrop showing a moody, blurred red stock-chart
+   glow reflecting across a dark matte glass surface—pure black negative space
+   for the 3-node diagram and candlestick drop.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Par sabse bada drama parde ke peeche hua. Ek middleman company 'DreamFolks' 95% card lounge chalati thi. Isi ₹2 ke game se usne ₹1,292 crore kama liye"):
+  Animate a razor-sharp **3-Node Monopoly Chain** in the center focal zone:
+  `[ BANKS ]` $\rightarrow$ **`[ DREAMFOLKS • 95% SHARE ]`** (glowing Gold) $\rightarrow$ `[ AIRPORTS ]`
+  Roll up a crisp revenue counter directly beneath the center node:
+  **`FY25 REVENUE: ₹1,292 CRORE`**.
+- Beat 2 ("Phir Adani aur bade operators ne kaha—'Middleman bahar, hum direct deal karenge'"):
+  Animate a glowing **Direct Bypass Arc** jumping straight from `[ BANKS ]` to
+  `[ ADANI / ENCALM ]` while two red scissors/crosses sever the middle node—
+  dropping **`DREAMFOLKS`** cleanly out of the chain!
+- Beat 3 ("DreamFolks ka domestic business band—aur 2 saal mein share 84% crash!"):
+  Cross-fade to `s4-01-stock-crash-terminal-dark.png`. Plunge a dramatic red
+  **Stock Candlestick Line** straight down across the screen, locking onto a
+  colossal glowing Crimson stat: **`-84% STOCK CRASH (2 YRS)`** + a small clean
+  editorial source stamp (`NSE / MARKET DATA`).
+
+[Sound Design (SFX)]
+- `Cash shimmer` on `₹1,292 CRORE` -> sharp `electric snip / cable cut` when
+  the middleman is bypassed -> `dramatic descending synth dive + glass crack`
+  on `-84% CRASH`.
+
+
+--------------------------------------------------------------------------------
+SCENE 5: ROHIT'S "DECLINED!" TRAP (2026 BANK REVENGE)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Signal Crimson (`#FF3B30`) +
+                  Electric Amber (`#F59E0B`)
+Layout Style:     Realistic Interactive POS Terminal + Previous-Quarter Calendar
+                  Flip (Featuring Interactive Character "Rohit").
+
+[AI Image Generation Plan — 1 Cohesive Still in `public/images/scene5/`]
+1. `s5-01-airport-lounge-gate-night.png`:
+   Moody dark-mode shot of an upscale airport lounge reception desk at night
+   with a dark glass divider and soft glowing signage blurred in the background—
+   giving depth behind the hero POS terminal mockup.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Ab aayi bankon ke badle ki baari. Maan lo Rohit aaj ₹50,000 kharch karke airport pahuncha. Card swipe kiya—BEEP! DECLINED!"):
+  Over `s5-01-airport-lounge-gate-night.png` (35% visible), show a clean,
+  stylized **Rohit** character confidently tapping his card onto a **Realistic
+  Center-Screen POS Machine**.
+  - On *"BEEP! DECLINED!"*, trigger a **5-frame screen shake + crimson edge
+    flash**! The POS screen flashes bright red: **`✕ TRANSACTION DECLINED`**,
+    and Rohit's jaw drops with a shocked `!` above his head.
+- Beat 2 ("Kyunki ICICI ne ₹75,000, aur HDFC ne ₹50,000 tak ki shart laga di hai"):
+  Slide two crisp, high-contrast **Spend Gate Pills** (straight `rotate(0deg)`):
+  - **`ICICI CARDS: ₹75,000 / QTR`**
+  - **`HDFC CARDS: ₹50,000 / QTR`** (`2026 RULES`)
+- Beat 3 ("Asli twist? Yeh kharch PICHLI TIMAHI ka gina jaata hai—aaj ka nahi! Aur rent, wallet load ya tax payment ismein gine hi nahi jaate"):
+  Animate a **Sleek 3D Calendar Flip** showing `CURRENT QUARTER (TODAY)` crossed
+  out with a red `×`, snapping backward to highlight **`PREVIOUS QUARTER ✓`**.
+  Below it (safely above bottom 22%), stamp 3 quick red-crossed exclusion pills:
+  **`✕ RENT`** | **`✕ WALLET LOAD`** | **`✕ TAX`** (`EXCLUDED`).
+
+[Sound Design (SFX)]
+- Loud, unmistakable **`harsh POS error BEEP-BEEP!`** right on *"BEEP! DECLINED!"*
+  (biggest audio hook of the second half!).
+- Crisp `calendar page-flip whoosh` on `PREVIOUS QUARTER` + 3 rapid `error buzzes`
+  on `RENT`, `WALLET LOAD`, `TAX`.
+
+
+--------------------------------------------------------------------------------
+SCENE 6: SMART HACK & PUNCHY EXIT (SAVE + COMMENT TRIGGER)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Champagne Gold (`#F59E0B`) +
+                  Emerald Mint (`#10B981`)
+Layout Style:     Clean Balance-Scale Visual -> 1-Step Survival Tip -> Signature
+                  Dark-Mode Follow & Comment Finale.
+
+[AI Image Generation Plan — 1 Cohesive Still in `public/images/scene6/`]
+1. `s6-01-boarding-window-night.png`:
+   Minimalist, cinematic view looking out an airplane window at glowing city
+   lights below against a pure obsidian night sky—calm, reflective, high-class
+   closing atmosphere.
+
+[Visual & Motion Choreography]
+- Beat 1 ("Matlab ₹1,000 ke free khane ke liye bank aapse ₹75,000 kharch karwa raha hai"):
+  Over `s6-01-boarding-window-night.png` (35% visible), animate a clean **Cost
+  vs. Reward Contrast**:
+  - Left (Small Gold Plate): **`₹1,000 FREE FOOD`**
+  - Right (Massive Crimson Block): **`₹75,000 FORCED SPEND`**
+- Beat 2 ("Isliye flight se pehle card app mein eligibility check karo—aur lounge ke liye faltu shopping mat karo"):
+  Pop a crisp, save-worthy **Emerald Survival Checklist** (`BEFORE YOU FLY ✓`):
+  - **`✓ CHECK APP ELIGIBILITY`**
+  - **`✓ SKIP FORCED SPENDING`**
+- Beat 3 ("Comment mein sach batao—kya kabhi lounge ke gate par aapka card decline hua hai?"):
+  Fade smoothly into the signature pure-black **Dark-Mode Epilogue** (strictly
+  above the bottom 22% safe zone):
+  - Bold Debate Pill: **`CARD EVER DECLINED AT LOUNGE? YES / NO 👇`**
+  - Animated cursor clicks glowing **`+ FOLLOW`** -> **`FOLLOWING ✓`** with an
+    emerald-gold particle ring.
+
+[Sound Design (SFX)]
+- Smooth `BGM swell -> clean drop` right before the closing question.
+- Crisp `checkmark chimes` on the survival tips -> `mouse click` + `notification
+  chime` on `FOLLOW` -> 10-frame audio tail fade-out.
+
+
+================================================================================
+FINAL EXECUTION CHECKLIST FOR ANTIGRAVITY (`video-7`)
+================================================================================
+1. Audit & autonomously install any missing packages, Remotion plugins, 3D/motion
+   helpers, AI image tools, BGM/SFX audio assets, or agent skills.
+2. Generate all 9 cohesive dark-mode cinematic images in `public/images/scene1..6/`
+   and display them at **30%–45% visibility** (never buried at 5% opacity).
+3. Mix a **dark investigative synth BGM bed (-18dB to -22dB)** across the entire
+   video + frame-accurate SFX (especially the `POS DECLINED BEEP` in Scene 5).
+4. Auto-sync exact scene/beat timings from Whisper word-level timestamps of
+   `videos/video-7/audio/` (target brisk ~1:28–1:35 pace, zero dead silence).
+5. Enforce **zero dashboard-box repetition**, **color-coded power words** in
+   Hinglish captions, and **strict 4K safe zones** (nothing in bottom 22%).
+6. Verify zero TypeScript/Remotion errors at true 4K (`2160x3840`, 30fps), launch
+   Remotion Studio (`npm run dev`), and provide the 4K render command for
+   `videos/video-7/output/final-4k.mp4`.
+================================================================================

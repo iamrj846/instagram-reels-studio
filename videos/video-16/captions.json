@@ -1,0 +1,1584 @@
+[
+  {
+    "text": "Iran",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": 0.9701
+  },
+  {
+    "text": " says",
+    "startMs": 240,
+    "endMs": 600,
+    "timestampMs": 420,
+    "confidence": 0.9619
+  },
+  {
+    "text": " ten",
+    "startMs": 600,
+    "endMs": 1040,
+    "timestampMs": 820,
+    "confidence": null
+  },
+  {
+    "text": " oil",
+    "startMs": 1040,
+    "endMs": 1340,
+    "timestampMs": 1190,
+    "confidence": 0.9957
+  },
+  {
+    "text": " tankers",
+    "startMs": 1340,
+    "endMs": 1840,
+    "timestampMs": 1590,
+    "confidence": 0.9925
+  },
+  {
+    "text": " just",
+    "startMs": 1840,
+    "endMs": 2040,
+    "timestampMs": 1940,
+    "confidence": 0.9533
+  },
+  {
+    "text": " hit",
+    "startMs": 2040,
+    "endMs": 2240,
+    "timestampMs": 2140,
+    "confidence": 0.9953
+  },
+  {
+    "text": " sea",
+    "startMs": 2240,
+    "endMs": 2500,
+    "timestampMs": 2370,
+    "confidence": 0.0006
+  },
+  {
+    "text": " mines",
+    "startMs": 2500,
+    "endMs": 2700,
+    "timestampMs": 2600,
+    "confidence": 0.9941
+  },
+  {
+    "text": " in",
+    "startMs": 2700,
+    "endMs": 3020,
+    "timestampMs": 2860,
+    "confidence": 0.9923
+  },
+  {
+    "text": " 48",
+    "startMs": 3020,
+    "endMs": 3440,
+    "timestampMs": 3230,
+    "confidence": 0.9842
+  },
+  {
+    "text": " hours",
+    "startMs": 3440,
+    "endMs": 3800,
+    "timestampMs": 3620,
+    "confidence": 0.9735
+  },
+  {
+    "text": " -",
+    "startMs": 3800,
+    "endMs": 4240,
+    "timestampMs": 4020,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 4240,
+    "endMs": 4420,
+    "timestampMs": 4330,
+    "confidence": 0.7346
+  },
+  {
+    "text": " the",
+    "startMs": 4420,
+    "endMs": 4600,
+    "timestampMs": 4510,
+    "confidence": 0.9642
+  },
+  {
+    "text": " U.S.",
+    "startMs": 4600,
+    "endMs": 4880,
+    "timestampMs": 4740,
+    "confidence": null
+  },
+  {
+    "text": " military",
+    "startMs": 4940,
+    "endMs": 5200,
+    "timestampMs": 5070,
+    "confidence": 0.9521
+  },
+  {
+    "text": " says",
+    "startMs": 5200,
+    "endMs": 5500,
+    "timestampMs": 5350,
+    "confidence": 0.9895
+  },
+  {
+    "text": " every",
+    "startMs": 5500,
+    "endMs": 6080,
+    "timestampMs": 5790,
+    "confidence": 0.9446
+  },
+  {
+    "text": " single",
+    "startMs": 6080,
+    "endMs": 6420,
+    "timestampMs": 6250,
+    "confidence": 0.9953
+  },
+  {
+    "text": " blast",
+    "startMs": 6420,
+    "endMs": 6840,
+    "timestampMs": 6630,
+    "confidence": 0.9922
+  },
+  {
+    "text": " is",
+    "startMs": 6840,
+    "endMs": 7360,
+    "timestampMs": 7100,
+    "confidence": 0.9769
+  },
+  {
+    "text": " a",
+    "startMs": 7360,
+    "endMs": 7560,
+    "timestampMs": 7460,
+    "confidence": 0.9971
+  },
+  {
+    "text": " lie.",
+    "startMs": 7560,
+    "endMs": 7720,
+    "timestampMs": 7640,
+    "confidence": 0.9962
+  },
+  {
+    "text": " On",
+    "startMs": 8500,
+    "endMs": 8600,
+    "timestampMs": 8550,
+    "confidence": 0.9644
+  },
+  {
+    "text": " December",
+    "startMs": 8600,
+    "endMs": 8780,
+    "timestampMs": 8690,
+    "confidence": 0.9414
+  },
+  {
+    "text": " 13",
+    "startMs": 8780,
+    "endMs": 9280,
+    "timestampMs": 9030,
+    "confidence": 0.9848
+  },
+  {
+    "text": " and",
+    "startMs": 9280,
+    "endMs": 9580,
+    "timestampMs": 9430,
+    "confidence": 0.8889
+  },
+  {
+    "text": " 14,",
+    "startMs": 9580,
+    "endMs": 9900,
+    "timestampMs": 9740,
+    "confidence": 0.997
+  },
+  {
+    "text": " Tehran",
+    "startMs": 10420,
+    "endMs": 10660,
+    "timestampMs": 10540,
+    "confidence": 0.9954
+  },
+  {
+    "text": " claimed",
+    "startMs": 10660,
+    "endMs": 10960,
+    "timestampMs": 10810,
+    "confidence": 0.9802
+  },
+  {
+    "text": " five",
+    "startMs": 10960,
+    "endMs": 11360,
+    "timestampMs": 11160,
+    "confidence": 0.6419
+  },
+  {
+    "text": " tankers",
+    "startMs": 11360,
+    "endMs": 11820,
+    "timestampMs": 11590,
+    "confidence": 0.4934
+  },
+  {
+    "text": " caught",
+    "startMs": 11820,
+    "endMs": 12000,
+    "timestampMs": 11910,
+    "confidence": 0.9269
+  },
+  {
+    "text": " fire",
+    "startMs": 12000,
+    "endMs": 12260,
+    "timestampMs": 12130,
+    "confidence": 0.9838
+  },
+  {
+    "text": " Sunday,",
+    "startMs": 12260,
+    "endMs": 12680,
+    "timestampMs": 12470,
+    "confidence": 0.9519
+  },
+  {
+    "text": " and",
+    "startMs": 12680,
+    "endMs": 13300,
+    "timestampMs": 12990,
+    "confidence": 0.8367
+  },
+  {
+    "text": " five",
+    "startMs": 13300,
+    "endMs": 13620,
+    "timestampMs": 13460,
+    "confidence": 0.9566
+  },
+  {
+    "text": " more",
+    "startMs": 13620,
+    "endMs": 13880,
+    "timestampMs": 13750,
+    "confidence": 0.9906
+  },
+  {
+    "text": " Monday",
+    "startMs": 13880,
+    "endMs": 14280,
+    "timestampMs": 14080,
+    "confidence": 0.9837
+  },
+  {
+    "text": " -",
+    "startMs": 14280,
+    "endMs": 14660,
+    "timestampMs": 14470,
+    "confidence": null
+  },
+  {
+    "text": " some",
+    "startMs": 14660,
+    "endMs": 14840,
+    "timestampMs": 14750,
+    "confidence": 0.9688
+  },
+  {
+    "text": " even",
+    "startMs": 14840,
+    "endMs": 15060,
+    "timestampMs": 14950,
+    "confidence": 0.0452
+  },
+  {
+    "text": " under",
+    "startMs": 15060,
+    "endMs": 15320,
+    "timestampMs": 15190,
+    "confidence": 0.9679
+  },
+  {
+    "text": " U.S.",
+    "startMs": 15320,
+    "endMs": 15860,
+    "timestampMs": 15590,
+    "confidence": null
+  },
+  {
+    "text": " military",
+    "startMs": 16000,
+    "endMs": 16180,
+    "timestampMs": 16090,
+    "confidence": 0.9686
+  },
+  {
+    "text": " aircraft",
+    "startMs": 16180,
+    "endMs": 16740,
+    "timestampMs": 16460,
+    "confidence": 0.9865
+  },
+  {
+    "text": " escorts.",
+    "startMs": 16740,
+    "endMs": 17160,
+    "timestampMs": 16950,
+    "confidence": 0.9451
+  },
+  {
+    "text": " Washington",
+    "startMs": 17760,
+    "endMs": 18160,
+    "timestampMs": 17960,
+    "confidence": 0.9968
+  },
+  {
+    "text": " instantly",
+    "startMs": 18160,
+    "endMs": 18800,
+    "timestampMs": 18480,
+    "confidence": 0.9171
+  },
+  {
+    "text": " called",
+    "startMs": 18800,
+    "endMs": 19100,
+    "timestampMs": 18950,
+    "confidence": 0.9682
+  },
+  {
+    "text": " the",
+    "startMs": 19100,
+    "endMs": 19240,
+    "timestampMs": 19170,
+    "confidence": 0.9853
+  },
+  {
+    "text": " report",
+    "startMs": 19240,
+    "endMs": 19500,
+    "timestampMs": 19370,
+    "confidence": 0.984
+  },
+  {
+    "text": " false.",
+    "startMs": 19500,
+    "endMs": 19880,
+    "timestampMs": 19690,
+    "confidence": 0.8696
+  },
+  {
+    "text": " An",
+    "startMs": 20380,
+    "endMs": 20580,
+    "timestampMs": 20480,
+    "confidence": 0.8703
+  },
+  {
+    "text": " Iranian",
+    "startMs": 20580,
+    "endMs": 20840,
+    "timestampMs": 20710,
+    "confidence": 0.9928
+  },
+  {
+    "text": " commander",
+    "startMs": 20840,
+    "endMs": 21260,
+    "timestampMs": 21050,
+    "confidence": 0.9469
+  },
+  {
+    "text": " even",
+    "startMs": 21260,
+    "endMs": 21540,
+    "timestampMs": 21400,
+    "confidence": 0.977
+  },
+  {
+    "text": " mocked",
+    "startMs": 21540,
+    "endMs": 21960,
+    "timestampMs": 21750,
+    "confidence": 0.9506
+  },
+  {
+    "text": " the",
+    "startMs": 21960,
+    "endMs": 22080,
+    "timestampMs": 22020,
+    "confidence": 0.9916
+  },
+  {
+    "text": " Pentagon",
+    "startMs": 22080,
+    "endMs": 22380,
+    "timestampMs": 22230,
+    "confidence": 0.9944
+  },
+  {
+    "text": " online:",
+    "startMs": 22380,
+    "endMs": 22920,
+    "timestampMs": 22650,
+    "confidence": 0.9513
+  },
+  {
+    "text": " \"No",
+    "startMs": 23360,
+    "endMs": 23600,
+    "timestampMs": 23480,
+    "confidence": 0.7015
+  },
+  {
+    "text": " vessels",
+    "startMs": 23600,
+    "endMs": 23860,
+    "timestampMs": 23730,
+    "confidence": null
+  },
+  {
+    "text": " struck",
+    "startMs": 23860,
+    "endMs": 24280,
+    "timestampMs": 24070,
+    "confidence": 0.9706
+  },
+  {
+    "text": " sea",
+    "startMs": 24280,
+    "endMs": 24580,
+    "timestampMs": 24430,
+    "confidence": 0.5311
+  },
+  {
+    "text": " mines.",
+    "startMs": 24580,
+    "endMs": 24800,
+    "timestampMs": 24690,
+    "confidence": 0.981
+  },
+  {
+    "text": " It",
+    "startMs": 25140,
+    "endMs": 25320,
+    "timestampMs": 25230,
+    "confidence": 0.9896
+  },
+  {
+    "text": " was",
+    "startMs": 25320,
+    "endMs": 25480,
+    "timestampMs": 25400,
+    "confidence": 0.9962
+  },
+  {
+    "text": " the",
+    "startMs": 25480,
+    "endMs": 25660,
+    "timestampMs": 25570,
+    "confidence": 0.9849
+  },
+  {
+    "text": " sea",
+    "startMs": 25660,
+    "endMs": 25920,
+    "timestampMs": 25790,
+    "confidence": 0.9453
+  },
+  {
+    "text": " mines",
+    "startMs": 25920,
+    "endMs": 26180,
+    "timestampMs": 26050,
+    "confidence": 0.9886
+  },
+  {
+    "text": " that",
+    "startMs": 26180,
+    "endMs": 26480,
+    "timestampMs": 26330,
+    "confidence": 0.9934
+  },
+  {
+    "text": " struck",
+    "startMs": 26480,
+    "endMs": 26740,
+    "timestampMs": 26610,
+    "confidence": 0.9943
+  },
+  {
+    "text": " the",
+    "startMs": 26740,
+    "endMs": 26960,
+    "timestampMs": 26850,
+    "confidence": 0.9855
+  },
+  {
+    "text": " vessels.\"",
+    "startMs": 26960,
+    "endMs": 27160,
+    "timestampMs": 27060,
+    "confidence": 0.9686
+  },
+  {
+    "text": " Here",
+    "startMs": 27820,
+    "endMs": 28100,
+    "timestampMs": 27960,
+    "confidence": 0.4099
+  },
+  {
+    "text": " is",
+    "startMs": 28100,
+    "endMs": 28280,
+    "timestampMs": 28190,
+    "confidence": 0.7346
+  },
+  {
+    "text": " what",
+    "startMs": 28280,
+    "endMs": 28400,
+    "timestampMs": 28340,
+    "confidence": 0.9909
+  },
+  {
+    "text": " the",
+    "startMs": 28400,
+    "endMs": 28520,
+    "timestampMs": 28460,
+    "confidence": 0.9844
+  },
+  {
+    "text": " hard",
+    "startMs": 28520,
+    "endMs": 28720,
+    "timestampMs": 28620,
+    "confidence": 0.9939
+  },
+  {
+    "text": " data",
+    "startMs": 28720,
+    "endMs": 28940,
+    "timestampMs": 28830,
+    "confidence": 0.9915
+  },
+  {
+    "text": " shows.",
+    "startMs": 28940,
+    "endMs": 29200,
+    "timestampMs": 29070,
+    "confidence": 0.9815
+  },
+  {
+    "text": " Since",
+    "startMs": 29720,
+    "endMs": 29860,
+    "timestampMs": 29790,
+    "confidence": 0.9481
+  },
+  {
+    "text": " March",
+    "startMs": 29860,
+    "endMs": 30100,
+    "timestampMs": 29980,
+    "confidence": 0.9899
+  },
+  {
+    "text": " 2026,",
+    "startMs": 30100,
+    "endMs": 30860,
+    "timestampMs": 30480,
+    "confidence": 0.9151
+  },
+  {
+    "text": " maritime",
+    "startMs": 31320,
+    "endMs": 31520,
+    "timestampMs": 31420,
+    "confidence": 0.9809
+  },
+  {
+    "text": " monitors",
+    "startMs": 31520,
+    "endMs": 31980,
+    "timestampMs": 31750,
+    "confidence": 0.9919
+  },
+  {
+    "text": " have",
+    "startMs": 31980,
+    "endMs": 32180,
+    "timestampMs": 32080,
+    "confidence": 0.9959
+  },
+  {
+    "text": " logged",
+    "startMs": 32180,
+    "endMs": 32420,
+    "timestampMs": 32300,
+    "confidence": 0.9843
+  },
+  {
+    "text": " 219",
+    "startMs": 32420,
+    "endMs": 33300,
+    "timestampMs": 32860,
+    "confidence": 0.851
+  },
+  {
+    "text": " security",
+    "startMs": 33300,
+    "endMs": 33900,
+    "timestampMs": 33600,
+    "confidence": 0.989
+  },
+  {
+    "text": " incidents",
+    "startMs": 33900,
+    "endMs": 34460,
+    "timestampMs": 34180,
+    "confidence": 0.9959
+  },
+  {
+    "text": " across",
+    "startMs": 34460,
+    "endMs": 34840,
+    "timestampMs": 34650,
+    "confidence": 0.9948
+  },
+  {
+    "text": " the",
+    "startMs": 34840,
+    "endMs": 35200,
+    "timestampMs": 35020,
+    "confidence": 0.9969
+  },
+  {
+    "text": " region.",
+    "startMs": 35200,
+    "endMs": 35400,
+    "timestampMs": 35300,
+    "confidence": 0.9972
+  },
+  {
+    "text": " Four",
+    "startMs": 35880,
+    "endMs": 36160,
+    "timestampMs": 36020,
+    "confidence": 0.956
+  },
+  {
+    "text": " tanker",
+    "startMs": 36160,
+    "endMs": 36500,
+    "timestampMs": 36330,
+    "confidence": 0.4795
+  },
+  {
+    "text": " strikes",
+    "startMs": 36500,
+    "endMs": 36740,
+    "timestampMs": 36620,
+    "confidence": 0.9964
+  },
+  {
+    "text": " are",
+    "startMs": 36740,
+    "endMs": 36940,
+    "timestampMs": 36840,
+    "confidence": 0.9919
+  },
+  {
+    "text": " confirmed",
+    "startMs": 36940,
+    "endMs": 37220,
+    "timestampMs": 37080,
+    "confidence": 0.9973
+  },
+  {
+    "text": " in",
+    "startMs": 37220,
+    "endMs": 37520,
+    "timestampMs": 37370,
+    "confidence": 0.9955
+  },
+  {
+    "text": " December",
+    "startMs": 37520,
+    "endMs": 37780,
+    "timestampMs": 37650,
+    "confidence": 0.9951
+  },
+  {
+    "text": " alone.",
+    "startMs": 37780,
+    "endMs": 38260,
+    "timestampMs": 38020,
+    "confidence": 0.9954
+  },
+  {
+    "text": " Yet",
+    "startMs": 38720,
+    "endMs": 38900,
+    "timestampMs": 38810,
+    "confidence": 0.9856
+  },
+  {
+    "text": " across",
+    "startMs": 38900,
+    "endMs": 39180,
+    "timestampMs": 39040,
+    "confidence": 0.8028
+  },
+  {
+    "text": " all",
+    "startMs": 39180,
+    "endMs": 39740,
+    "timestampMs": 39460,
+    "confidence": 0.9709
+  },
+  {
+    "text": " of",
+    "startMs": 39740,
+    "endMs": 39920,
+    "timestampMs": 39830,
+    "confidence": 0.9763
+  },
+  {
+    "text": " Iran's",
+    "startMs": 39920,
+    "endMs": 40300,
+    "timestampMs": 40110,
+    "confidence": 0.9892
+  },
+  {
+    "text": " mine",
+    "startMs": 40300,
+    "endMs": 40520,
+    "timestampMs": 40410,
+    "confidence": 0.8708
+  },
+  {
+    "text": " claims,",
+    "startMs": 40520,
+    "endMs": 40800,
+    "timestampMs": 40660,
+    "confidence": 0.9818
+  },
+  {
+    "text": " zero",
+    "startMs": 41260,
+    "endMs": 41560,
+    "timestampMs": 41410,
+    "confidence": 0.9374
+  },
+  {
+    "text": " have",
+    "startMs": 41560,
+    "endMs": 41900,
+    "timestampMs": 41730,
+    "confidence": 0.9744
+  },
+  {
+    "text": " been",
+    "startMs": 41900,
+    "endMs": 42040,
+    "timestampMs": 41970,
+    "confidence": 0.9969
+  },
+  {
+    "text": " independently",
+    "startMs": 42040,
+    "endMs": 42540,
+    "timestampMs": 42290,
+    "confidence": 0.9972
+  },
+  {
+    "text": " verified.",
+    "startMs": 42540,
+    "endMs": 42960,
+    "timestampMs": 42750,
+    "confidence": 0.9952
+  },
+  {
+    "text": " So",
+    "startMs": 43580,
+    "endMs": 43800,
+    "timestampMs": 43690,
+    "confidence": 0.9484
+  },
+  {
+    "text": " who",
+    "startMs": 43800,
+    "endMs": 44140,
+    "timestampMs": 43970,
+    "confidence": 0.6677
+  },
+  {
+    "text": " is",
+    "startMs": 44140,
+    "endMs": 44260,
+    "timestampMs": 44200,
+    "confidence": 0.6387
+  },
+  {
+    "text": " lying?",
+    "startMs": 44260,
+    "endMs": 44480,
+    "timestampMs": 44370,
+    "confidence": 0.9972
+  },
+  {
+    "text": " Read",
+    "startMs": 45000,
+    "endMs": 45260,
+    "timestampMs": 45130,
+    "confidence": 0.9511
+  },
+  {
+    "text": " the",
+    "startMs": 45260,
+    "endMs": 45500,
+    "timestampMs": 45380,
+    "confidence": 0.9843
+  },
+  {
+    "text": " fine",
+    "startMs": 45500,
+    "endMs": 45780,
+    "timestampMs": 45640,
+    "confidence": 0.8644
+  },
+  {
+    "text": " print.",
+    "startMs": 45780,
+    "endMs": 46140,
+    "timestampMs": 45960,
+    "confidence": 0.9918
+  },
+  {
+    "text": " U.S.",
+    "startMs": 46600,
+    "endMs": 46940,
+    "timestampMs": 46770,
+    "confidence": null
+  },
+  {
+    "text": " Central",
+    "startMs": 46980,
+    "endMs": 47140,
+    "timestampMs": 47060,
+    "confidence": 0.8414
+  },
+  {
+    "text": " Command",
+    "startMs": 47140,
+    "endMs": 47400,
+    "timestampMs": 47270,
+    "confidence": 0.9847
+  },
+  {
+    "text": " only",
+    "startMs": 47400,
+    "endMs": 47780,
+    "timestampMs": 47590,
+    "confidence": 0.9841
+  },
+  {
+    "text": " denies",
+    "startMs": 47780,
+    "endMs": 48140,
+    "timestampMs": 47960,
+    "confidence": 0.9986
+  },
+  {
+    "text": " mine",
+    "startMs": 48140,
+    "endMs": 48440,
+    "timestampMs": 48290,
+    "confidence": 0.9654
+  },
+  {
+    "text": " hits",
+    "startMs": 48440,
+    "endMs": 48660,
+    "timestampMs": 48550,
+    "confidence": 0.755
+  },
+  {
+    "text": " inside",
+    "startMs": 48660,
+    "endMs": 49080,
+    "timestampMs": 48870,
+    "confidence": 0.9941
+  },
+  {
+    "text": " internationally",
+    "startMs": 49080,
+    "endMs": 49960,
+    "timestampMs": 49520,
+    "confidence": 0.9711
+  },
+  {
+    "text": " recognized",
+    "startMs": 49960,
+    "endMs": 50520,
+    "timestampMs": 50240,
+    "confidence": 0.6492
+  },
+  {
+    "text": " lanes.",
+    "startMs": 50520,
+    "endMs": 50980,
+    "timestampMs": 50750,
+    "confidence": 0.9517
+  },
+  {
+    "text": " Iran",
+    "startMs": 51420,
+    "endMs": 51780,
+    "timestampMs": 51600,
+    "confidence": 0.9987
+  },
+  {
+    "text": " says",
+    "startMs": 51780,
+    "endMs": 52000,
+    "timestampMs": 51890,
+    "confidence": 0.991
+  },
+  {
+    "text": " those",
+    "startMs": 52000,
+    "endMs": 52220,
+    "timestampMs": 52110,
+    "confidence": 0.9822
+  },
+  {
+    "text": " tankers",
+    "startMs": 52220,
+    "endMs": 52580,
+    "timestampMs": 52400,
+    "confidence": null
+  },
+  {
+    "text": " switched",
+    "startMs": 52580,
+    "endMs": 52820,
+    "timestampMs": 52700,
+    "confidence": 0.9892
+  },
+  {
+    "text": " off",
+    "startMs": 52820,
+    "endMs": 53040,
+    "timestampMs": 52930,
+    "confidence": 0.9976
+  },
+  {
+    "text": " their",
+    "startMs": 53040,
+    "endMs": 53200,
+    "timestampMs": 53120,
+    "confidence": 0.9931
+  },
+  {
+    "text": " radars",
+    "startMs": 53200,
+    "endMs": 53640,
+    "timestampMs": 53420,
+    "confidence": 0.9806
+  },
+  {
+    "text": " and",
+    "startMs": 53640,
+    "endMs": 53880,
+    "timestampMs": 53760,
+    "confidence": 0.9831
+  },
+  {
+    "text": " snuck",
+    "startMs": 53880,
+    "endMs": 54240,
+    "timestampMs": 54060,
+    "confidence": 0.9977
+  },
+  {
+    "text": " through",
+    "startMs": 54240,
+    "endMs": 54440,
+    "timestampMs": 54340,
+    "confidence": 0.8095
+  },
+  {
+    "text": " forbidden",
+    "startMs": 54440,
+    "endMs": 54760,
+    "timestampMs": 54600,
+    "confidence": 0.9081
+  },
+  {
+    "text": " waters.",
+    "startMs": 54760,
+    "endMs": 55220,
+    "timestampMs": 54990,
+    "confidence": 0.9983
+  },
+  {
+    "text": " Yet",
+    "startMs": 55740,
+    "endMs": 55960,
+    "timestampMs": 55850,
+    "confidence": 0.9797
+  },
+  {
+    "text": " Tehran",
+    "startMs": 55960,
+    "endMs": 56280,
+    "timestampMs": 56120,
+    "confidence": 0.9018
+  },
+  {
+    "text": " still",
+    "startMs": 56280,
+    "endMs": 56520,
+    "timestampMs": 56400,
+    "confidence": 0.9955
+  },
+  {
+    "text": " refuses",
+    "startMs": 56520,
+    "endMs": 56900,
+    "timestampMs": 56710,
+    "confidence": 0.996
+  },
+  {
+    "text": " to",
+    "startMs": 56900,
+    "endMs": 57140,
+    "timestampMs": 57020,
+    "confidence": 0.9987
+  },
+  {
+    "text": " name",
+    "startMs": 57140,
+    "endMs": 57320,
+    "timestampMs": 57230,
+    "confidence": 0.9985
+  },
+  {
+    "text": " a",
+    "startMs": 57320,
+    "endMs": 57540,
+    "timestampMs": 57430,
+    "confidence": 0.9881
+  },
+  {
+    "text": " single",
+    "startMs": 57540,
+    "endMs": 57960,
+    "timestampMs": 57750,
+    "confidence": 0.9793
+  },
+  {
+    "text": " ship",
+    "startMs": 57960,
+    "endMs": 58340,
+    "timestampMs": 58150,
+    "confidence": 0.9979
+  },
+  {
+    "text": " or",
+    "startMs": 58340,
+    "endMs": 58720,
+    "timestampMs": 58530,
+    "confidence": 0.9453
+  },
+  {
+    "text": " crew.",
+    "startMs": 58720,
+    "endMs": 59060,
+    "timestampMs": 58890,
+    "confidence": 0.9613
+  },
+  {
+    "text": " Both",
+    "startMs": 59880,
+    "endMs": 60080,
+    "timestampMs": 59980,
+    "confidence": 0.9941
+  },
+  {
+    "text": " sides",
+    "startMs": 60080,
+    "endMs": 60400,
+    "timestampMs": 60240,
+    "confidence": 0.998
+  },
+  {
+    "text": " have",
+    "startMs": 60400,
+    "endMs": 60800,
+    "timestampMs": 60600,
+    "confidence": 0.9933
+  },
+  {
+    "text": " everything",
+    "startMs": 60800,
+    "endMs": 61220,
+    "timestampMs": 61010,
+    "confidence": 0.996
+  },
+  {
+    "text": " to",
+    "startMs": 61220,
+    "endMs": 61400,
+    "timestampMs": 61310,
+    "confidence": 0.9978
+  },
+  {
+    "text": " hide.",
+    "startMs": 61400,
+    "endMs": 61600,
+    "timestampMs": 61500,
+    "confidence": 0.9993
+  },
+  {
+    "text": " Phantom",
+    "startMs": 62080,
+    "endMs": 62340,
+    "timestampMs": 62210,
+    "confidence": 0.962
+  },
+  {
+    "text": " mine",
+    "startMs": 62340,
+    "endMs": 62600,
+    "timestampMs": 62470,
+    "confidence": 0.3416
+  },
+  {
+    "text": " panics",
+    "startMs": 62600,
+    "endMs": 62940,
+    "timestampMs": 62770,
+    "confidence": 0.9096
+  },
+  {
+    "text": " let",
+    "startMs": 62940,
+    "endMs": 63140,
+    "timestampMs": 63040,
+    "confidence": 0.9647
+  },
+  {
+    "text": " Iran",
+    "startMs": 63140,
+    "endMs": 63340,
+    "timestampMs": 63240,
+    "confidence": 0.9203
+  },
+  {
+    "text": " spike",
+    "startMs": 63340,
+    "endMs": 63680,
+    "timestampMs": 63510,
+    "confidence": 0.9492
+  },
+  {
+    "text": " shipping",
+    "startMs": 63680,
+    "endMs": 64000,
+    "timestampMs": 63840,
+    "confidence": 0.9909
+  },
+  {
+    "text": " insurance",
+    "startMs": 64000,
+    "endMs": 64420,
+    "timestampMs": 64210,
+    "confidence": 0.9972
+  },
+  {
+    "text": " and",
+    "startMs": 64420,
+    "endMs": 64920,
+    "timestampMs": 64670,
+    "confidence": 0.913
+  },
+  {
+    "text": " enforce",
+    "startMs": 64920,
+    "endMs": 65220,
+    "timestampMs": 65070,
+    "confidence": 0.9966
+  },
+  {
+    "text": " its",
+    "startMs": 65220,
+    "endMs": 65500,
+    "timestampMs": 65360,
+    "confidence": 0.9813
+  },
+  {
+    "text": " two-year",
+    "startMs": 65500,
+    "endMs": 66040,
+    "timestampMs": 65770,
+    "confidence": null
+  },
+  {
+    "text": " ban",
+    "startMs": 66040,
+    "endMs": 66360,
+    "timestampMs": 66200,
+    "confidence": 0.9998
+  },
+  {
+    "text": " on",
+    "startMs": 66360,
+    "endMs": 66600,
+    "timestampMs": 66480,
+    "confidence": 0.9974
+  },
+  {
+    "text": " Israel-linked",
+    "startMs": 66600,
+    "endMs": 67380,
+    "timestampMs": 66990,
+    "confidence": null
+  },
+  {
+    "text": " ships.",
+    "startMs": 67380,
+    "endMs": 67520,
+    "timestampMs": 67450,
+    "confidence": 0.9941
+  },
+  {
+    "text": " Meanwhile,",
+    "startMs": 68280,
+    "endMs": 68560,
+    "timestampMs": 68420,
+    "confidence": 0.9963
+  },
+  {
+    "text": " Washington",
+    "startMs": 68900,
+    "endMs": 69100,
+    "timestampMs": 69000,
+    "confidence": 0.9993
+  },
+  {
+    "text": " just",
+    "startMs": 69100,
+    "endMs": 69420,
+    "timestampMs": 69260,
+    "confidence": 0.9838
+  },
+  {
+    "text": " urged",
+    "startMs": 69420,
+    "endMs": 69620,
+    "timestampMs": 69520,
+    "confidence": 0.9632
+  },
+  {
+    "text": " shipping",
+    "startMs": 69620,
+    "endMs": 69880,
+    "timestampMs": 69750,
+    "confidence": 0.9897
+  },
+  {
+    "text": " giants",
+    "startMs": 69880,
+    "endMs": 70180,
+    "timestampMs": 70030,
+    "confidence": 0.9976
+  },
+  {
+    "text": " in",
+    "startMs": 70180,
+    "endMs": 70400,
+    "timestampMs": 70290,
+    "confidence": 0.9948
+  },
+  {
+    "text": " London",
+    "startMs": 70400,
+    "endMs": 70660,
+    "timestampMs": 70530,
+    "confidence": 0.9931
+  },
+  {
+    "text": " to",
+    "startMs": 70660,
+    "endMs": 71120,
+    "timestampMs": 70890,
+    "confidence": 0.9932
+  },
+  {
+    "text": " push",
+    "startMs": 71120,
+    "endMs": 71320,
+    "timestampMs": 71220,
+    "confidence": 0.994
+  },
+  {
+    "text": " more",
+    "startMs": 71320,
+    "endMs": 71640,
+    "timestampMs": 71480,
+    "confidence": 0.9951
+  },
+  {
+    "text": " tankers",
+    "startMs": 71640,
+    "endMs": 72100,
+    "timestampMs": 71870,
+    "confidence": null
+  },
+  {
+    "text": " through",
+    "startMs": 72100,
+    "endMs": 72280,
+    "timestampMs": 72190,
+    "confidence": 0.9936
+  },
+  {
+    "text": " a",
+    "startMs": 72280,
+    "endMs": 72440,
+    "timestampMs": 72360,
+    "confidence": 0.9932
+  },
+  {
+    "text": " chokepoint",
+    "startMs": 72440,
+    "endMs": 72900,
+    "timestampMs": 72670,
+    "confidence": null
+  },
+  {
+    "text": " carrying",
+    "startMs": 72900,
+    "endMs": 73200,
+    "timestampMs": 73050,
+    "confidence": 0.904
+  },
+  {
+    "text": " 25",
+    "startMs": 73200,
+    "endMs": 73680,
+    "timestampMs": 73440,
+    "confidence": 0.9783
+  },
+  {
+    "text": " percent",
+    "startMs": 73680,
+    "endMs": 74260,
+    "timestampMs": 73970,
+    "confidence": 0.3249
+  },
+  {
+    "text": " of",
+    "startMs": 74260,
+    "endMs": 74480,
+    "timestampMs": 74370,
+    "confidence": 0.9943
+  },
+  {
+    "text": " global",
+    "startMs": 74480,
+    "endMs": 74780,
+    "timestampMs": 74630,
+    "confidence": 0.9875
+  },
+  {
+    "text": " seaborne",
+    "startMs": 74780,
+    "endMs": 75240,
+    "timestampMs": 75010,
+    "confidence": null
+  },
+  {
+    "text": " oil",
+    "startMs": 75240,
+    "endMs": 75560,
+    "timestampMs": 75400,
+    "confidence": 0.9991
+  },
+  {
+    "text": " and",
+    "startMs": 75560,
+    "endMs": 76040,
+    "timestampMs": 75800,
+    "confidence": 0.8914
+  },
+  {
+    "text": " 30",
+    "startMs": 76040,
+    "endMs": 76420,
+    "timestampMs": 76230,
+    "confidence": 0.9861
+  },
+  {
+    "text": " percent",
+    "startMs": 76420,
+    "endMs": 76860,
+    "timestampMs": 76640,
+    "confidence": 0.9887
+  },
+  {
+    "text": " of",
+    "startMs": 76860,
+    "endMs": 77200,
+    "timestampMs": 77030,
+    "confidence": 0.9967
+  },
+  {
+    "text": " world",
+    "startMs": 77200,
+    "endMs": 77440,
+    "timestampMs": 77320,
+    "confidence": 0.9123
+  },
+  {
+    "text": " fertilizers.",
+    "startMs": 77440,
+    "endMs": 78080,
+    "timestampMs": 77760,
+    "confidence": 0.989
+  },
+  {
+    "text": " One",
+    "startMs": 78700,
+    "endMs": 79060,
+    "timestampMs": 78880,
+    "confidence": 0.9805
+  },
+  {
+    "text": " side",
+    "startMs": 79060,
+    "endMs": 79340,
+    "timestampMs": 79200,
+    "confidence": 0.9979
+  },
+  {
+    "text": " hides",
+    "startMs": 79340,
+    "endMs": 79620,
+    "timestampMs": 79480,
+    "confidence": 0.9926
+  },
+  {
+    "text": " the",
+    "startMs": 79620,
+    "endMs": 79800,
+    "timestampMs": 79710,
+    "confidence": 0.9721
+  },
+  {
+    "text": " ship",
+    "startMs": 79800,
+    "endMs": 79960,
+    "timestampMs": 79880,
+    "confidence": 0.9975
+  },
+  {
+    "text": " names.",
+    "startMs": 79960,
+    "endMs": 80180,
+    "timestampMs": 80070,
+    "confidence": 0.738
+  },
+  {
+    "text": " The",
+    "startMs": 80480,
+    "endMs": 80620,
+    "timestampMs": 80550,
+    "confidence": 0.9903
+  },
+  {
+    "text": " other",
+    "startMs": 80620,
+    "endMs": 80820,
+    "timestampMs": 80720,
+    "confidence": 0.9943
+  },
+  {
+    "text": " denies",
+    "startMs": 80820,
+    "endMs": 81380,
+    "timestampMs": 81100,
+    "confidence": 0.9873
+  },
+  {
+    "text": " the",
+    "startMs": 81380,
+    "endMs": 81560,
+    "timestampMs": 81470,
+    "confidence": 0.9933
+  },
+  {
+    "text": " blasts.",
+    "startMs": 81560,
+    "endMs": 82120,
+    "timestampMs": 81840,
+    "confidence": 0.9855
+  },
+  {
+    "text": " Who",
+    "startMs": 82460,
+    "endMs": 82620,
+    "timestampMs": 82540,
+    "confidence": 0.9852
+  },
+  {
+    "text": " do",
+    "startMs": 82620,
+    "endMs": 82680,
+    "timestampMs": 82650,
+    "confidence": 0.9936
+  },
+  {
+    "text": " you",
+    "startMs": 82680,
+    "endMs": 82860,
+    "timestampMs": 82770,
+    "confidence": 0.9804
+  },
+  {
+    "text": " think",
+    "startMs": 82860,
+    "endMs": 83020,
+    "timestampMs": 82940,
+    "confidence": 0.9975
+  },
+  {
+    "text": " is",
+    "startMs": 83020,
+    "endMs": 83200,
+    "timestampMs": 83110,
+    "confidence": 0.9933
+  },
+  {
+    "text": " bluffing?",
+    "startMs": 83200,
+    "endMs": 83560,
+    "timestampMs": 83380,
+    "confidence": 0.9852
+  }
+]

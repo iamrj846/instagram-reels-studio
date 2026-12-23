@@ -1,0 +1,483 @@
+================================================================================
+VIDEO-5 MASTER PRODUCTION BLUEPRINT (4K VERTICAL DOCUMENTARY REEL)
+Topic: India's Jobless Youth Crisis (Walk-In Chaos, Backlog, Layoffs & AI)
+Target System: Antigravity + Remotion (2160x3840, 30fps, 9:16, Pure Black Theme)
+================================================================================
+
+--------------------------------------------------------------------------------
+SECTION 1: COMPLETE SCRIPT (SINGLE PARAGRAPH — SARVAM AI PLAYGROUND READY)
+--------------------------------------------------------------------------------
+
+पुणे में सिर्फ 100 आईटी जॉब्स के लिए 3,000 से ज़्यादा इंजीनियर लाइन में लग गए। गुजरात में 10 वैकेंसी के लिए 1,800 लोग पहुँचे, भीड़ से होटल की रेलिंग तक टूट गई। भारत में शहरी युवाओं की बेरोज़गारी 19 प्रतिशत पहुँच चुकी है। आखिर युवाओं के साथ यह हो क्या रहा है? यह दो तरफ़ा संकट है। एक तरफ हर साल लाखों नए ग्रेजुएट निकलते हैं, और पुराने बैच पहले से बेरोज़गार बैठे हैं। यानी 2023, 2024, 2025 और 2026 के सभी बैच आज एक ही सीट के लिए लड़ रहे हैं। दूसरी तरफ एआई और लेऑफ्स से नौकरियाँ घट रही हैं। 2022 से अब तक अकेले भारतीय स्टार्टअप्स ने 37,000 से ज़्यादा लोगों को निकाला है। और 2026 में यह लहर बड़ी आईटी कंपनियों तक पहुँच गई, टीसीएस का हेडकाउंट 23,000 से ज़्यादा घटा, और एआई के चलते इस साल भारत में 35,000 तक आईटी जॉब्स जाने का अनुमान है। नवंबर 2026 की टेक हायरिंग रिपोर्ट का सबसे चौंकाने वाला आंकड़ा देखो। आज भारत की कुल टेक जॉब्स में से सिर्फ 3.7 प्रतिशत ही फ्रेशर्स के लिए हैं, जबकि आधे से ज़्यादा सिर्फ सीनियर्स के लिए। प्राइवेट कॉलेज 10 से 25 लाख फीस वसूलते हैं, लेकिन 15 साल बाद भी आईटी फ्रेशर की सैलरी साढ़े 3 लाख पर अटकी है। जब एक सीट पर हज़ारों दावेदार हों, तो कंपनी सैलरी क्यों बढ़ाएगी? पहले कंपनियाँ फ्रेशर्स को बेसिक कोडिंग, टेस्टिंग और सपोर्ट के लिए हायर करती थीं। आज वही काम एआई आधे समय में कर रहा है। इसलिए कंपनियाँ फ्रेशर्स को ट्रेन करने के बजाय ऐसे अनुभवी लोग चुन रही हैं, जो पहले दिन से एआई के साथ 3 गुना काम निकाल सकें। कड़वा सच यह है कि अब सिर्फ महँगी डिग्री से नौकरी नहीं मिलेगी। कमेंट में बताओ, इस भीड़ में लाखों की प्राइवेट डिग्री लेना सही है, या सीधा स्किल्स सीखना? ऐसे ही डेटा बैक्ड अपडेट्स के लिए अभी फॉलो करो।
+
+
+--------------------------------------------------------------------------------
+SECTION 2: SCENE-BY-SCENE SCRIPT SEGREGATION
+--------------------------------------------------------------------------------
+*Note for Antigravity: Automatically detect and sync exact scene start/end
+frames and micro-beat transitions directly from Whisper word-level timestamps
+of the 1.0x native voiceover in `videos/video-5/audio/`. Never stretch, cut, or
+pad the audio.*
+
+[Scene 1 | Shocking Hook — Real Walk-In Chaos & 19% Urban Youth Unemployment]
+पुणे में सिर्फ 100 IT जॉब्स के लिए 3,000 से ज़्यादा इंजीनियर लाइन में लग गए।
+गुजरात में 10 वैकेंसी के लिए 1,800 लोग पहुँचे—भीड़ से होटल की रेलिंग तक टूट गई।
+भारत में शहरी युवाओं की बेरोज़गारी 19 प्रतिशत पहुँच चुकी है।
+आखिर युवाओं के साथ यह हो क्या रहा है?
+
+[Scene 2 | The Double Squeeze — Piling Backlog + Rising Layoffs & AI]
+यह दो तरफ़ा संकट है।
+एक तरफ हर साल लाखों नए ग्रेजुएट निकलते हैं, और पुराने बैच पहले से बेरोज़गार बैठे हैं।
+यानी 2023, 2024, 2025 और 2026 के सभी बैच आज एक ही सीट के लिए लड़ रहे हैं।
+दूसरी तरफ AI और लेऑफ्स से नौकरियाँ घट रही हैं।
+2022 से अब तक अकेले भारतीय स्टार्टअप्स ने 37,000 से ज़्यादा लोगों को निकाला है।
+और 2026 में यह लहर बड़ी IT कंपनियों तक पहुँच गई—TCS का हेडकाउंट 23,000 से ज़्यादा घटा, और AI के चलते इस साल भारत में 35,000 तक IT जॉब्स जाने का अनुमान है।
+
+[Scene 3 | The 3.7% Shock & Hefty College Fees Trap]
+नवंबर 2026 की टेक हायरिंग रिपोर्ट का सबसे चौंकाने वाला आंकड़ा देखो।
+आज भारत की कुल टेक जॉब्स में से सिर्फ 3.7 प्रतिशत ही फ्रेशर्स के लिए हैं—जबकि आधे से ज़्यादा सिर्फ सीनियर्स के लिए।
+प्राइवेट कॉलेज 10 से 25 लाख फीस वसूलते हैं, लेकिन 15 साल बाद भी IT फ्रेशर की सैलरी साढ़े 3 लाख पर अटकी है।
+जब एक सीट पर हज़ारों दावेदार हों, तो कंपनी सैलरी क्यों बढ़ाएगी?
+
+[Scene 4 | Why AI Hit Freshers the Hardest]
+पहले कंपनियाँ फ्रेशर्स को बेसिक कोडिंग, टेस्टिंग और सपोर्ट के लिए हायर करती थीं।
+आज वही काम AI आधे समय में कर रहा है।
+इसलिए कंपनियाँ फ्रेशर्स को ट्रेन करने के बजाय ऐसे अनुभवी लोग चुन रही हैं, जो पहले दिन से AI के साथ 3 गुना काम निकाल सकें।
+
+[Scene 5 | Closing Truth, Comment Debate & Dark-Mode Epilogue]
+कड़वा सच यह है कि अब सिर्फ महँगी डिग्री से नौकरी नहीं मिलेगी।
+कमेंट में बताओ—इस भीड़ में लाखों की प्राइवेट डिग्री लेना सही है, या सीधा स्किल्स सीखना?
+ऐसे ही डेटा-बैक्ड अपडेट्स के लिए अभी फॉलो करो।
+
+
+--------------------------------------------------------------------------------
+SECTION 3: GLOBAL PRODUCTION, CREATIVE FREEDOM & COLOR DESIGN SYSTEM
+--------------------------------------------------------------------------------
+
+1. AUTONOMOUS TOOL, PACKAGE & SKILL INSTALLATION (MANDATORY):
+   Before designing or writing a single line of code, inspect your environment
+   and autonomously install ANY missing npm/Python packages, Remotion plugins,
+   SVG/D3/TopoJSON mapping tools, shader/blur/particle libraries, AI image-
+   generation tools, SFX synthesis/audio packs, or agent skills you feel will
+   elevate this video to cinema-grade 4K documentary quality.
+
+2. CREATIVE FREEDOM & PROFESSIONAL VIDEO EDITING DIRECTIVE:
+   **IMPORTANT:** Everything in Section 4 is a **creative suggestion and high-
+   level blueprint—NOT a rigid rulebook**. Use your own artistic vision,
+   professional filmography, pacing instincts, and motion-editing mastery to
+   make every scene **100x better**. Feel free to improvise on the fly with:
+   - Motivated camera choreography (dolly-ins, rack-focus pulls, whip-pans,
+     match-cuts, subtle parallax layers, kinetic typography reveals).
+   - Dynamic depth-of-field, atmospheric lighting sweeps, micro-grain, and
+     glassmorphic reflections so nothing ever feels like a flat PowerPoint slide.
+   - Smart framing that respects safe spaces while letting dark cinematic images
+     breathe edge-to-edge—never cram elements, always guide the viewer's eye
+     to ONE dominant focal point per beat.
+
+3. MULTI-ACCENT COLOR DESIGN SYSTEM (PURE BLACK `#000000` BASE — NEVER MONO):
+   Always anchor the canvas on Pure Black (`#000000`) with dark-glass UI
+   surfaces (`rgba(12, 15, 24, 0.82)` + `1px solid rgba(255,255,255,0.12)`).
+   Give every scene its own unmistakable emotional color temperature:
+   - Crowd Chaos / Crisis / Layoff Alert:    Electric Crimson (`#FF3B30`) & Signal Red (`#EF4444`)
+   - Backlog Pressure / College Fee Trap:    Molten Amber (`#F59E0B`) & Burnt Orange (`#EA580C`)
+   - AI Automation / Tech Code / Terminals:  Cyber Cyan (`#06B6D4`) & Electric Violet (`#8B5CF6`)
+   - Senior Dominance / Skills / Solution:   Emerald Mint (`#10B981`) & Teal (`#14B8A6`)
+   - Primary & Secondary Typography:         Pure White (`#FFFFFF`), Cool Silver (`#9CA3AF`), Muted Slate (`#4B5563`)
+
+4. TECHNICAL STANDARDS & SAFE ZONES (4K: 2160x3840, 30fps):
+   - Zero Tilted UI Elements: Every card, chart, news clipping, and map frame
+     must remain strictly straight (`rotate(0deg)`).
+   - Safe Margins: Keep Zone 1 subtitles comfortably below the top status bar
+     (`~240px+`), leave `~180px` breathing room on the right for Reels icons,
+     and keep Zone 3 strictly above the `560px` bottom Reels UI safe zone.
+   - Visual Rhythm: Trigger a motivated visual beat shift every 2.0–3.2 seconds.
+     Never let a static image sit lifelessly on screen.
+   - Audio Architecture: Maintain a tense, atmospheric dark-documentary low-end
+     pulse (`-24dB`) across all 5 scenes so there are zero sterile silences,
+     and layer crisp, frame-accurate SFX (`-15dB` to `-18dB`) on every cut,
+     counter lock, highlight sweep, map ping, and transition.
+
+
+================================================================================
+SECTION 4: IN-DEPTH CINEMATIC SCENE DESIGNS (SCENES 1 TO 5)
+================================================================================
+
+--------------------------------------------------------------------------------
+SCENE 1: THE WALK-IN CHAOS HOOK (CINEMATIC COLD OPEN)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Signal Crimson (`#FF3B30`) +
+                  Molten Amber (`#F59E0B`) + Cold Streetlight Cyan (`#38BDF8`)
+Layout Note:      Full-bleed Netflix/Vox documentary cold open. INTRO EXCEPTION:
+                  NO news clipping and NO stick figure in Zone 3. Let raw visual
+                  scale and kinetic typography hook the viewer in 1.5 seconds.
+
+[AI Image Generation Plan — 3 Cohesive Cinematic Stills in `public/images/scene1/`]
+1. `s1-01-pune-walkin-crowd.png` (Wide High-Angle Establishing Shot — Beat 1):
+   Dramatic, moody twilight photograph taken from a slightly elevated angle
+   looking down at an endless queue of hundreds of young Indian engineers in
+   formal shirts and backpacks stretching outside a glass IT park gate in Pune.
+   Dark overcast sky in the upper third (generous negative space for subtitles),
+   cinematic 35mm documentary grain, subtle cool-blue and warm-amber streetlamps.
+2. `s1-02-gujarat-railing-crush.png` (Tight High-Tension Crowd Shot — Beat 2):
+   Cinematic, atmospheric close-to-medium shot of a dense, packed crowd of young
+   job seekers holding resume folders pressing forward near a modern hotel
+   entrance metal railing at dusk—dramatic rim lighting, shallow depth of field,
+   raw photojournalistic realism (no gore/violence, pure claustrophobic tension).
+3. `s1-03-lone-graduate-night.png` (Emotional Hero Portrait — Beats 3–4):
+   Back-view silhouette of a young Indian graduate holding a resume folder
+   standing alone on a dark urban overpass looking out at glowing, distant glass
+   corporate towers blurred into bokeh. Deep obsidian negative space across the
+   top and center for oversized `19%` editorial typography.
+
+[Zone 1 — Subtitles (Floating in Upper Negative Space)]
+- Crisp Hinglish word-by-word captions (`#52525B` -> `#FFFFFF` active).
+- High-contrast accents: `3,000+ engineer` (Amber `#F59E0B`), `1,800 log` &
+  `railing tak toot gayi` (Crimson `#FF3B30`), `19 pratishat` (Glowing Crimson).
+
+[Zone 2 — Hero Cinematography, Map Callouts & Kinetic Data]
+- Beat 1 ("Pune mein sirf 100 IT jobs ke liye 3,000+ engineer line mein lag gaye"):
+  Open full-bleed on `s1-01-pune-walkin-crowd.png` with an urgent slow push-in
+  (`scale: 1.0 -> 1.08`). In the lower-center focal area, snap in a razor-sharp
+  frosted-glass **Ratio Shock Card** (`PUNE IT WALK-IN`):
+  - Left side: `100 SEATS` (tiny muted bar)
+  - Right side: **`3,000+ ENGINEERS`** (explosive glowing Amber/Crimson bar
+    extending 30x wider) + subtle pulsing Pune pin on a minimalist mini India
+    radar corner badge.
+- Transition (Beat 1 -> 2): Fast **5-frame horizontal whip-pan + subtle camera
+  shake** sweeping directly into Gujarat.
+- Beat 2 ("Gujarat mein 10 vacancy ke liye 1,800 log pahunche—bheed se hotel ki railing tak toot gayi"):
+  Land on `s1-02-gujarat-railing-crush.png` with a tight dolly-in. Swap the
+  ratio card cleanly to **`GUJARAT WALK-IN`**: `10 VACANCIES` vs. **`1,800 APPLICANTS`**
+  (`180:1 ODDS`) with a micro red-flash glitch pulse right on *"railing tak toot gayi"*.
+- Transition (Beat 2 -> 3): Dramatic **rack-focus pull + dark luminance cross-dissolve**
+  into `s1-03-lone-graduate-night.png`—dropping the chaotic crowd energy into an
+  eerie, dead-silent emotional gut-punch.
+- Beat 3 & 4 ("Bharat mein shehri yuvaon ki berozgari 19% pahunch chuki hai. Aakhir yuvaon ke saath yeh ho kya raha hai?"):
+  Over the moody overpass backdrop, roll up an ultra-clean, colossal typographic
+  stat in the center: **`19.0%`** (crimson radial backlight) with a crisp white
+  sub-label **`URBAN YOUTH UNEMPLOYMENT • PLFS 2026`**. On the closing question,
+  dim the background slightly and animate a sleek pulsing crimson cursor/bar
+  below the stat to launch into Scene 2.
+
+[Zone 3 — Minimal Cold-Open Telemetry (No News Clipping / No Stick Figure)]
+- Strictly above the `560px` bottom safe zone, display a sleek, live-wire style
+  dark ticker: `INDIA'S JOBLESS YOUTH CRISIS • 2026 REALITY CHECK`.
+
+[Sound Design (SFX)]
+- Subtle muted crowd murmur/ambient city hum (`-22dB`) under Beats 1–2 -> cuts
+  abruptly to a deep, hollow `cinematic sub-drop` on Beat 3 (`19%`) for maximum
+  dramatic contrast!
+- Rapid `counter clicks` + crisp `whip-pan whoosh` between Pune & Gujarat.
+- Subtle `metal creak / tension hit` on *"railing tak toot gayi"*.
+- Deep `heart-thump sub-bass` locking on **`19.0%`**.
+
+[Continuity Handoff -> Scene 2]
+- Execute a **6-frame vertical split-curtain transition** where the `19.0%`
+  figure splits cleanly down the middle (Left = Supply/Backlog, Right = Layoffs/AI)
+  with a heavy hydraulic `whoosh-clank`, opening directly into Scene 2's Double
+  Squeeze visual.
+
+
+--------------------------------------------------------------------------------
+SCENE 2: THE DOUBLE SQUEEZE — PILING BACKLOG + RISING LAYOFFS & AI
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Molten Amber (`#F59E0B` Backlog)
+                  vs. Electric Crimson (`#FF3B30` Layoffs) + Cyber Cyan (`#06B6D4` AI)
+
+[AI Image Generation Plan — 3 Cohesive Stills in `public/images/scene2/`]
+1. `s2-01-graduation-sea.png` (Top/Left Supply Backdrop — Beats 1–2):
+   Moody dark-mode aerial view of thousands of graduation caps / young graduates
+   in dark gowns filling a massive convocation auditorium, dramatic warm amber
+   spotlights cutting through dark haze, deep black vignette at top/bottom.
+2. `s2-02-empty-office-desks.png` (Mid-Scene Layoff Shift — Beats 3–4):
+   Cinematic, haunting wide shot of a modern Indian startup/IT office floor at
+   night with long rows of empty desks, cardboard boxes, and dark unpowered
+   monitors bathed in cold crimson-and-slate emergency/exit reflections.
+3. `s2-03-server-glow-dark.png` (AI Restructuring Backdrop — Beat 5):
+   Ultra-sleek, dark macro shot of an AI data-center server aisle glowing with
+   icy cyber-cyan fiber optic lines receding into pure black—visualizing the
+   cold automation wave compressing IT headcounts.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `do tarfa sankat` (White glow), `2023, 2024, 2025, 2026`
+  (Molten Amber `#F59E0B`), `37,000+` / `23,000+` / `35,000` (Crimson `#FF3B30`),
+  and `AI` (Cyber Cyan `#06B6D4`).
+
+[Zone 2 — Hero Motion Graphics: The "Batch-Stacker" -> Layoff Escalation Timeline]
+- Beat 1 ("Yeh do tarfa sankat hai"):
+  Show a sleek, ultra-clean **Dual Pressure Diagram** (`THE DOUBLE SQUEEZE`):
+  - Top/Left glowing Amber arrow pressing IN: `SUPPLY EXPLODING ↑`
+  - Bottom/Right glowing Crimson/Cyan arrow pressing IN: `JOBS SHRINKING ↓`
+- Beat 2 ("Ek taraf har saal laakhon naye graduate... 2023, 2024, 2025 aur 2026 ke sabhi batch ek hi seat ke liye lad rahe hain"):
+  Reveal `s2-01-graduation-sea.png` softly dimmed in the background. Animate a
+  signature, non-generic **4-Layer Stacking Batch Funnel**:
+  - Four glowing Amber/Orange architectural slabs drop and stack vertically one
+    after another (`BATCH 2023` -> `BATCH 2024` -> `BATCH 2025` -> `BATCH 2026`)
+    pressing down onto a single tiny, overwhelmed white icon at the bottom:
+    **`1 OPEN SEAT`**. Every dropped batch makes the pressure gauge pulse hotter!
+- Transition (Beat 2 -> 3): Crisp **6-frame horizontal glitch-wipe** shifting
+  both background (`s2-01` -> `s2-02-empty-office-desks.png`) and color mood
+  from Molten Amber to Signal Crimson.
+- Beat 3 & 4 ("Doosri taraf AI aur layoffs... 2022 se startups ne 37,000+ ko nikala... TCS headcount 23,000+ ghata... 35,000 IT jobs"):
+  Animate a razor-sharp **3-Stage Layoff Escalation Timeline (2022 -> 2026)**
+  spanning left-to-right across the dark glass canvas:
+  - Node 1 (`2022–2026 STARTUPS`): Crimson bar drops/spikes -> **`37,000+ LAID OFF`**
+  - Node 2 (`FY26 IT GIANT: TCS`): Sleek corporate badge -> **`-23,460 HEADCOUNT`**
+  - Node 3 (`2026 AI IMPACT EST.`): Cross-fade deep background to `s2-03-server-glow-dark.png`;
+    glowing Crimson-Cyan warning pillar locks in -> **`UP TO 35,000 IT JOBS`**
+    with a live red downward trendline cutting across all three milestones.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- Authentic News Clipping (`<NewsArticleCard />`, strictly `rotate(0deg)`):
+  High-res *Business Standard / Economic Times Tech* editorial screenshot with
+  clean masthead, `INDIA TECH • 2026` tag, mini downward headcount sparkline,
+  and bold headline:
+  **"37,000+ Startup Layoffs Since 2022; TCS Headcount Shrinks by 23,460 as AI Reshapes IT"**.
+  Animated Crimson highlighter sweeps left-to-right across `37,000+ Startup Layoffs`
+  and `TCS Headcount Shrinks by 23,460` right as those exact words are spoken.
+- Expressive Stick Figure Companion:
+  - Beat 2 (Batch Stacking): Struggles comically holding up the heavy stacked
+    `2023–2026` blocks above its head with trembling knees and sweat drops.
+  - Beats 3–4 (Layoffs): Steps beside the news clipping, wipes forehead, then
+    points urgently with wide shocked eyes as the crimson highlighter slashes
+    across the headline.
+
+[Sound Design (SFX)]
+- 4 heavy, rhythmic `stacking thuds` (increasing in weight) as Batches `2023`,
+  `2024`, `2025`, and `2026` slam down onto `1 OPEN SEAT`.
+- Sharp `digital glitch whoosh` into the layoff timeline.
+- Descending `alarm/ticker chimes` for `37,000+`, `-23,460`, and `35,000` +
+  realistic `marker brush-swipe` synced to the news highlight.
+
+[Continuity Handoff -> Scene 3]
+- Execute a **6-frame kinetic zoom-dive** straight into the glowing `2026`
+  timestamp on the layoff timeline (`tight air whoosh`), morphing directly into
+  Scene 3's **November 2026 Tech Hiring Report** breakdown.
+
+
+--------------------------------------------------------------------------------
+SCENE 3: THE 3.7% FRESHER SHOCK & THE HEFTY FEES TRAP
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Electric Crimson (`#FF3B30` 3.7%)
+                  + Emerald Mint (`#10B981` 54.7% Seniors) + Molten Amber (`#F59E0B` Fees)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene3/`]
+1. `s3-01-private-campus-night.png` (Architectural Irony Backdrop — Beats 1–2):
+   Cinematic dusk shot of an ultra-modern, gleaming private Indian engineering
+   university campus facade with glass buildings and warm amber architectural
+   lights—looking like a luxury resort against a deep black sky (highlighting
+   the ₹10–25 lakh fee contrast).
+2. `s3-02-payslip-dark-desk.png` (Emotional Financial Backdrop — Beats 3–4):
+   Moody close-up overhead/angled shot of a glowing smartphone/laptop screen on
+   a dark wooden desk beside a coffee cup and college degree scroll in dim
+   midnight light—clean negative space for the 15-year salary flatline graph.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `3.7 pratishat` (Crimson `#FF3B30`), `aadhe se zyada seniors`
+  (Emerald `#10B981`), `10 se 25 lakh fees` (Molten Amber `#F59E0B`), and
+  `15 saal... 3.5 lakh` (Crimson `#FF3B30`).
+
+[Zone 2 — Hero Visuals: The 3.7% Sliver Shock -> Fees vs. 15-Year Flatline Graph]
+- Beat 1 & 2 ("November 2026 ki tech hiring report... sirf 3.7% freshers ke liye, jabki aadhe se zyada seniors ke liye"):
+  Open cleanly with a `NOV 2026 TECH HIRING REPORT` dossier tag over subtly
+  blurred `s3-01-private-campus-night.png`.
+  Animate a **dramatic, oversized Precision Segmented Bar / Radial Donut** that
+  immediately creates visual shock:
+  - A massive, glowing Emerald segment sweeps smoothly to **`54.7% — SENIOR ROLES`**
+  - A mid-slate middle segment fills **`41.6% — MID-LEVEL`**
+  - Then zoom the camera slightly onto a razor-thin, blinking Crimson sliver:
+    **`3.7% — FRESHERS ONLY`** (with a crisp callout arrow pointing at how
+    microscopic it looks next to the giant senior block).
+- Transition (Beat 2 -> 3): Smooth **6-frame vertical elevator wipe** shifting
+  backdrop to `s3-02-payslip-dark-desk.png`.
+- Beat 3 & 4 ("Private college 10 se 25 lakh fees vasoolte hain, lekin 15 saal baad bhi fresher salary 3.5 lakh par atki hai"):
+  Build a devastating **Dual-Line ROI Divergence Chart (2011 -> 2026)**:
+  - **Line 1 (Molten Amber — Skyrocketing Upward):** `PRIVATE COLLEGE FEES`
+    shoots steeply upward to **`₹10L – ₹25 LAKH ↑`**.
+  - **Line 2 (Flat Crimson ECG Line):** `IT FRESHER SALARY` stays dead-flat
+    across 15 years (`2011 -> 2016 -> 2021 -> 2026`) locked stubbornly at
+    **`₹3.5 LPA (STUCK FOR 15 YRS)`** with a subtle flatline pulse!
+  - On *"ek seat par hazaaron daavedar"*, pop a quick miniature **Supply > Demand**
+    seesaw icon tilting heavily to the left.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- Authentic News Clipping (`<NewsArticleCard />`):
+  *Mint / PrepNPlaced Tech Hiring Report (Nov 2026)* editorial card with clean
+  masthead and sharp headline:
+  **"Only 3.7% of Live Indian Tech Jobs Open to Freshers; Over 54% Demand Senior Engineers"**.
+  Crimson/Emerald dual-color highlight sweeps across `Only 3.7%` and `Over 54% Demand Senior Engineers`.
+- Expressive Stick Figure Companion:
+  - Beat 2: Holds a giant magnifying glass squinting desperately at the tiny
+    `3.7%` sliver, scratching its head in disbelief.
+  - Beats 3–4: Pulls out two empty pockets (classic "broke" gesture) while
+    staring up at the towering `₹25 LAKH` fee line, then sighs at the flat
+    `₹3.5 LPA` line.
+
+[Sound Design (SFX)]
+- Crisp `electronic radar lock` on `54.7%` -> tiny, underwhelming high-pitched
+  `micro-blip` on `3.7%` (brilliant auditory irony!).
+- Rising `tension synth` as the `₹10–25 Lakh` fee line climbs, contrasted with
+  a subtle, eerie `hospital monitor flatline beep` on `₹3.5 LPA` + `marker swipe`.
+
+[Continuity Handoff -> Scene 4]
+- Execute a **6-frame digital scan-line / terminal boot transition** (cyber-cyan
+  laser line sweeping top-to-bottom across the frame with a futuristic `system
+  boot whoosh`) transforming the flat salary chart straight into Scene 4's AI
+  coding workspace.
+
+
+--------------------------------------------------------------------------------
+SCENE 4: WHY AI HIT FRESHERS THE HARDEST (OLD WORKFLOW VS. AI-AUGMENTED SENIOR)
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Cyber Cyan (`#06B6D4`) +
+                  Electric Violet (`#8B5CF6`) + Emerald Mint (`#10B981`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene4/`]
+1. `s4-01-junior-coder-cubicle.png` (Past Reality — Beat 1):
+   Cinematic dark-mode shot of a cluttered junior developer workstation with
+   multiple monitors showing dense lines of boilerplate code and testing logs
+   under cool dim office lighting, moody documentary depth of field.
+2. `s4-02-ai-senior-architect.png` (2026 Reality — Beats 2–3):
+   Sleek, ultra-modern dark-mode editorial shot of a single experienced tech
+   architect at a minimalist glass desk with glowing holographic-style Cyan &
+   Violet AI agent workflows reflecting softly on their glasses—exuding calm
+   high-leverage speed against a deep black background.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `basic coding, testing, support` (Cool Silver),
+  `AI aadhe samay mein` (Cyber Cyan `#06B6D4`), `anubhavi log` (Emerald `#10B981`),
+  and `3 guna kaam` (Glowing Violet-Cyan).
+
+[Zone 2 — Hero Motion Graphics: Automated Task Replacement + 1 Senior x AI = 3x Output]
+- Beat 1 ("Pehle companiyan freshers ko basic coding, testing aur support ke liye hire karti thin"):
+  Open on subtly dimmed `s4-01-junior-coder-cubicle.png`. Spring-animate **3 sleek
+  dark-glass Entry-Level Task Pills** stacked cleanly:
+  1. `[ </> BASIC CODING ]`
+  2. `[ ✓ MANUAL TESTING ]`
+  3. `[ 💬 L1 TECH SUPPORT ]`
+- Beat 2 ("Aaj wahi kaam AI aadhe samay mein kar raha hai"):
+  Sweep a luminous **Cyber-Cyan & Violet AI Scanner Beam** vertically down
+  through all 3 pills! As the laser beam passes each pill, it instantly flips
+  into an automated glowing state:
+  - `BASIC CODING` -> **`AI AGENT • 2X FASTER ⚡`**
+  - `MANUAL TESTING` -> **`AUTO-TESTED IN SECONDS ⚡`**
+  - `L1 SUPPORT` -> **`AI COPILOT HANDLED ⚡`**
+  Pair this with a crisp animated stopwatch racing at 2x speed to reinforce
+  *"aadhe samay mein"*.
+- Transition (Beat 2 -> 3): Smooth **6-frame glass refraction wipe** into
+  `s4-02-ai-senior-architect.png`.
+- Beat 3 ("Isliye companiyan freshers ko train karne ke bajay aise anubhavi log chun rahi hain, jo pehle din se AI ke saath 3 guna kaam nikaal sakein"):
+  Display an unforgettable, ultra-clean **Productivity Equation Card**:
+  - Left (Dimmed/Crossed out subtly): `3 Freshers + 6 Months Training`
+  - Right (Glowing Emerald-Cyan hero block): **`1 SENIOR + AI`** `=` **`3X OUTPUT (DAY 1)`**
+  Animate 3 glowing cyan orbital workflow nodes spinning effortlessly around the
+  single senior icon.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure]
+- Authentic News Clipping (`<NewsArticleCard />`):
+  *Financial Express / NASSCOM AI Impact Report* editorial screenshot:
+  **"AI Automates Entry-Level Coding & QA; Firms Prioritize AI-Fluent Seniors Over Campus Trainees"**.
+  Cyber-Cyan highlighter sweeps cleanly across `AI Automates Entry-Level Coding & QA`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Typing furiously at a tiny desk trying to keep up with flying code
+    brackets.
+  - Beat 2: Stops typing in shock as a tiny glowing AI cube/spark zips past and
+    finishes the whole stack in half a second.
+  - Beat 3: Looks thoughtfully at the glowing `1 SENIOR + AI = 3X` equation with
+    a tiny glowing lightbulb flickering to life above its head (foreshadowing
+    Scene 5's skill pivot!).
+
+[Sound Design (SFX)]
+- Fast `mechanical keyboard typing` on Beat 1 -> swept cleanly away by a sleek
+  `sci-fi laser scan hum` + 3 crisp `futuristic lock chimes` as AI automates the
+  3 tasks.
+- Deep, satisfying `power-up bass chord` when `1 SENIOR + AI = 3X OUTPUT` locks
+  in + `marker brush-swipe`.
+
+[Continuity Handoff -> Scene 5]
+- Pull the glowing Cyan-Emerald light smoothly into a clean **6-frame radial
+  iris/lens-blur transition** (`reflective piano/ambient swell`) shifting from
+  cold corporate automation to an intimate, empowering human conclusion in Scene 5.
+
+
+--------------------------------------------------------------------------------
+SCENE 5: CLOSING TRUTH, DEBATE HOOK & DARK-MODE EPILOGUE
+--------------------------------------------------------------------------------
+Color Mood:       Obsidian Black (`#000000`) + Molten Amber (`#F59E0B` Degree)
+                  vs. Emerald Mint (`#10B981` Skills) + Pure White (`#FFFFFF`)
+
+[AI Image Generation Plan — 2 Cohesive Stills in `public/images/scene5/`]
+1. `s5-01-degree-in-shadow.png` (The Bitter Truth — Beat 1):
+   Minimalist, cinematic dark-mode still life: a rolled-up university degree
+   diploma resting on a dark matte table partially in shadow, while a bright
+   laptop screen softly illuminates the foreground—symbolizing the shift from
+   paper credentials to real-world execution.
+2. `s5-02-crossroads-dark.png` (Decision Canvas — Beats 2–3):
+   Ultra-clean dark architectural abstract backdrop with twin glowing floor
+   light-lines diverging into obsidian space (left path warm Amber, right path
+   crisp Emerald)—giving the Degree vs. Skills debate card cinema-grade depth.
+
+[Zone 1 — Subtitles]
+- Hinglish captions accenting `sirf mehengi degree` (Crimson `#FF3B30`),
+  `laakhon ki private degree` (Molten Amber `#F59E0B`), `seedha skills seekhna`
+  (Emerald `#10B981`), and `comment` / `follow` (Pure White glow).
+
+[Zone 2 — Emotional Verdict -> High-Contrast Debate Card -> Dark-Mode Epilogue]
+- Beat 1 ("Kadwa sach yeh hai ki ab sirf mehengi degree se naukri nahi milegi"):
+  Open full-bleed on `s5-01-degree-in-shadow.png` with a slow, cinematic camera
+  pull-back (`scale: 1.06 -> 1.0`). Animate crisp, bold editorial typography
+  centered in the dark negative space:
+  **`DEGREE ≠ JOB GUARANTEE`** with a sharp crimson strikethrough sweeping cleanly
+  through an icon of a paper degree.
+- Transition (Beat 1 -> 2): Clean **6-frame center-split reveal** opening onto
+  `s5-02-crossroads-dark.png`.
+- Beat 2 ("Comment mein batao—is bheed mein laakhon ki private degree lena sahi hai, ya seedha skills seekhna?"):
+  Spring-animate a high-impact, strictly straight (`rotate(0deg)`) **2-Option
+  Debate Card** engineered for comment-section engagement:
+  - Left/Top Card (Amber edge glow):   **`OPTION A: ₹15L–25L DEGREE`** (`Traditional Path`)
+  - Center Pulsing Badge:              **`VS`**
+  - Right/Bottom Card (Emerald glow):  **`OPTION B: REAL AI & TECH SKILLS`** (`Portfolio First`)
+- Beat 3 ("Aise hi data-backed updates ke liye abhi follow kar lo"):
+  Gracefully lift the debate card into a sleek compact **`COMMENT A OR B 👇`**
+  pill while transitioning smoothly into the signature pure-black **Dark-Mode
+  Epilogue**:
+  - Clean editorial headline: **`Don't Miss the Next One`**
+  - Animated minimalist cursor glides smoothly over and clicks a glowing
+    **`FOLLOW`** button -> flips crisply to **`FOLLOWING ✓`** with a subtle
+    emerald-white burst ring.
+
+[Zone 3 — Editorial News Clipping + Expressive Moving Stick Figure (Beats 1–2)]
+- Authentic News Clipping (`<NewsArticleCard />`, visible cleanly across Beats
+  1–2 before fading gently into the clean Epilogue):
+  *Economic Times / World Economic Forum India* style clipping:
+  **"Skill-First Hiring Overtakes Degrees Across Indian Tech as Entry-Level Roles Shrink"**.
+  Emerald highlighter sweeps cleanly across `Skill-First Hiring Overtakes Degrees`.
+- Expressive Stick Figure Companion:
+  - Beat 1: Looks solemnly at a tiny paper degree, then sets it down firmly.
+  - Beat 2: Holds both arms out like a human balance scale weighing `Option A
+    (Degree)` vs. `Option B (Skills)` with an inquisitive `?` expression.
+  - Beat 3: Points enthusiastically downward toward the comment box and flashes
+    a crisp thumbs-up right as the cursor clicks `FOLLOW`.
+
+[Sound Design (SFX)]
+- Warm, reflective `minor-to-major ambient synth swell` on Beat 1 + crisp
+  `chalk/marker strike` on `DEGREE ≠ JOB GUARANTEE`.
+- Dual crisp `card snap whooshes` for `OPTION A` vs. `OPTION B`.
+- Clean `mouse click` + crisp `notification chime` exactly on the `FOLLOW`
+  click -> smooth 10-frame audio tail fade-out on the final black frame.
+
+================================================================================
+FINAL EXECUTION CHECKLIST FOR ANTIGRAVITY (`video-5`)
+================================================================================
+1. Audit & autonomously install any missing packages, Remotion plugins, charting/
+   mapping libraries, image-generation tools, SFX assets, or agent skills.
+2. Read `WORKFLOW.md` and inspect `videos/video-4/` to preserve channel visual
+   DNA while pushing cinematography, motion polish, and lighting 100x further.
+3. Generate all 12 cohesive dark-mode cinematic images in `public/images/scene1..5/`.
+4. Auto-sync exact scene and beat timings from Whisper word-level timestamps of
+   `videos/video-5/audio/` at native 1.0x speed.
+5. Verify zero TypeScript/Remotion errors and zero overlapping elements at true
+   4K (`2160x3840`, 30fps) with strictly `rotate(0deg)` UI alignment.
+6. Launch Remotion Studio (`npm run dev`) and provide the exact 4K render
+   command for `videos/video-5/output/final-4k.mp4`.
+================================================================================

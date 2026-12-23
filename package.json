@@ -1,0 +1,72 @@
+{
+  "name": "instagram-reels-studio",
+  "version": "1.0.0",
+  "description": "Reusable Remotion workspace for high-retention 9:16 Instagram Reels",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.1.2",
+    "@remotion/captions": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/light-leaks": "^4.0.548",
+    "@remotion/media": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/motion-blur": "^4.0.548",
+    "@remotion/noise": "^4.0.548",
+    "@remotion/paths": "^4.0.548",
+    "@remotion/rough-notation": "4.0.548",
+    "@remotion/shapes": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "@types/d3-geo": "^3.1.1",
+    "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
+    "lucide-react": "^1.85.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.548",
+    "@types/react": "19.3.0",
+    "@types/three": "^0.187.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "three": "^0.187.0",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "transcribe": ".venv/bin/python scripts/transcribe.py",
+    "render:video-1": "remotion render src/index.ts Video1 videos/video-1/output/final.mp4",
+    "render:video-2": "remotion render src/index.ts Video2 videos/video-2/output/final-4k.mp4",
+    "render:video-3": "remotion render src/index.ts Video3 videos/video-3/output/final-4k.mp4",
+    "render:video-4": "remotion render src/index.ts Video4 videos/video-4/output/final-4k.mp4",
+    "render:video-5": "remotion render src/index.ts Video5 videos/video-5/output/final-4k.mp4",
+    "render:video-6": "remotion render src/index.ts Video6 videos/video-6/output/final-4k.mp4",
+    "render:video-7": "remotion render src/index.ts Video7 videos/video-7/output/final-4k.mp4",
+    "render:video-8": "remotion render src/index.ts Video8 videos/video-8/output/final-4k.mp4",
+    "render:video-9": "remotion render src/index.ts Video9 videos/video-9/output/final-4k.mp4",
+    "render:video-10": "remotion render src/index.ts Video10 videos/video-10/output/final-4k.mp4",
+    "render:video-11": "remotion render src/index.ts Video11 videos/video-11/output/final-4k.mp4",
+    "render:video-12": "remotion render src/index.ts Video12 videos/video-12/output/final-4k.mp4 --timeout=90000 --concurrency=3",
+    "render:video-13": "remotion render src/index.ts Video13 videos/video-13/output/final-4k.mp4 --image-format=jpeg --jpeg-quality=92 --x264-preset=veryfast --timeout=90000 --concurrency=3",
+    "render:video-14": "remotion render src/index.ts Video14 videos/video-14/output/final-4k.mp4 --image-format=jpeg --jpeg-quality=92 --x264-preset=veryfast --timeout=90000 --concurrency=3",
+    "render:video-15": "remotion render src/index.ts Video15 videos/video-15/output/final-4k.mp4 --image-format=jpeg --jpeg-quality=92 --x264-preset=veryfast --timeout=90000 --concurrency=3",
+    "render:video-16": "remotion render src/index.ts Video16 videos/video-16/output/final-4k.mp4 --image-format=jpeg --jpeg-quality=92 --x264-preset=veryfast --timeout=90000 --concurrency=3"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

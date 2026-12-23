@@ -1,0 +1,2200 @@
+[
+  {
+    "text": "Right",
+    "startMs": 0,
+    "endMs": 220,
+    "timestampMs": 110,
+    "confidence": 0.9068
+  },
+  {
+    "text": " now,",
+    "startMs": 220,
+    "endMs": 520,
+    "timestampMs": 370,
+    "confidence": 0.994
+  },
+  {
+    "text": " Australia",
+    "startMs": 880,
+    "endMs": 1260,
+    "timestampMs": 1070,
+    "confidence": 0.9981
+  },
+  {
+    "text": " is",
+    "startMs": 1260,
+    "endMs": 1720,
+    "timestampMs": 1490,
+    "confidence": 0.9958
+  },
+  {
+    "text": " under",
+    "startMs": 1720,
+    "endMs": 2120,
+    "timestampMs": 1920,
+    "confidence": 0.9909
+  },
+  {
+    "text": " attack.",
+    "startMs": 2120,
+    "endMs": 2600,
+    "timestampMs": 2360,
+    "confidence": 0.9936
+  },
+  {
+    "text": " Zero",
+    "startMs": 3380,
+    "endMs": 3600,
+    "timestampMs": 3490,
+    "confidence": 0.9878
+  },
+  {
+    "text": " missiles.",
+    "startMs": 3600,
+    "endMs": 3920,
+    "timestampMs": 3760,
+    "confidence": 0.9592
+  },
+  {
+    "text": " Zero",
+    "startMs": 4500,
+    "endMs": 4720,
+    "timestampMs": 4610,
+    "confidence": 0.9888
+  },
+  {
+    "text": " soldiers.",
+    "startMs": 4720,
+    "endMs": 5220,
+    "timestampMs": 4970,
+    "confidence": 0.9937
+  },
+  {
+    "text": " Yet",
+    "startMs": 5880,
+    "endMs": 6080,
+    "timestampMs": 5980,
+    "confidence": 0.9961
+  },
+  {
+    "text": " at",
+    "startMs": 6080,
+    "endMs": 6300,
+    "timestampMs": 6190,
+    "confidence": 0.8837
+  },
+  {
+    "text": " least",
+    "startMs": 6300,
+    "endMs": 6460,
+    "timestampMs": 6380,
+    "confidence": 0.9987
+  },
+  {
+    "text": " 15",
+    "startMs": 6460,
+    "endMs": 6940,
+    "timestampMs": 6700,
+    "confidence": 0.9453
+  },
+  {
+    "text": " major",
+    "startMs": 6940,
+    "endMs": 7320,
+    "timestampMs": 7130,
+    "confidence": 0.9983
+  },
+  {
+    "text": " companies",
+    "startMs": 7320,
+    "endMs": 7780,
+    "timestampMs": 7550,
+    "confidence": 0.9984
+  },
+  {
+    "text": " and",
+    "startMs": 7780,
+    "endMs": 8320,
+    "timestampMs": 8050,
+    "confidence": 0.9664
+  },
+  {
+    "text": " a",
+    "startMs": 8320,
+    "endMs": 8480,
+    "timestampMs": 8400,
+    "confidence": 0.9396
+  },
+  {
+    "text": " government",
+    "startMs": 8480,
+    "endMs": 8660,
+    "timestampMs": 8570,
+    "confidence": 0.9815
+  },
+  {
+    "text": " department",
+    "startMs": 8660,
+    "endMs": 9120,
+    "timestampMs": 8890,
+    "confidence": 0.9947
+  },
+  {
+    "text": " have",
+    "startMs": 9120,
+    "endMs": 9520,
+    "timestampMs": 9320,
+    "confidence": 0.993
+  },
+  {
+    "text": " been",
+    "startMs": 9520,
+    "endMs": 9660,
+    "timestampMs": 9590,
+    "confidence": 0.9992
+  },
+  {
+    "text": " hit—exposing",
+    "startMs": 9660,
+    "endMs": 10700,
+    "timestampMs": 10180,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 10700,
+    "endMs": 10900,
+    "timestampMs": 10800,
+    "confidence": 0.9969
+  },
+  {
+    "text": " personal",
+    "startMs": 10900,
+    "endMs": 11220,
+    "timestampMs": 11060,
+    "confidence": 0.9988
+  },
+  {
+    "text": " data",
+    "startMs": 11220,
+    "endMs": 11500,
+    "timestampMs": 11360,
+    "confidence": 0.9995
+  },
+  {
+    "text": " of",
+    "startMs": 11500,
+    "endMs": 11680,
+    "timestampMs": 11590,
+    "confidence": 0.9982
+  },
+  {
+    "text": " more",
+    "startMs": 11680,
+    "endMs": 11840,
+    "timestampMs": 11760,
+    "confidence": 0.9988
+  },
+  {
+    "text": " than",
+    "startMs": 11840,
+    "endMs": 11980,
+    "timestampMs": 11910,
+    "confidence": 0.9987
+  },
+  {
+    "text": " half",
+    "startMs": 11980,
+    "endMs": 12280,
+    "timestampMs": 12130,
+    "confidence": 0.9973
+  },
+  {
+    "text": " the",
+    "startMs": 12280,
+    "endMs": 12420,
+    "timestampMs": 12350,
+    "confidence": 0.9766
+  },
+  {
+    "text": " country.",
+    "startMs": 12420,
+    "endMs": 12700,
+    "timestampMs": 12560,
+    "confidence": 0.9989
+  },
+  {
+    "text": " It’s",
+    "startMs": 13440,
+    "endMs": 13640,
+    "timestampMs": 13540,
+    "confidence": 0.6552
+  },
+  {
+    "text": " the",
+    "startMs": 13640,
+    "endMs": 13740,
+    "timestampMs": 13690,
+    "confidence": 0.995
+  },
+  {
+    "text": " world’s",
+    "startMs": 13740,
+    "endMs": 14140,
+    "timestampMs": 13940,
+    "confidence": 0.8959
+  },
+  {
+    "text": " first",
+    "startMs": 14140,
+    "endMs": 14340,
+    "timestampMs": 14240,
+    "confidence": 0.9915
+  },
+  {
+    "text": " nationwide",
+    "startMs": 14340,
+    "endMs": 15180,
+    "timestampMs": 14760,
+    "confidence": 0.9702
+  },
+  {
+    "text": " AI",
+    "startMs": 15180,
+    "endMs": 15720,
+    "timestampMs": 15450,
+    "confidence": 0.955
+  },
+  {
+    "text": " cyberattack",
+    "startMs": 15720,
+    "endMs": 16440,
+    "timestampMs": 16080,
+    "confidence": 0.7496
+  },
+  {
+    "text": " wave.",
+    "startMs": 16440,
+    "endMs": 16760,
+    "timestampMs": 16600,
+    "confidence": 0.9916
+  },
+  {
+    "text": " Here",
+    "startMs": 17680,
+    "endMs": 18020,
+    "timestampMs": 17850,
+    "confidence": 0.9848
+  },
+  {
+    "text": " is",
+    "startMs": 18020,
+    "endMs": 18420,
+    "timestampMs": 18220,
+    "confidence": 0.9599
+  },
+  {
+    "text": " the",
+    "startMs": 18420,
+    "endMs": 18520,
+    "timestampMs": 18470,
+    "confidence": 0.9966
+  },
+  {
+    "text": " exact",
+    "startMs": 18520,
+    "endMs": 18880,
+    "timestampMs": 18700,
+    "confidence": 0.9983
+  },
+  {
+    "text": " timeline",
+    "startMs": 18880,
+    "endMs": 19340,
+    "timestampMs": 19110,
+    "confidence": 0.9003
+  },
+  {
+    "text": " of",
+    "startMs": 19340,
+    "endMs": 19540,
+    "timestampMs": 19440,
+    "confidence": 0.9963
+  },
+  {
+    "text": " what",
+    "startMs": 19540,
+    "endMs": 19640,
+    "timestampMs": 19590,
+    "confidence": 0.9986
+  },
+  {
+    "text": " happened—no",
+    "startMs": 19640,
+    "endMs": 20640,
+    "timestampMs": 20140,
+    "confidence": null
+  },
+  {
+    "text": " spin.",
+    "startMs": 20640,
+    "endMs": 20860,
+    "timestampMs": 20750,
+    "confidence": 0.8848
+  },
+  {
+    "text": " The",
+    "startMs": 21960,
+    "endMs": 22300,
+    "timestampMs": 22130,
+    "confidence": 0.9876
+  },
+  {
+    "text": " first",
+    "startMs": 22300,
+    "endMs": 22480,
+    "timestampMs": 22390,
+    "confidence": 0.99
+  },
+  {
+    "text": " cracks",
+    "startMs": 22480,
+    "endMs": 22700,
+    "timestampMs": 22590,
+    "confidence": 0.9747
+  },
+  {
+    "text": " appeared",
+    "startMs": 22700,
+    "endMs": 23060,
+    "timestampMs": 22880,
+    "confidence": 0.9837
+  },
+  {
+    "text": " in",
+    "startMs": 23060,
+    "endMs": 23420,
+    "timestampMs": 23240,
+    "confidence": 0.9966
+  },
+  {
+    "text": " November.",
+    "startMs": 23420,
+    "endMs": 23740,
+    "timestampMs": 23580,
+    "confidence": 0.9945
+  },
+  {
+    "text": " Hackers",
+    "startMs": 24560,
+    "endMs": 24860,
+    "timestampMs": 24710,
+    "confidence": 0.9558
+  },
+  {
+    "text": " hit",
+    "startMs": 24860,
+    "endMs": 25040,
+    "timestampMs": 24950,
+    "confidence": 0.9827
+  },
+  {
+    "text": " Cabcharge,",
+    "startMs": 25040,
+    "endMs": 25780,
+    "timestampMs": 25410,
+    "confidence": null
+  },
+  {
+    "text": " Airtasker,",
+    "startMs": 26060,
+    "endMs": 26640,
+    "timestampMs": 26350,
+    "confidence": 0.8321
+  },
+  {
+    "text": " and",
+    "startMs": 26720,
+    "endMs": 26770,
+    "timestampMs": 26745,
+    "confidence": 0.9943
+  },
+  {
+    "text": " Coles,",
+    "startMs": 26770,
+    "endMs": 27160,
+    "timestampMs": 26965,
+    "confidence": null
+  },
+  {
+    "text": " then",
+    "startMs": 27160,
+    "endMs": 27620,
+    "timestampMs": 27390,
+    "confidence": 0.4814
+  },
+  {
+    "text": " breached",
+    "startMs": 27620,
+    "endMs": 27920,
+    "timestampMs": 27770,
+    "confidence": 0.9858
+  },
+  {
+    "text": " Flight",
+    "startMs": 27920,
+    "endMs": 28260,
+    "timestampMs": 28090,
+    "confidence": 0.9655
+  },
+  {
+    "text": " Centre’s",
+    "startMs": 28260,
+    "endMs": 28720,
+    "timestampMs": 28490,
+    "confidence": null
+  },
+  {
+    "text": " third-party",
+    "startMs": 28720,
+    "endMs": 29180,
+    "timestampMs": 28950,
+    "confidence": null
+  },
+  {
+    "text": " booking",
+    "startMs": 29180,
+    "endMs": 29480,
+    "timestampMs": 29330,
+    "confidence": 0.9859
+  },
+  {
+    "text": " system.",
+    "startMs": 29480,
+    "endMs": 29820,
+    "timestampMs": 29650,
+    "confidence": 0.9964
+  },
+  {
+    "text": " On",
+    "startMs": 30320,
+    "endMs": 30500,
+    "timestampMs": 30410,
+    "confidence": 0.9903
+  },
+  {
+    "text": " November",
+    "startMs": 30500,
+    "endMs": 30660,
+    "timestampMs": 30580,
+    "confidence": 0.9184
+  },
+  {
+    "text": " 27,",
+    "startMs": 30660,
+    "endMs": 31200,
+    "timestampMs": 30930,
+    "confidence": 0.9835
+  },
+  {
+    "text": " tech",
+    "startMs": 31780,
+    "endMs": 31880,
+    "timestampMs": 31830,
+    "confidence": 0.835
+  },
+  {
+    "text": " firm",
+    "startMs": 31880,
+    "endMs": 32080,
+    "timestampMs": 31980,
+    "confidence": 0.973
+  },
+  {
+    "text": " Kinatico",
+    "startMs": 32080,
+    "endMs": 32640,
+    "timestampMs": 32360,
+    "confidence": null
+  },
+  {
+    "text": " confirmed",
+    "startMs": 32640,
+    "endMs": 33280,
+    "timestampMs": 32960,
+    "confidence": 0.9741
+  },
+  {
+    "text": " external",
+    "startMs": 33280,
+    "endMs": 33860,
+    "timestampMs": 33570,
+    "confidence": 0.9778
+  },
+  {
+    "text": " AI",
+    "startMs": 33860,
+    "endMs": 34140,
+    "timestampMs": 34000,
+    "confidence": 0.8919
+  },
+  {
+    "text": " agents",
+    "startMs": 34140,
+    "endMs": 34580,
+    "timestampMs": 34360,
+    "confidence": 0.988
+  },
+  {
+    "text": " had",
+    "startMs": 34580,
+    "endMs": 34780,
+    "timestampMs": 34680,
+    "confidence": 0.9856
+  },
+  {
+    "text": " breached",
+    "startMs": 34780,
+    "endMs": 35060,
+    "timestampMs": 34920,
+    "confidence": 0.9979
+  },
+  {
+    "text": " one",
+    "startMs": 35060,
+    "endMs": 35340,
+    "timestampMs": 35200,
+    "confidence": 0.9946
+  },
+  {
+    "text": " of",
+    "startMs": 35340,
+    "endMs": 35440,
+    "timestampMs": 35390,
+    "confidence": 0.9974
+  },
+  {
+    "text": " its",
+    "startMs": 35440,
+    "endMs": 35560,
+    "timestampMs": 35500,
+    "confidence": 0.9916
+  },
+  {
+    "text": " legacy",
+    "startMs": 35560,
+    "endMs": 35820,
+    "timestampMs": 35690,
+    "confidence": 0.9688
+  },
+  {
+    "text": " platforms.",
+    "startMs": 35820,
+    "endMs": 36300,
+    "timestampMs": 36060,
+    "confidence": 0.9931
+  },
+  {
+    "text": " Those",
+    "startMs": 37080,
+    "endMs": 37420,
+    "timestampMs": 37250,
+    "confidence": 0.9881
+  },
+  {
+    "text": " were",
+    "startMs": 37420,
+    "endMs": 37640,
+    "timestampMs": 37530,
+    "confidence": 0.9891
+  },
+  {
+    "text": " just",
+    "startMs": 37640,
+    "endMs": 37860,
+    "timestampMs": 37750,
+    "confidence": 0.9925
+  },
+  {
+    "text": " the",
+    "startMs": 37860,
+    "endMs": 38100,
+    "timestampMs": 37980,
+    "confidence": 0.9663
+  },
+  {
+    "text": " warning",
+    "startMs": 38100,
+    "endMs": 38340,
+    "timestampMs": 38220,
+    "confidence": 0.9854
+  },
+  {
+    "text": " shots.",
+    "startMs": 38340,
+    "endMs": 38700,
+    "timestampMs": 38520,
+    "confidence": 0.9948
+  },
+  {
+    "text": " Then",
+    "startMs": 39300,
+    "endMs": 39640,
+    "timestampMs": 39470,
+    "confidence": 0.9864
+  },
+  {
+    "text": " came",
+    "startMs": 39640,
+    "endMs": 39860,
+    "timestampMs": 39750,
+    "confidence": 0.9799
+  },
+  {
+    "text": " December—and",
+    "startMs": 39860,
+    "endMs": 40940,
+    "timestampMs": 40400,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 40940,
+    "endMs": 41060,
+    "timestampMs": 41000,
+    "confidence": 0.9941
+  },
+  {
+    "text": " floodgates",
+    "startMs": 41060,
+    "endMs": 41440,
+    "timestampMs": 41250,
+    "confidence": 0.9793
+  },
+  {
+    "text": " opened.",
+    "startMs": 41440,
+    "endMs": 41720,
+    "timestampMs": 41580,
+    "confidence": 0.995
+  },
+  {
+    "text": " December",
+    "startMs": 42680,
+    "endMs": 42880,
+    "timestampMs": 42780,
+    "confidence": 0.927
+  },
+  {
+    "text": " 4.",
+    "startMs": 42880,
+    "endMs": 43160,
+    "timestampMs": 43020,
+    "confidence": 0.9555
+  },
+  {
+    "text": " A",
+    "startMs": 43160,
+    "endMs": 44000,
+    "timestampMs": 43580,
+    "confidence": 0.1022
+  },
+  {
+    "text": " massive",
+    "startMs": 44000,
+    "endMs": 44380,
+    "timestampMs": 44190,
+    "confidence": 0.9974
+  },
+  {
+    "text": " double",
+    "startMs": 44380,
+    "endMs": 44640,
+    "timestampMs": 44510,
+    "confidence": 0.9703
+  },
+  {
+    "text": " strike.",
+    "startMs": 44640,
+    "endMs": 44920,
+    "timestampMs": 44780,
+    "confidence": 0.3042
+  },
+  {
+    "text": " Supermarket",
+    "startMs": 45460,
+    "endMs": 45920,
+    "timestampMs": 45690,
+    "confidence": 0.903
+  },
+  {
+    "text": " giant",
+    "startMs": 45920,
+    "endMs": 46220,
+    "timestampMs": 46070,
+    "confidence": 0.9668
+  },
+  {
+    "text": " Woolworths",
+    "startMs": 46220,
+    "endMs": 46860,
+    "timestampMs": 46540,
+    "confidence": 0.7857
+  },
+  {
+    "text": " was",
+    "startMs": 46860,
+    "endMs": 46940,
+    "timestampMs": 46900,
+    "confidence": 0.9691
+  },
+  {
+    "text": " breached—exposing",
+    "startMs": 46940,
+    "endMs": 47940,
+    "timestampMs": 47440,
+    "confidence": null
+  },
+  {
+    "text": " 14",
+    "startMs": 47940,
+    "endMs": 48420,
+    "timestampMs": 48180,
+    "confidence": 0.9668
+  },
+  {
+    "text": " million",
+    "startMs": 48420,
+    "endMs": 48900,
+    "timestampMs": 48660,
+    "confidence": 0.9599
+  },
+  {
+    "text": " customers,",
+    "startMs": 48900,
+    "endMs": 49420,
+    "timestampMs": 49160,
+    "confidence": 0.9923
+  },
+  {
+    "text": " with",
+    "startMs": 49740,
+    "endMs": 49960,
+    "timestampMs": 49850,
+    "confidence": 0.9978
+  },
+  {
+    "text": " 10",
+    "startMs": 49960,
+    "endMs": 50300,
+    "timestampMs": 50130,
+    "confidence": 0.8816
+  },
+  {
+    "text": " million",
+    "startMs": 50300,
+    "endMs": 50660,
+    "timestampMs": 50480,
+    "confidence": 0.9914
+  },
+  {
+    "text": " records",
+    "startMs": 50660,
+    "endMs": 51080,
+    "timestampMs": 50870,
+    "confidence": 0.9913
+  },
+  {
+    "text": " later",
+    "startMs": 51080,
+    "endMs": 51320,
+    "timestampMs": 51200,
+    "confidence": 0.9937
+  },
+  {
+    "text": " listed",
+    "startMs": 51320,
+    "endMs": 51640,
+    "timestampMs": 51480,
+    "confidence": 0.9921
+  },
+  {
+    "text": " on",
+    "startMs": 51640,
+    "endMs": 51800,
+    "timestampMs": 51720,
+    "confidence": 0.9972
+  },
+  {
+    "text": " the",
+    "startMs": 51800,
+    "endMs": 51900,
+    "timestampMs": 51850,
+    "confidence": 0.9834
+  },
+  {
+    "text": " dark",
+    "startMs": 51900,
+    "endMs": 52100,
+    "timestampMs": 52000,
+    "confidence": 0.9626
+  },
+  {
+    "text": " web.",
+    "startMs": 52100,
+    "endMs": 52280,
+    "timestampMs": 52190,
+    "confidence": 0.9182
+  },
+  {
+    "text": " The",
+    "startMs": 53060,
+    "endMs": 53220,
+    "timestampMs": 53140,
+    "confidence": 0.9809
+  },
+  {
+    "text": " exact",
+    "startMs": 53220,
+    "endMs": 53500,
+    "timestampMs": 53360,
+    "confidence": 0.9946
+  },
+  {
+    "text": " same",
+    "startMs": 53500,
+    "endMs": 53720,
+    "timestampMs": 53610,
+    "confidence": 0.9996
+  },
+  {
+    "text": " day,",
+    "startMs": 53720,
+    "endMs": 54020,
+    "timestampMs": 53870,
+    "confidence": 0.9982
+  },
+  {
+    "text": " Australia",
+    "startMs": 54360,
+    "endMs": 54740,
+    "timestampMs": 54550,
+    "confidence": 0.9929
+  },
+  {
+    "text": " Post",
+    "startMs": 54740,
+    "endMs": 55140,
+    "timestampMs": 54940,
+    "confidence": 0.752
+  },
+  {
+    "text": " lost",
+    "startMs": 55140,
+    "endMs": 55380,
+    "timestampMs": 55260,
+    "confidence": 0.2477
+  },
+  {
+    "text": " data",
+    "startMs": 55380,
+    "endMs": 55660,
+    "timestampMs": 55520,
+    "confidence": 0.9961
+  },
+  {
+    "text": " on",
+    "startMs": 55660,
+    "endMs": 55820,
+    "timestampMs": 55740,
+    "confidence": 0.9968
+  },
+  {
+    "text": " 5",
+    "startMs": 55820,
+    "endMs": 56240,
+    "timestampMs": 56030,
+    "confidence": 0.7223
+  },
+  {
+    "text": " million",
+    "startMs": 56240,
+    "endMs": 56480,
+    "timestampMs": 56360,
+    "confidence": 0.9903
+  },
+  {
+    "text": " customers",
+    "startMs": 56480,
+    "endMs": 56860,
+    "timestampMs": 56670,
+    "confidence": 0.6001
+  },
+  {
+    "text": " and",
+    "startMs": 56860,
+    "endMs": 57380,
+    "timestampMs": 57120,
+    "confidence": 0.8706
+  },
+  {
+    "text": " 335,000",
+    "startMs": 57380,
+    "endMs": 58800,
+    "timestampMs": 58090,
+    "confidence": null
+  },
+  {
+    "text": " staff.",
+    "startMs": 58800,
+    "endMs": 59140,
+    "timestampMs": 58970,
+    "confidence": 0.9891
+  },
+  {
+    "text": " Days",
+    "startMs": 59940,
+    "endMs": 60220,
+    "timestampMs": 60080,
+    "confidence": 0.9586
+  },
+  {
+    "text": " later,",
+    "startMs": 60220,
+    "endMs": 60460,
+    "timestampMs": 60340,
+    "confidence": 0.9968
+  },
+  {
+    "text": " Monash",
+    "startMs": 60940,
+    "endMs": 61260,
+    "timestampMs": 61100,
+    "confidence": 0.9366
+  },
+  {
+    "text": " IVF",
+    "startMs": 61260,
+    "endMs": 61780,
+    "timestampMs": 61520,
+    "confidence": 0.9869
+  },
+  {
+    "text": " was",
+    "startMs": 61780,
+    "endMs": 61900,
+    "timestampMs": 61840,
+    "confidence": 0.997
+  },
+  {
+    "text": " hit—with",
+    "startMs": 61900,
+    "endMs": 62560,
+    "timestampMs": 62230,
+    "confidence": null
+  },
+  {
+    "text": " hackers",
+    "startMs": 62560,
+    "endMs": 62800,
+    "timestampMs": 62680,
+    "confidence": 0.9951
+  },
+  {
+    "text": " threatening",
+    "startMs": 62800,
+    "endMs": 63160,
+    "timestampMs": 62980,
+    "confidence": 0.9947
+  },
+  {
+    "text": " to",
+    "startMs": 63160,
+    "endMs": 63340,
+    "timestampMs": 63250,
+    "confidence": 0.997
+  },
+  {
+    "text": " leak",
+    "startMs": 63340,
+    "endMs": 63440,
+    "timestampMs": 63390,
+    "confidence": 0.9942
+  },
+  {
+    "text": " fertility",
+    "startMs": 63440,
+    "endMs": 63800,
+    "timestampMs": 63620,
+    "confidence": 0.9941
+  },
+  {
+    "text": " records",
+    "startMs": 63800,
+    "endMs": 64240,
+    "timestampMs": 64020,
+    "confidence": 0.9981
+  },
+  {
+    "text": " of",
+    "startMs": 64240,
+    "endMs": 64380,
+    "timestampMs": 64310,
+    "confidence": 0.9968
+  },
+  {
+    "text": " 18,000",
+    "startMs": 64380,
+    "endMs": 65280,
+    "timestampMs": 64830,
+    "confidence": null
+  },
+  {
+    "text": " patients",
+    "startMs": 65280,
+    "endMs": 65620,
+    "timestampMs": 65450,
+    "confidence": 0.9932
+  },
+  {
+    "text": " by",
+    "startMs": 65620,
+    "endMs": 65940,
+    "timestampMs": 65780,
+    "confidence": 0.9956
+  },
+  {
+    "text": " Sunday",
+    "startMs": 65940,
+    "endMs": 66340,
+    "timestampMs": 66140,
+    "confidence": 0.9956
+  },
+  {
+    "text": " unless",
+    "startMs": 66340,
+    "endMs": 66880,
+    "timestampMs": 66610,
+    "confidence": 0.6494
+  },
+  {
+    "text": " a",
+    "startMs": 66880,
+    "endMs": 67020,
+    "timestampMs": 66950,
+    "confidence": 0.9924
+  },
+  {
+    "text": " ransom",
+    "startMs": 67020,
+    "endMs": 67240,
+    "timestampMs": 67130,
+    "confidence": 0.9945
+  },
+  {
+    "text": " is",
+    "startMs": 67240,
+    "endMs": 67440,
+    "timestampMs": 67340,
+    "confidence": 0.6229
+  },
+  {
+    "text": " paid.",
+    "startMs": 67440,
+    "endMs": 67660,
+    "timestampMs": 67550,
+    "confidence": 0.9957
+  },
+  {
+    "text": " December",
+    "startMs": 68480,
+    "endMs": 68680,
+    "timestampMs": 68580,
+    "confidence": 0.9006
+  },
+  {
+    "text": " 8.",
+    "startMs": 68680,
+    "endMs": 68920,
+    "timestampMs": 68800,
+    "confidence": 0.9793
+  },
+  {
+    "text": " Woolworths",
+    "startMs": 68920,
+    "endMs": 69800,
+    "timestampMs": 69360,
+    "confidence": null
+  },
+  {
+    "text": " suffered",
+    "startMs": 69800,
+    "endMs": 70120,
+    "timestampMs": 69960,
+    "confidence": 0.9847
+  },
+  {
+    "text": " a",
+    "startMs": 70120,
+    "endMs": 70320,
+    "timestampMs": 70220,
+    "confidence": 0.9975
+  },
+  {
+    "text": " second",
+    "startMs": 70320,
+    "endMs": 70580,
+    "timestampMs": 70450,
+    "confidence": 0.987
+  },
+  {
+    "text": " attack—forcing",
+    "startMs": 70580,
+    "endMs": 71760,
+    "timestampMs": 71170,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 71760,
+    "endMs": 71900,
+    "timestampMs": 71830,
+    "confidence": 0.9961
+  },
+  {
+    "text": " to",
+    "startMs": 71900,
+    "endMs": 72000,
+    "timestampMs": 71950,
+    "confidence": 0.9936
+  },
+  {
+    "text": " shut",
+    "startMs": 72000,
+    "endMs": 72180,
+    "timestampMs": 72090,
+    "confidence": 0.9567
+  },
+  {
+    "text": " down",
+    "startMs": 72180,
+    "endMs": 72380,
+    "timestampMs": 72280,
+    "confidence": 0.9926
+  },
+  {
+    "text": " online",
+    "startMs": 72380,
+    "endMs": 72840,
+    "timestampMs": 72610,
+    "confidence": 0.9939
+  },
+  {
+    "text": " grocery",
+    "startMs": 72840,
+    "endMs": 73160,
+    "timestampMs": 73000,
+    "confidence": 0.9983
+  },
+  {
+    "text": " shopping",
+    "startMs": 73160,
+    "endMs": 73540,
+    "timestampMs": 73350,
+    "confidence": 0.9863
+  },
+  {
+    "text": " across",
+    "startMs": 73540,
+    "endMs": 73860,
+    "timestampMs": 73700,
+    "confidence": 0.9978
+  },
+  {
+    "text": " Australia",
+    "startMs": 73860,
+    "endMs": 74520,
+    "timestampMs": 74190,
+    "confidence": 0.9981
+  },
+  {
+    "text": " and",
+    "startMs": 74520,
+    "endMs": 74960,
+    "timestampMs": 74740,
+    "confidence": 0.9962
+  },
+  {
+    "text": " New",
+    "startMs": 74960,
+    "endMs": 75100,
+    "timestampMs": 75030,
+    "confidence": 0.9962
+  },
+  {
+    "text": " Zealand",
+    "startMs": 75100,
+    "endMs": 75400,
+    "timestampMs": 75250,
+    "confidence": 0.9968
+  },
+  {
+    "text": " for",
+    "startMs": 75400,
+    "endMs": 75560,
+    "timestampMs": 75480,
+    "confidence": 0.9866
+  },
+  {
+    "text": " days.",
+    "startMs": 75560,
+    "endMs": 75820,
+    "timestampMs": 75690,
+    "confidence": 0.9976
+  },
+  {
+    "text": " December",
+    "startMs": 76520,
+    "endMs": 76880,
+    "timestampMs": 76700,
+    "confidence": 0.864
+  },
+  {
+    "text": " 9.",
+    "startMs": 76880,
+    "endMs": 77180,
+    "timestampMs": 77030,
+    "confidence": 0.9942
+  },
+  {
+    "text": " Bot",
+    "startMs": 77180,
+    "endMs": 77710,
+    "timestampMs": 77445,
+    "confidence": null
+  },
+  {
+    "text": " floods",
+    "startMs": 77710,
+    "endMs": 78240,
+    "timestampMs": 77975,
+    "confidence": null
+  },
+  {
+    "text": " knocked",
+    "startMs": 78240,
+    "endMs": 78500,
+    "timestampMs": 78370,
+    "confidence": 0.9703
+  },
+  {
+    "text": " National",
+    "startMs": 78500,
+    "endMs": 78960,
+    "timestampMs": 78730,
+    "confidence": 0.7971
+  },
+  {
+    "text": " Australia",
+    "startMs": 78960,
+    "endMs": 79440,
+    "timestampMs": 79200,
+    "confidence": 0.9637
+  },
+  {
+    "text": " Bank",
+    "startMs": 79440,
+    "endMs": 79720,
+    "timestampMs": 79580,
+    "confidence": 0.9819
+  },
+  {
+    "text": " and",
+    "startMs": 79720,
+    "endMs": 79980,
+    "timestampMs": 79850,
+    "confidence": 0.9363
+  },
+  {
+    "text": " Chemist",
+    "startMs": 79980,
+    "endMs": 80360,
+    "timestampMs": 80170,
+    "confidence": 0.6136
+  },
+  {
+    "text": " Warehouse",
+    "startMs": 80360,
+    "endMs": 80640,
+    "timestampMs": 80500,
+    "confidence": 0.1878
+  },
+  {
+    "text": " offline.",
+    "startMs": 80640,
+    "endMs": 81280,
+    "timestampMs": 80960,
+    "confidence": 0.9557
+  },
+  {
+    "text": " December",
+    "startMs": 81900,
+    "endMs": 82220,
+    "timestampMs": 82060,
+    "confidence": 0.7996
+  },
+  {
+    "text": " 10.",
+    "startMs": 82220,
+    "endMs": 82520,
+    "timestampMs": 82370,
+    "confidence": 0.9989
+  },
+  {
+    "text": " Hardware",
+    "startMs": 82520,
+    "endMs": 83540,
+    "timestampMs": 83030,
+    "confidence": 0.9573
+  },
+  {
+    "text": " giant",
+    "startMs": 83540,
+    "endMs": 83780,
+    "timestampMs": 83660,
+    "confidence": 0.9439
+  },
+  {
+    "text": " Bunnings",
+    "startMs": 83780,
+    "endMs": 84180,
+    "timestampMs": 83980,
+    "confidence": 0.965
+  },
+  {
+    "text": " confirmed",
+    "startMs": 84180,
+    "endMs": 84480,
+    "timestampMs": 84330,
+    "confidence": 0.9976
+  },
+  {
+    "text": " 70,000",
+    "startMs": 84480,
+    "endMs": 85540,
+    "timestampMs": 85010,
+    "confidence": null
+  },
+  {
+    "text": " customer",
+    "startMs": 85540,
+    "endMs": 85920,
+    "timestampMs": 85730,
+    "confidence": 0.6507
+  },
+  {
+    "text": " and",
+    "startMs": 85920,
+    "endMs": 86200,
+    "timestampMs": 86060,
+    "confidence": 0.9559
+  },
+  {
+    "text": " supplier",
+    "startMs": 86200,
+    "endMs": 86500,
+    "timestampMs": 86350,
+    "confidence": 0.9549
+  },
+  {
+    "text": " records",
+    "startMs": 86500,
+    "endMs": 86920,
+    "timestampMs": 86710,
+    "confidence": 0.9944
+  },
+  {
+    "text": " breached.",
+    "startMs": 86920,
+    "endMs": 87280,
+    "timestampMs": 87100,
+    "confidence": 0.9754
+  },
+  {
+    "text": " How",
+    "startMs": 88200,
+    "endMs": 88480,
+    "timestampMs": 88340,
+    "confidence": 0.9199
+  },
+  {
+    "text": " are",
+    "startMs": 88480,
+    "endMs": 88600,
+    "timestampMs": 88540,
+    "confidence": 0.9907
+  },
+  {
+    "text": " hackers",
+    "startMs": 88600,
+    "endMs": 88860,
+    "timestampMs": 88730,
+    "confidence": 0.9957
+  },
+  {
+    "text": " hitting",
+    "startMs": 88860,
+    "endMs": 89140,
+    "timestampMs": 89000,
+    "confidence": 0.9938
+  },
+  {
+    "text": " this",
+    "startMs": 89140,
+    "endMs": 89420,
+    "timestampMs": 89280,
+    "confidence": 0.992
+  },
+  {
+    "text": " fast?",
+    "startMs": 89420,
+    "endMs": 89740,
+    "timestampMs": 89580,
+    "confidence": 0.996
+  },
+  {
+    "text": " Humans",
+    "startMs": 90540,
+    "endMs": 90880,
+    "timestampMs": 90710,
+    "confidence": 0.9704
+  },
+  {
+    "text": " aren’t",
+    "startMs": 90880,
+    "endMs": 91080,
+    "timestampMs": 90980,
+    "confidence": 0.9906
+  },
+  {
+    "text": " running",
+    "startMs": 91080,
+    "endMs": 91280,
+    "timestampMs": 91180,
+    "confidence": 0.9976
+  },
+  {
+    "text": " this—autonomous",
+    "startMs": 91280,
+    "endMs": 92540,
+    "timestampMs": 91910,
+    "confidence": null
+  },
+  {
+    "text": " AI",
+    "startMs": 92540,
+    "endMs": 92720,
+    "timestampMs": 92630,
+    "confidence": 0.9597
+  },
+  {
+    "text": " swarms",
+    "startMs": 92720,
+    "endMs": 93140,
+    "timestampMs": 92930,
+    "confidence": 0.9511
+  },
+  {
+    "text": " are.",
+    "startMs": 93140,
+    "endMs": 93300,
+    "timestampMs": 93220,
+    "confidence": 0.9824
+  },
+  {
+    "text": " Microsoft",
+    "startMs": 94020,
+    "endMs": 94500,
+    "timestampMs": 94260,
+    "confidence": 0.9949
+  },
+  {
+    "text": " and",
+    "startMs": 94500,
+    "endMs": 94840,
+    "timestampMs": 94670,
+    "confidence": 0.9909
+  },
+  {
+    "text": " Australia’s",
+    "startMs": 94840,
+    "endMs": 95220,
+    "timestampMs": 95030,
+    "confidence": null
+  },
+  {
+    "text": " cyber",
+    "startMs": 95220,
+    "endMs": 95580,
+    "timestampMs": 95400,
+    "confidence": 0.2892
+  },
+  {
+    "text": " agency",
+    "startMs": 95580,
+    "endMs": 95940,
+    "timestampMs": 95760,
+    "confidence": 0.876
+  },
+  {
+    "text": " warn",
+    "startMs": 95940,
+    "endMs": 96240,
+    "timestampMs": 96090,
+    "confidence": 0.6621
+  },
+  {
+    "text": " these",
+    "startMs": 96240,
+    "endMs": 96680,
+    "timestampMs": 96460,
+    "confidence": 0.8607
+  },
+  {
+    "text": " AI",
+    "startMs": 96680,
+    "endMs": 97000,
+    "timestampMs": 96840,
+    "confidence": 0.8928
+  },
+  {
+    "text": " agents",
+    "startMs": 97000,
+    "endMs": 97300,
+    "timestampMs": 97150,
+    "confidence": 0.9938
+  },
+  {
+    "text": " scan",
+    "startMs": 97300,
+    "endMs": 97620,
+    "timestampMs": 97460,
+    "confidence": 0.9017
+  },
+  {
+    "text": " for",
+    "startMs": 97620,
+    "endMs": 97800,
+    "timestampMs": 97710,
+    "confidence": 0.9986
+  },
+  {
+    "text": " flaws",
+    "startMs": 97800,
+    "endMs": 98060,
+    "timestampMs": 97930,
+    "confidence": 0.9983
+  },
+  {
+    "text": " and",
+    "startMs": 98060,
+    "endMs": 98360,
+    "timestampMs": 98210,
+    "confidence": 0.9795
+  },
+  {
+    "text": " breach",
+    "startMs": 98360,
+    "endMs": 98540,
+    "timestampMs": 98450,
+    "confidence": 0.99
+  },
+  {
+    "text": " networks",
+    "startMs": 98540,
+    "endMs": 98860,
+    "timestampMs": 98700,
+    "confidence": 0.9941
+  },
+  {
+    "text": " in",
+    "startMs": 98860,
+    "endMs": 99100,
+    "timestampMs": 98980,
+    "confidence": 0.9963
+  },
+  {
+    "text": " just",
+    "startMs": 99100,
+    "endMs": 99260,
+    "timestampMs": 99180,
+    "confidence": 0.9964
+  },
+  {
+    "text": " 31",
+    "startMs": 99260,
+    "endMs": 99780,
+    "timestampMs": 99520,
+    "confidence": 0.9365
+  },
+  {
+    "text": " minutes—before",
+    "startMs": 99780,
+    "endMs": 100800,
+    "timestampMs": 100290,
+    "confidence": null
+  },
+  {
+    "text": " human",
+    "startMs": 100800,
+    "endMs": 101160,
+    "timestampMs": 100980,
+    "confidence": 0.992
+  },
+  {
+    "text": " teams",
+    "startMs": 101160,
+    "endMs": 101480,
+    "timestampMs": 101320,
+    "confidence": 0.9954
+  },
+  {
+    "text": " can",
+    "startMs": 101480,
+    "endMs": 101620,
+    "timestampMs": 101550,
+    "confidence": 0.9866
+  },
+  {
+    "text": " react.",
+    "startMs": 101620,
+    "endMs": 101920,
+    "timestampMs": 101770,
+    "confidence": 0.9924
+  },
+  {
+    "text": " Airline",
+    "startMs": 102760,
+    "endMs": 103260,
+    "timestampMs": 103010,
+    "confidence": 0.9021
+  },
+  {
+    "text": " giant",
+    "startMs": 103260,
+    "endMs": 103460,
+    "timestampMs": 103360,
+    "confidence": 0.8889
+  },
+  {
+    "text": " Qantas",
+    "startMs": 103460,
+    "endMs": 103840,
+    "timestampMs": 103650,
+    "confidence": 0.7211
+  },
+  {
+    "text": " is",
+    "startMs": 103840,
+    "endMs": 104380,
+    "timestampMs": 104110,
+    "confidence": 0.6842
+  },
+  {
+    "text": " now",
+    "startMs": 104380,
+    "endMs": 104520,
+    "timestampMs": 104450,
+    "confidence": 0.996
+  },
+  {
+    "text": " blocking",
+    "startMs": 104520,
+    "endMs": 104800,
+    "timestampMs": 104660,
+    "confidence": 0.9942
+  },
+  {
+    "text": " 2",
+    "startMs": 104800,
+    "endMs": 105060,
+    "timestampMs": 104930,
+    "confidence": 0.6102
+  },
+  {
+    "text": " billion",
+    "startMs": 105060,
+    "endMs": 105420,
+    "timestampMs": 105240,
+    "confidence": 0.9792
+  },
+  {
+    "text": " cyber",
+    "startMs": 105420,
+    "endMs": 105760,
+    "timestampMs": 105590,
+    "confidence": 0.9831
+  },
+  {
+    "text": " threats",
+    "startMs": 105760,
+    "endMs": 106020,
+    "timestampMs": 105890,
+    "confidence": 0.9682
+  },
+  {
+    "text": " a",
+    "startMs": 106020,
+    "endMs": 106180,
+    "timestampMs": 106100,
+    "confidence": 0.9871
+  },
+  {
+    "text": " month—up",
+    "startMs": 106180,
+    "endMs": 106960,
+    "timestampMs": 106570,
+    "confidence": null
+  },
+  {
+    "text": " nearly",
+    "startMs": 106960,
+    "endMs": 107160,
+    "timestampMs": 107060,
+    "confidence": 0.9897
+  },
+  {
+    "text": " 1,000x",
+    "startMs": 107160,
+    "endMs": 108000,
+    "timestampMs": 107580,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 108000,
+    "endMs": 108160,
+    "timestampMs": 108080,
+    "confidence": 0.9862
+  },
+  {
+    "text": " last",
+    "startMs": 108160,
+    "endMs": 108360,
+    "timestampMs": 108260,
+    "confidence": 0.9961
+  },
+  {
+    "text": " year.",
+    "startMs": 108360,
+    "endMs": 108600,
+    "timestampMs": 108480,
+    "confidence": 0.999
+  },
+  {
+    "text": " Today,",
+    "startMs": 109380,
+    "endMs": 109640,
+    "timestampMs": 109510,
+    "confidence": 0.9918
+  },
+  {
+    "text": " Prime",
+    "startMs": 110040,
+    "endMs": 110260,
+    "timestampMs": 110150,
+    "confidence": 0.9712
+  },
+  {
+    "text": " Minister",
+    "startMs": 110260,
+    "endMs": 110540,
+    "timestampMs": 110400,
+    "confidence": 0.9827
+  },
+  {
+    "text": " Anthony",
+    "startMs": 110540,
+    "endMs": 110980,
+    "timestampMs": 110760,
+    "confidence": 0.9825
+  },
+  {
+    "text": " Albanese",
+    "startMs": 110980,
+    "endMs": 111440,
+    "timestampMs": 111210,
+    "confidence": 0.9053
+  },
+  {
+    "text": " held",
+    "startMs": 111440,
+    "endMs": 111740,
+    "timestampMs": 111590,
+    "confidence": 0.988
+  },
+  {
+    "text": " emergency",
+    "startMs": 111740,
+    "endMs": 112200,
+    "timestampMs": 111970,
+    "confidence": 0.8689
+  },
+  {
+    "text": " crisis",
+    "startMs": 112200,
+    "endMs": 112680,
+    "timestampMs": 112440,
+    "confidence": 0.9894
+  },
+  {
+    "text": " meetings,",
+    "startMs": 112680,
+    "endMs": 112960,
+    "timestampMs": 112820,
+    "confidence": 0.8289
+  },
+  {
+    "text": " while",
+    "startMs": 113480,
+    "endMs": 113600,
+    "timestampMs": 113540,
+    "confidence": 0.9945
+  },
+  {
+    "text": " intelligence",
+    "startMs": 113600,
+    "endMs": 114000,
+    "timestampMs": 113800,
+    "confidence": 0.9598
+  },
+  {
+    "text": " officials",
+    "startMs": 114000,
+    "endMs": 114320,
+    "timestampMs": 114160,
+    "confidence": 0.9979
+  },
+  {
+    "text": " briefed",
+    "startMs": 114320,
+    "endMs": 114760,
+    "timestampMs": 114540,
+    "confidence": 0.977
+  },
+  {
+    "text": " hundreds",
+    "startMs": 114760,
+    "endMs": 115020,
+    "timestampMs": 114890,
+    "confidence": 0.9855
+  },
+  {
+    "text": " of",
+    "startMs": 115020,
+    "endMs": 115200,
+    "timestampMs": 115110,
+    "confidence": 0.9983
+  },
+  {
+    "text": " banks",
+    "startMs": 115200,
+    "endMs": 115440,
+    "timestampMs": 115320,
+    "confidence": 0.9967
+  },
+  {
+    "text": " on",
+    "startMs": 115440,
+    "endMs": 115720,
+    "timestampMs": 115580,
+    "confidence": 0.9959
+  },
+  {
+    "text": " a",
+    "startMs": 115720,
+    "endMs": 115840,
+    "timestampMs": 115780,
+    "confidence": 0.9894
+  },
+  {
+    "text": " \"new",
+    "startMs": 115840,
+    "endMs": 116080,
+    "timestampMs": 115960,
+    "confidence": 0.9758
+  },
+  {
+    "text": " era",
+    "startMs": 116080,
+    "endMs": 116400,
+    "timestampMs": 116240,
+    "confidence": 0.9951
+  },
+  {
+    "text": " of",
+    "startMs": 116400,
+    "endMs": 116560,
+    "timestampMs": 116480,
+    "confidence": 0.9993
+  },
+  {
+    "text": " constant",
+    "startMs": 116560,
+    "endMs": 117040,
+    "timestampMs": 116800,
+    "confidence": 0.9764
+  },
+  {
+    "text": " cyberattacks.\"",
+    "startMs": 117040,
+    "endMs": 117660,
+    "timestampMs": 117350,
+    "confidence": null
+  },
+  {
+    "text": " When",
+    "startMs": 118600,
+    "endMs": 118780,
+    "timestampMs": 118690,
+    "confidence": 0.9656
+  },
+  {
+    "text": " AI",
+    "startMs": 118780,
+    "endMs": 119000,
+    "timestampMs": 118890,
+    "confidence": 0.9679
+  },
+  {
+    "text": " bots",
+    "startMs": 119000,
+    "endMs": 119300,
+    "timestampMs": 119150,
+    "confidence": 0.9733
+  },
+  {
+    "text": " can",
+    "startMs": 119300,
+    "endMs": 119480,
+    "timestampMs": 119390,
+    "confidence": 0.9966
+  },
+  {
+    "text": " paralyze",
+    "startMs": 119480,
+    "endMs": 120000,
+    "timestampMs": 119740,
+    "confidence": 0.9525
+  },
+  {
+    "text": " groceries,",
+    "startMs": 120000,
+    "endMs": 120360,
+    "timestampMs": 120180,
+    "confidence": 0.9754
+  },
+  {
+    "text": " mail,",
+    "startMs": 120900,
+    "endMs": 121160,
+    "timestampMs": 121030,
+    "confidence": 0.9984
+  },
+  {
+    "text": " and",
+    "startMs": 121380,
+    "endMs": 121480,
+    "timestampMs": 121430,
+    "confidence": 0.997
+  },
+  {
+    "text": " banking",
+    "startMs": 121480,
+    "endMs": 121820,
+    "timestampMs": 121650,
+    "confidence": 0.9985
+  },
+  {
+    "text": " in",
+    "startMs": 121820,
+    "endMs": 122020,
+    "timestampMs": 121920,
+    "confidence": 0.9917
+  },
+  {
+    "text": " a",
+    "startMs": 122020,
+    "endMs": 122120,
+    "timestampMs": 122070,
+    "confidence": 0.9932
+  },
+  {
+    "text": " G20",
+    "startMs": 122120,
+    "endMs": 122520,
+    "timestampMs": 122320,
+    "confidence": 0.9358
+  },
+  {
+    "text": " nation",
+    "startMs": 122520,
+    "endMs": 122840,
+    "timestampMs": 122680,
+    "confidence": 0.8178
+  },
+  {
+    "text": " in",
+    "startMs": 122840,
+    "endMs": 123000,
+    "timestampMs": 122920,
+    "confidence": 0.9934
+  },
+  {
+    "text": " one",
+    "startMs": 123000,
+    "endMs": 123180,
+    "timestampMs": 123090,
+    "confidence": 0.9825
+  },
+  {
+    "text": " week,",
+    "startMs": 123180,
+    "endMs": 123400,
+    "timestampMs": 123290,
+    "confidence": 0.9981
+  },
+  {
+    "text": " no",
+    "startMs": 123960,
+    "endMs": 124080,
+    "timestampMs": 124020,
+    "confidence": 0.9917
+  },
+  {
+    "text": " app",
+    "startMs": 124080,
+    "endMs": 124340,
+    "timestampMs": 124210,
+    "confidence": 0.9964
+  },
+  {
+    "text": " is",
+    "startMs": 124340,
+    "endMs": 124500,
+    "timestampMs": 124420,
+    "confidence": 0.9977
+  },
+  {
+    "text": " untouchable.",
+    "startMs": 124500,
+    "endMs": 124940,
+    "timestampMs": 124720,
+    "confidence": 0.9975
+  },
+  {
+    "text": " Be",
+    "startMs": 125420,
+    "endMs": 125560,
+    "timestampMs": 125490,
+    "confidence": 0.9817
+  },
+  {
+    "text": " honest",
+    "startMs": 125560,
+    "endMs": 125900,
+    "timestampMs": 125730,
+    "confidence": 0.999
+  },
+  {
+    "text": " in",
+    "startMs": 125900,
+    "endMs": 126140,
+    "timestampMs": 126020,
+    "confidence": 0.9885
+  },
+  {
+    "text": " the",
+    "startMs": 126140,
+    "endMs": 126220,
+    "timestampMs": 126180,
+    "confidence": 0.9946
+  },
+  {
+    "text": " comments:",
+    "startMs": 126220,
+    "endMs": 126560,
+    "timestampMs": 126390,
+    "confidence": 0.9967
+  },
+  {
+    "text": " Do",
+    "startMs": 127040,
+    "endMs": 127120,
+    "timestampMs": 127080,
+    "confidence": 0.9807
+  },
+  {
+    "text": " you",
+    "startMs": 127120,
+    "endMs": 127260,
+    "timestampMs": 127190,
+    "confidence": 0.9965
+  },
+  {
+    "text": " still",
+    "startMs": 127260,
+    "endMs": 127560,
+    "timestampMs": 127410,
+    "confidence": 0.9959
+  },
+  {
+    "text": " reuse",
+    "startMs": 127560,
+    "endMs": 127920,
+    "timestampMs": 127740,
+    "confidence": 0.9633
+  },
+  {
+    "text": " the",
+    "startMs": 127920,
+    "endMs": 128160,
+    "timestampMs": 128040,
+    "confidence": 0.9908
+  },
+  {
+    "text": " same",
+    "startMs": 128160,
+    "endMs": 128400,
+    "timestampMs": 128280,
+    "confidence": 0.9952
+  },
+  {
+    "text": " password",
+    "startMs": 128400,
+    "endMs": 128920,
+    "timestampMs": 128660,
+    "confidence": 0.9954
+  },
+  {
+    "text": " across",
+    "startMs": 128920,
+    "endMs": 129260,
+    "timestampMs": 129090,
+    "confidence": 0.9977
+  },
+  {
+    "text": " multiple",
+    "startMs": 129260,
+    "endMs": 129840,
+    "timestampMs": 129550,
+    "confidence": 0.9952
+  },
+  {
+    "text": " apps?",
+    "startMs": 129840,
+    "endMs": 130280,
+    "timestampMs": 130060,
+    "confidence": 0.9922
+  }
+]

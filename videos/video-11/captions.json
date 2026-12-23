@@ -1,0 +1,2172 @@
+[
+  {
+    "text": "Benjamin",
+    "startMs": 0,
+    "endMs": 340,
+    "timestampMs": 170,
+    "confidence": 0.9369
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 340,
+    "endMs": 1140,
+    "timestampMs": 740,
+    "confidence": 0.9966
+  },
+  {
+    "text": " is",
+    "startMs": 1140,
+    "endMs": 1480,
+    "timestampMs": 1310,
+    "confidence": 0.9853
+  },
+  {
+    "text": " out",
+    "startMs": 1480,
+    "endMs": 1800,
+    "timestampMs": 1640,
+    "confidence": 0.9903
+  },
+  {
+    "text": " -",
+    "startMs": 1800,
+    "endMs": 2280,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " ending",
+    "startMs": 2280,
+    "endMs": 2500,
+    "timestampMs": 2390,
+    "confidence": 0.9792
+  },
+  {
+    "text": " nearly",
+    "startMs": 2500,
+    "endMs": 2800,
+    "timestampMs": 2650,
+    "confidence": 0.9984
+  },
+  {
+    "text": " 19",
+    "startMs": 2800,
+    "endMs": 3260,
+    "timestampMs": 3030,
+    "confidence": 0.9085
+  },
+  {
+    "text": " years",
+    "startMs": 3260,
+    "endMs": 3660,
+    "timestampMs": 3460,
+    "confidence": 0.9947
+  },
+  {
+    "text": " as",
+    "startMs": 3660,
+    "endMs": 3820,
+    "timestampMs": 3740,
+    "confidence": 0.9956
+  },
+  {
+    "text": " Israel’s",
+    "startMs": 3820,
+    "endMs": 4440,
+    "timestampMs": 4130,
+    "confidence": 0.484
+  },
+  {
+    "text": " Prime",
+    "startMs": 4440,
+    "endMs": 4580,
+    "timestampMs": 4510,
+    "confidence": 0.2222
+  },
+  {
+    "text": " Minister,",
+    "startMs": 4580,
+    "endMs": 4960,
+    "timestampMs": 4770,
+    "confidence": 0.9606
+  },
+  {
+    "text": " the",
+    "startMs": 5440,
+    "endMs": 5560,
+    "timestampMs": 5500,
+    "confidence": 0.985
+  },
+  {
+    "text": " longest",
+    "startMs": 5560,
+    "endMs": 5940,
+    "timestampMs": 5750,
+    "confidence": 0.996
+  },
+  {
+    "text": " run",
+    "startMs": 5940,
+    "endMs": 6320,
+    "timestampMs": 6130,
+    "confidence": 0.9856
+  },
+  {
+    "text": " in",
+    "startMs": 6320,
+    "endMs": 6560,
+    "timestampMs": 6440,
+    "confidence": 0.9884
+  },
+  {
+    "text": " the",
+    "startMs": 6560,
+    "endMs": 6680,
+    "timestampMs": 6620,
+    "confidence": 0.9903
+  },
+  {
+    "text": " country’s",
+    "startMs": 6680,
+    "endMs": 7040,
+    "timestampMs": 6860,
+    "confidence": 0.6806
+  },
+  {
+    "text": " history.",
+    "startMs": 7040,
+    "endMs": 7320,
+    "timestampMs": 7180,
+    "confidence": 0.9975
+  },
+  {
+    "text": " He",
+    "startMs": 8140,
+    "endMs": 8280,
+    "timestampMs": 8210,
+    "confidence": 0.989
+  },
+  {
+    "text": " survived",
+    "startMs": 8280,
+    "endMs": 8580,
+    "timestampMs": 8430,
+    "confidence": 0.886
+  },
+  {
+    "text": " wars,",
+    "startMs": 8580,
+    "endMs": 9120,
+    "timestampMs": 8850,
+    "confidence": 0.9798
+  },
+  {
+    "text": " corruption",
+    "startMs": 9520,
+    "endMs": 9840,
+    "timestampMs": 9680,
+    "confidence": 0.9713
+  },
+  {
+    "text": " trials,",
+    "startMs": 9840,
+    "endMs": 10280,
+    "timestampMs": 10060,
+    "confidence": 0.9154
+  },
+  {
+    "text": " and",
+    "startMs": 10600,
+    "endMs": 10700,
+    "timestampMs": 10650,
+    "confidence": 0.9934
+  },
+  {
+    "text": " five",
+    "startMs": 10700,
+    "endMs": 11100,
+    "timestampMs": 10900,
+    "confidence": 0.6847
+  },
+  {
+    "text": " snap",
+    "startMs": 11100,
+    "endMs": 11440,
+    "timestampMs": 11270,
+    "confidence": 0.9288
+  },
+  {
+    "text": " elections.",
+    "startMs": 11440,
+    "endMs": 11880,
+    "timestampMs": 11660,
+    "confidence": 0.9434
+  },
+  {
+    "text": " Then",
+    "startMs": 12560,
+    "endMs": 12860,
+    "timestampMs": 12710,
+    "confidence": 0.9552
+  },
+  {
+    "text": " last",
+    "startMs": 12860,
+    "endMs": 13080,
+    "timestampMs": 12970,
+    "confidence": 0.8494
+  },
+  {
+    "text": " night,",
+    "startMs": 13080,
+    "endMs": 13340,
+    "timestampMs": 13210,
+    "confidence": 0.9975
+  },
+  {
+    "text": " a",
+    "startMs": 13700,
+    "endMs": 13840,
+    "timestampMs": 13770,
+    "confidence": 0.9879
+  },
+  {
+    "text": " 58-to-50",
+    "startMs": 13840,
+    "endMs": 14470,
+    "timestampMs": 14155,
+    "confidence": null
+  },
+  {
+    "text": " vote",
+    "startMs": 14470,
+    "endMs": 15100,
+    "timestampMs": 14785,
+    "confidence": null
+  },
+  {
+    "text": " ended",
+    "startMs": 15100,
+    "endMs": 15480,
+    "timestampMs": 15290,
+    "confidence": 0.9566
+  },
+  {
+    "text": " his",
+    "startMs": 15480,
+    "endMs": 15760,
+    "timestampMs": 15620,
+    "confidence": 0.9849
+  },
+  {
+    "text": " era—without",
+    "startMs": 15760,
+    "endMs": 16820,
+    "timestampMs": 16290,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 16820,
+    "endMs": 17020,
+    "timestampMs": 16920,
+    "confidence": 0.9793
+  },
+  {
+    "text": " opposition",
+    "startMs": 17020,
+    "endMs": 17520,
+    "timestampMs": 17270,
+    "confidence": 0.9934
+  },
+  {
+    "text": " even",
+    "startMs": 17520,
+    "endMs": 17800,
+    "timestampMs": 17660,
+    "confidence": 0.964
+  },
+  {
+    "text": " winning",
+    "startMs": 17800,
+    "endMs": 18080,
+    "timestampMs": 17940,
+    "confidence": 0.9944
+  },
+  {
+    "text": " a",
+    "startMs": 18080,
+    "endMs": 18240,
+    "timestampMs": 18160,
+    "confidence": 0.9761
+  },
+  {
+    "text": " majority.",
+    "startMs": 18240,
+    "endMs": 18700,
+    "timestampMs": 18470,
+    "confidence": 0.9963
+  },
+  {
+    "text": " Here's",
+    "startMs": 19620,
+    "endMs": 20060,
+    "timestampMs": 19840,
+    "confidence": 0.6975
+  },
+  {
+    "text": " how",
+    "startMs": 20060,
+    "endMs": 20160,
+    "timestampMs": 20110,
+    "confidence": 0.9944
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 20160,
+    "endMs": 20680,
+    "timestampMs": 20420,
+    "confidence": 0.9968
+  },
+  {
+    "text": " fell",
+    "startMs": 20680,
+    "endMs": 20980,
+    "timestampMs": 20830,
+    "confidence": 0.9911
+  },
+  {
+    "text": " -",
+    "startMs": 20980,
+    "endMs": 21400,
+    "timestampMs": 21190,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 21400,
+    "endMs": 21580,
+    "timestampMs": 21490,
+    "confidence": 0.9937
+  },
+  {
+    "text": " who",
+    "startMs": 21580,
+    "endMs": 21820,
+    "timestampMs": 21700,
+    "confidence": 0.9362
+  },
+  {
+    "text": " just",
+    "startMs": 21820,
+    "endMs": 22080,
+    "timestampMs": 21950,
+    "confidence": 0.9202
+  },
+  {
+    "text": " replaced",
+    "startMs": 22080,
+    "endMs": 22420,
+    "timestampMs": 22250,
+    "confidence": 0.9884
+  },
+  {
+    "text": " him.",
+    "startMs": 22420,
+    "endMs": 22640,
+    "timestampMs": 22530,
+    "confidence": 0.998
+  },
+  {
+    "text": " No",
+    "startMs": 23140,
+    "endMs": 23340,
+    "timestampMs": 23240,
+    "confidence": 0.9744
+  },
+  {
+    "text": " spin.",
+    "startMs": 23340,
+    "endMs": 23520,
+    "timestampMs": 23430,
+    "confidence": 0.9793
+  },
+  {
+    "text": " Just",
+    "startMs": 24020,
+    "endMs": 24160,
+    "timestampMs": 24090,
+    "confidence": 0.9885
+  },
+  {
+    "text": " facts.",
+    "startMs": 24160,
+    "endMs": 24400,
+    "timestampMs": 24280,
+    "confidence": 0.9837
+  },
+  {
+    "text": " It",
+    "startMs": 24400,
+    "endMs": 25320,
+    "timestampMs": 24860,
+    "confidence": 0.4157
+  },
+  {
+    "text": " started",
+    "startMs": 25320,
+    "endMs": 26100,
+    "timestampMs": 25710,
+    "confidence": 0.9798
+  },
+  {
+    "text": " on",
+    "startMs": 26100,
+    "endMs": 26300,
+    "timestampMs": 26200,
+    "confidence": 0.9861
+  },
+  {
+    "text": " October",
+    "startMs": 26300,
+    "endMs": 26540,
+    "timestampMs": 26420,
+    "confidence": 0.9675
+  },
+  {
+    "text": " 27th,",
+    "startMs": 26540,
+    "endMs": 27280,
+    "timestampMs": 26910,
+    "confidence": null
+  },
+  {
+    "text": " election",
+    "startMs": 27580,
+    "endMs": 27900,
+    "timestampMs": 27740,
+    "confidence": 0.6345
+  },
+  {
+    "text": " day.",
+    "startMs": 27900,
+    "endMs": 28140,
+    "timestampMs": 28020,
+    "confidence": 0.9335
+  },
+  {
+    "text": " Netanyahu’s",
+    "startMs": 28780,
+    "endMs": 29400,
+    "timestampMs": 29090,
+    "confidence": 0.6385
+  },
+  {
+    "text": " Likud",
+    "startMs": 29400,
+    "endMs": 29680,
+    "timestampMs": 29540,
+    "confidence": 0.877
+  },
+  {
+    "text": " party",
+    "startMs": 29680,
+    "endMs": 29960,
+    "timestampMs": 29820,
+    "confidence": 0.7035
+  },
+  {
+    "text": " lost",
+    "startMs": 29960,
+    "endMs": 30320,
+    "timestampMs": 30140,
+    "confidence": 0.9919
+  },
+  {
+    "text": " nine",
+    "startMs": 30320,
+    "endMs": 30860,
+    "timestampMs": 30590,
+    "confidence": 0.3164
+  },
+  {
+    "text": " seats,",
+    "startMs": 30860,
+    "endMs": 31300,
+    "timestampMs": 31080,
+    "confidence": 0.9957
+  },
+  {
+    "text": " leaving",
+    "startMs": 31720,
+    "endMs": 31920,
+    "timestampMs": 31820,
+    "confidence": 0.9943
+  },
+  {
+    "text": " his",
+    "startMs": 31920,
+    "endMs": 32120,
+    "timestampMs": 32020,
+    "confidence": 0.9892
+  },
+  {
+    "text": " right-wing",
+    "startMs": 32120,
+    "endMs": 32470,
+    "timestampMs": 32295,
+    "confidence": null
+  },
+  {
+    "text": " bloc",
+    "startMs": 32470,
+    "endMs": 32820,
+    "timestampMs": 32645,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 32820,
+    "endMs": 33060,
+    "timestampMs": 32940,
+    "confidence": 0.9926
+  },
+  {
+    "text": " 53—eight",
+    "startMs": 33060,
+    "endMs": 34520,
+    "timestampMs": 33790,
+    "confidence": null
+  },
+  {
+    "text": " short",
+    "startMs": 34520,
+    "endMs": 34800,
+    "timestampMs": 34660,
+    "confidence": 0.9888
+  },
+  {
+    "text": " of",
+    "startMs": 34800,
+    "endMs": 35000,
+    "timestampMs": 34900,
+    "confidence": 0.9954
+  },
+  {
+    "text": " a",
+    "startMs": 35000,
+    "endMs": 35120,
+    "timestampMs": 35060,
+    "confidence": 0.9611
+  },
+  {
+    "text": " 61-seat",
+    "startMs": 35120,
+    "endMs": 35960,
+    "timestampMs": 35540,
+    "confidence": null
+  },
+  {
+    "text": " majority.",
+    "startMs": 35960,
+    "endMs": 36420,
+    "timestampMs": 36190,
+    "confidence": 0.9919
+  },
+  {
+    "text": " On",
+    "startMs": 37220,
+    "endMs": 37500,
+    "timestampMs": 37360,
+    "confidence": 0.9844
+  },
+  {
+    "text": " November",
+    "startMs": 37500,
+    "endMs": 37700,
+    "timestampMs": 37600,
+    "confidence": 0.9562
+  },
+  {
+    "text": " 8th,",
+    "startMs": 37700,
+    "endMs": 38060,
+    "timestampMs": 37880,
+    "confidence": null
+  },
+  {
+    "text": " with",
+    "startMs": 38360,
+    "endMs": 38520,
+    "timestampMs": 38440,
+    "confidence": 0.9696
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 38520,
+    "endMs": 39000,
+    "timestampMs": 38760,
+    "confidence": 0.9982
+  },
+  {
+    "text": " unable",
+    "startMs": 39000,
+    "endMs": 39400,
+    "timestampMs": 39200,
+    "confidence": 0.9807
+  },
+  {
+    "text": " to",
+    "startMs": 39400,
+    "endMs": 39640,
+    "timestampMs": 39520,
+    "confidence": 0.9969
+  },
+  {
+    "text": " build",
+    "startMs": 39640,
+    "endMs": 39760,
+    "timestampMs": 39700,
+    "confidence": 0.9943
+  },
+  {
+    "text": " a",
+    "startMs": 39760,
+    "endMs": 39880,
+    "timestampMs": 39820,
+    "confidence": 0.8698
+  },
+  {
+    "text": " coalition,",
+    "startMs": 39880,
+    "endMs": 40280,
+    "timestampMs": 40080,
+    "confidence": 0.9914
+  },
+  {
+    "text": " President",
+    "startMs": 40780,
+    "endMs": 40960,
+    "timestampMs": 40870,
+    "confidence": 0.946
+  },
+  {
+    "text": " Isaac",
+    "startMs": 40960,
+    "endMs": 41320,
+    "timestampMs": 41140,
+    "confidence": 0.9747
+  },
+  {
+    "text": " Herzog",
+    "startMs": 41320,
+    "endMs": 41860,
+    "timestampMs": 41590,
+    "confidence": 0.9068
+  },
+  {
+    "text": " handed",
+    "startMs": 41860,
+    "endMs": 42280,
+    "timestampMs": 42070,
+    "confidence": 0.984
+  },
+  {
+    "text": " the",
+    "startMs": 42280,
+    "endMs": 42440,
+    "timestampMs": 42360,
+    "confidence": 0.9894
+  },
+  {
+    "text": " 28-day",
+    "startMs": 42440,
+    "endMs": 43100,
+    "timestampMs": 42770,
+    "confidence": null
+  },
+  {
+    "text": " mandate",
+    "startMs": 43100,
+    "endMs": 43480,
+    "timestampMs": 43290,
+    "confidence": 0.9776
+  },
+  {
+    "text": " to",
+    "startMs": 43480,
+    "endMs": 43840,
+    "timestampMs": 43660,
+    "confidence": 0.9973
+  },
+  {
+    "text": " Gadi",
+    "startMs": 43840,
+    "endMs": 44180,
+    "timestampMs": 44010,
+    "confidence": 0.5258
+  },
+  {
+    "text": " Eisenkot—a",
+    "startMs": 44180,
+    "endMs": 45400,
+    "timestampMs": 44790,
+    "confidence": null
+  },
+  {
+    "text": " former",
+    "startMs": 45400,
+    "endMs": 45560,
+    "timestampMs": 45480,
+    "confidence": 0.9985
+  },
+  {
+    "text": " Israeli",
+    "startMs": 45560,
+    "endMs": 45920,
+    "timestampMs": 45740,
+    "confidence": 0.9967
+  },
+  {
+    "text": " army",
+    "startMs": 45920,
+    "endMs": 46300,
+    "timestampMs": 46110,
+    "confidence": 0.5198
+  },
+  {
+    "text": " chief",
+    "startMs": 46300,
+    "endMs": 46580,
+    "timestampMs": 46440,
+    "confidence": 0.9947
+  },
+  {
+    "text": " whose",
+    "startMs": 46580,
+    "endMs": 47040,
+    "timestampMs": 46810,
+    "confidence": 0.9543
+  },
+  {
+    "text": " own",
+    "startMs": 47040,
+    "endMs": 47260,
+    "timestampMs": 47150,
+    "confidence": 0.9904
+  },
+  {
+    "text": " son",
+    "startMs": 47260,
+    "endMs": 47560,
+    "timestampMs": 47410,
+    "confidence": 0.9983
+  },
+  {
+    "text": " was",
+    "startMs": 47560,
+    "endMs": 47820,
+    "timestampMs": 47690,
+    "confidence": 0.9985
+  },
+  {
+    "text": " killed",
+    "startMs": 47820,
+    "endMs": 48220,
+    "timestampMs": 48020,
+    "confidence": 0.9898
+  },
+  {
+    "text": " fighting",
+    "startMs": 48220,
+    "endMs": 48600,
+    "timestampMs": 48410,
+    "confidence": 0.9622
+  },
+  {
+    "text": " in",
+    "startMs": 48600,
+    "endMs": 48780,
+    "timestampMs": 48690,
+    "confidence": 0.9796
+  },
+  {
+    "text": " Gaza.",
+    "startMs": 48780,
+    "endMs": 49080,
+    "timestampMs": 48930,
+    "confidence": 0.999
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 50000,
+    "endMs": 50640,
+    "timestampMs": 50320,
+    "confidence": 0.9957
+  },
+  {
+    "text": " bet",
+    "startMs": 50640,
+    "endMs": 50900,
+    "timestampMs": 50770,
+    "confidence": 0.7228
+  },
+  {
+    "text": " Eisenkot",
+    "startMs": 50900,
+    "endMs": 51500,
+    "timestampMs": 51200,
+    "confidence": 0.95
+  },
+  {
+    "text": " would",
+    "startMs": 51500,
+    "endMs": 51660,
+    "timestampMs": 51580,
+    "confidence": 0.7583
+  },
+  {
+    "text": " fail.",
+    "startMs": 51660,
+    "endMs": 51940,
+    "timestampMs": 51800,
+    "confidence": 0.9926
+  },
+  {
+    "text": " Instead,",
+    "startMs": 52540,
+    "endMs": 52880,
+    "timestampMs": 52710,
+    "confidence": 0.9863
+  },
+  {
+    "text": " Netanyahu’s",
+    "startMs": 53440,
+    "endMs": 54040,
+    "timestampMs": 53740,
+    "confidence": 0.6558
+  },
+  {
+    "text": " own",
+    "startMs": 54040,
+    "endMs": 54320,
+    "timestampMs": 54180,
+    "confidence": 0.9949
+  },
+  {
+    "text": " alliance",
+    "startMs": 54320,
+    "endMs": 54740,
+    "timestampMs": 54530,
+    "confidence": 0.9723
+  },
+  {
+    "text": " cracked.",
+    "startMs": 54740,
+    "endMs": 55280,
+    "timestampMs": 55010,
+    "confidence": 0.9311
+  },
+  {
+    "text": " Six",
+    "startMs": 56140,
+    "endMs": 56340,
+    "timestampMs": 56240,
+    "confidence": 0.8218
+  },
+  {
+    "text": " lawmakers",
+    "startMs": 56340,
+    "endMs": 56640,
+    "timestampMs": 56490,
+    "confidence": 0.9906
+  },
+  {
+    "text": " defected",
+    "startMs": 56640,
+    "endMs": 57520,
+    "timestampMs": 57080,
+    "confidence": 0.9568
+  },
+  {
+    "text": " from",
+    "startMs": 57520,
+    "endMs": 57660,
+    "timestampMs": 57590,
+    "confidence": 0.9959
+  },
+  {
+    "text": " Naftali",
+    "startMs": 57660,
+    "endMs": 58020,
+    "timestampMs": 57840,
+    "confidence": 0.9183
+  },
+  {
+    "text": " Bennett’s",
+    "startMs": 58020,
+    "endMs": 58400,
+    "timestampMs": 58210,
+    "confidence": 0.6611
+  },
+  {
+    "text": " party",
+    "startMs": 58400,
+    "endMs": 58600,
+    "timestampMs": 58500,
+    "confidence": 0.9667
+  },
+  {
+    "text": " to",
+    "startMs": 58600,
+    "endMs": 58880,
+    "timestampMs": 58740,
+    "confidence": 0.9933
+  },
+  {
+    "text": " join",
+    "startMs": 58880,
+    "endMs": 59180,
+    "timestampMs": 59030,
+    "confidence": 0.9935
+  },
+  {
+    "text": " Eisenkot—tying",
+    "startMs": 59180,
+    "endMs": 60580,
+    "timestampMs": 59880,
+    "confidence": null
+  },
+  {
+    "text": " his",
+    "startMs": 60580,
+    "endMs": 60780,
+    "timestampMs": 60680,
+    "confidence": 0.9873
+  },
+  {
+    "text": " Yashar",
+    "startMs": 60780,
+    "endMs": 61260,
+    "timestampMs": 61020,
+    "confidence": 0.767
+  },
+  {
+    "text": " party",
+    "startMs": 61260,
+    "endMs": 61600,
+    "timestampMs": 61430,
+    "confidence": 0.3203
+  },
+  {
+    "text": " with",
+    "startMs": 61600,
+    "endMs": 61820,
+    "timestampMs": 61710,
+    "confidence": 0.9867
+  },
+  {
+    "text": " Likud",
+    "startMs": 61820,
+    "endMs": 62200,
+    "timestampMs": 62010,
+    "confidence": 0.673
+  },
+  {
+    "text": " at",
+    "startMs": 62200,
+    "endMs": 62420,
+    "timestampMs": 62310,
+    "confidence": 0.9135
+  },
+  {
+    "text": " 27",
+    "startMs": 62420,
+    "endMs": 62920,
+    "timestampMs": 62670,
+    "confidence": 0.8112
+  },
+  {
+    "text": " seats.",
+    "startMs": 62920,
+    "endMs": 63400,
+    "timestampMs": 63160,
+    "confidence": 0.9912
+  },
+  {
+    "text": " Then,",
+    "startMs": 64320,
+    "endMs": 64660,
+    "timestampMs": 64490,
+    "confidence": 0.9676
+  },
+  {
+    "text": " days",
+    "startMs": 64820,
+    "endMs": 65020,
+    "timestampMs": 64920,
+    "confidence": 0.994
+  },
+  {
+    "text": " before",
+    "startMs": 65020,
+    "endMs": 65260,
+    "timestampMs": 65140,
+    "confidence": 0.998
+  },
+  {
+    "text": " the",
+    "startMs": 65260,
+    "endMs": 65420,
+    "timestampMs": 65340,
+    "confidence": 0.9919
+  },
+  {
+    "text": " vote,",
+    "startMs": 65420,
+    "endMs": 65600,
+    "timestampMs": 65510,
+    "confidence": 0.9946
+  },
+  {
+    "text": " Netanyahu’s",
+    "startMs": 66040,
+    "endMs": 66760,
+    "timestampMs": 66400,
+    "confidence": 0.9143
+  },
+  {
+    "text": " longtime",
+    "startMs": 66760,
+    "endMs": 67040,
+    "timestampMs": 66900,
+    "confidence": 0.7343
+  },
+  {
+    "text": " ultra-Orthodox",
+    "startMs": 67040,
+    "endMs": 68120,
+    "timestampMs": 67580,
+    "confidence": null
+  },
+  {
+    "text": " ally,",
+    "startMs": 68120,
+    "endMs": 68520,
+    "timestampMs": 68320,
+    "confidence": 0.9848
+  },
+  {
+    "text": " United",
+    "startMs": 68840,
+    "endMs": 69140,
+    "timestampMs": 68990,
+    "confidence": 0.7212
+  },
+  {
+    "text": " Torah",
+    "startMs": 69140,
+    "endMs": 69460,
+    "timestampMs": 69300,
+    "confidence": null
+  },
+  {
+    "text": " Judaism,",
+    "startMs": 69460,
+    "endMs": 69940,
+    "timestampMs": 69700,
+    "confidence": 0.9887
+  },
+  {
+    "text": " broke",
+    "startMs": 70420,
+    "endMs": 70600,
+    "timestampMs": 70510,
+    "confidence": 0.9981
+  },
+  {
+    "text": " ranks",
+    "startMs": 70600,
+    "endMs": 70860,
+    "timestampMs": 70730,
+    "confidence": 0.9986
+  },
+  {
+    "text": " and",
+    "startMs": 71280,
+    "endMs": 71330,
+    "timestampMs": 71305,
+    "confidence": 0.9823
+  },
+  {
+    "text": " cut",
+    "startMs": 71330,
+    "endMs": 71480,
+    "timestampMs": 71405,
+    "confidence": 0.9925
+  },
+  {
+    "text": " a",
+    "startMs": 71480,
+    "endMs": 71600,
+    "timestampMs": 71540,
+    "confidence": 0.9981
+  },
+  {
+    "text": " deal",
+    "startMs": 71600,
+    "endMs": 71740,
+    "timestampMs": 71670,
+    "confidence": 0.9994
+  },
+  {
+    "text": " with",
+    "startMs": 71740,
+    "endMs": 71940,
+    "timestampMs": 71840,
+    "confidence": 0.9984
+  },
+  {
+    "text": " Eisenkot.",
+    "startMs": 71940,
+    "endMs": 72500,
+    "timestampMs": 72220,
+    "confidence": 0.993
+  },
+  {
+    "text": " On",
+    "startMs": 73160,
+    "endMs": 73760,
+    "timestampMs": 73460,
+    "confidence": 0.9742
+  },
+  {
+    "text": " December",
+    "startMs": 73760,
+    "endMs": 73960,
+    "timestampMs": 73860,
+    "confidence": 0.8978
+  },
+  {
+    "text": " 6th,",
+    "startMs": 73960,
+    "endMs": 74340,
+    "timestampMs": 74150,
+    "confidence": null
+  },
+  {
+    "text": " just",
+    "startMs": 74740,
+    "endMs": 74920,
+    "timestampMs": 74830,
+    "confidence": 0.9927
+  },
+  {
+    "text": " hours",
+    "startMs": 74920,
+    "endMs": 75280,
+    "timestampMs": 75100,
+    "confidence": 0.9953
+  },
+  {
+    "text": " before",
+    "startMs": 75280,
+    "endMs": 75560,
+    "timestampMs": 75420,
+    "confidence": 0.9975
+  },
+  {
+    "text": " his",
+    "startMs": 75560,
+    "endMs": 75740,
+    "timestampMs": 75650,
+    "confidence": 0.9824
+  },
+  {
+    "text": " midnight",
+    "startMs": 75740,
+    "endMs": 76020,
+    "timestampMs": 75880,
+    "confidence": 0.9521
+  },
+  {
+    "text": " deadline,",
+    "startMs": 76020,
+    "endMs": 76460,
+    "timestampMs": 76240,
+    "confidence": 0.0096
+  },
+  {
+    "text": " Eisenkot",
+    "startMs": 77000,
+    "endMs": 77400,
+    "timestampMs": 77200,
+    "confidence": 0.3084
+  },
+  {
+    "text": " announced",
+    "startMs": 77400,
+    "endMs": 77760,
+    "timestampMs": 77580,
+    "confidence": 0.9866
+  },
+  {
+    "text": " he",
+    "startMs": 77760,
+    "endMs": 78040,
+    "timestampMs": 77900,
+    "confidence": 0.9774
+  },
+  {
+    "text": " had",
+    "startMs": 78040,
+    "endMs": 78280,
+    "timestampMs": 78160,
+    "confidence": 0.9915
+  },
+  {
+    "text": " the",
+    "startMs": 78280,
+    "endMs": 78400,
+    "timestampMs": 78340,
+    "confidence": 0.9911
+  },
+  {
+    "text": " numbers.",
+    "startMs": 78400,
+    "endMs": 78700,
+    "timestampMs": 78550,
+    "confidence": 0.9938
+  },
+  {
+    "text": " Last",
+    "startMs": 79640,
+    "endMs": 80100,
+    "timestampMs": 79870,
+    "confidence": 0.9441
+  },
+  {
+    "text": " night,",
+    "startMs": 80100,
+    "endMs": 80340,
+    "timestampMs": 80220,
+    "confidence": 0.9939
+  },
+  {
+    "text": " December",
+    "startMs": 80480,
+    "endMs": 80620,
+    "timestampMs": 80550,
+    "confidence": 0.9515
+  },
+  {
+    "text": " 10th,",
+    "startMs": 80620,
+    "endMs": 80900,
+    "timestampMs": 80760,
+    "confidence": null
+  },
+  {
+    "text": " after",
+    "startMs": 81260,
+    "endMs": 81460,
+    "timestampMs": 81360,
+    "confidence": 0.9905
+  },
+  {
+    "text": " hours",
+    "startMs": 81460,
+    "endMs": 81900,
+    "timestampMs": 81680,
+    "confidence": 0.9954
+  },
+  {
+    "text": " of",
+    "startMs": 81900,
+    "endMs": 82060,
+    "timestampMs": 81980,
+    "confidence": 0.9975
+  },
+  {
+    "text": " shouting",
+    "startMs": 82060,
+    "endMs": 82340,
+    "timestampMs": 82200,
+    "confidence": 0.9943
+  },
+  {
+    "text": " in",
+    "startMs": 82340,
+    "endMs": 82540,
+    "timestampMs": 82440,
+    "confidence": 0.9804
+  },
+  {
+    "text": " parliament,",
+    "startMs": 82540,
+    "endMs": 82840,
+    "timestampMs": 82690,
+    "confidence": 0.5763
+  },
+  {
+    "text": " lawmakers",
+    "startMs": 83300,
+    "endMs": 83500,
+    "timestampMs": 83400,
+    "confidence": 0.9894
+  },
+  {
+    "text": " voted",
+    "startMs": 83500,
+    "endMs": 83920,
+    "timestampMs": 83710,
+    "confidence": 0.9986
+  },
+  {
+    "text": " 58",
+    "startMs": 83920,
+    "endMs": 84480,
+    "timestampMs": 84200,
+    "confidence": 0.9856
+  },
+  {
+    "text": " to",
+    "startMs": 84480,
+    "endMs": 84600,
+    "timestampMs": 84540,
+    "confidence": null
+  },
+  {
+    "text": " 50",
+    "startMs": 84600,
+    "endMs": 85140,
+    "timestampMs": 84870,
+    "confidence": 0.7447
+  },
+  {
+    "text": " to",
+    "startMs": 85140,
+    "endMs": 85380,
+    "timestampMs": 85260,
+    "confidence": 0.9721
+  },
+  {
+    "text": " oust",
+    "startMs": 85380,
+    "endMs": 85700,
+    "timestampMs": 85540,
+    "confidence": 0.9588
+  },
+  {
+    "text": " Netanyahu.",
+    "startMs": 85700,
+    "endMs": 86320,
+    "timestampMs": 86010,
+    "confidence": 0.9976
+  },
+  {
+    "text": " Before",
+    "startMs": 87080,
+    "endMs": 87280,
+    "timestampMs": 87180,
+    "confidence": 0.9808
+  },
+  {
+    "text": " the",
+    "startMs": 87280,
+    "endMs": 87440,
+    "timestampMs": 87360,
+    "confidence": 0.9961
+  },
+  {
+    "text": " vote,",
+    "startMs": 87440,
+    "endMs": 87580,
+    "timestampMs": 87510,
+    "confidence": 0.9973
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 87860,
+    "endMs": 88320,
+    "timestampMs": 88090,
+    "confidence": 0.9986
+  },
+  {
+    "text": " warned",
+    "startMs": 88320,
+    "endMs": 88680,
+    "timestampMs": 88500,
+    "confidence": 0.9987
+  },
+  {
+    "text": " the",
+    "startMs": 88680,
+    "endMs": 88860,
+    "timestampMs": 88770,
+    "confidence": 0.9799
+  },
+  {
+    "text": " new",
+    "startMs": 88860,
+    "endMs": 89000,
+    "timestampMs": 88930,
+    "confidence": 0.964
+  },
+  {
+    "text": " government",
+    "startMs": 89000,
+    "endMs": 89320,
+    "timestampMs": 89160,
+    "confidence": 0.9971
+  },
+  {
+    "text": " wouldn't",
+    "startMs": 89320,
+    "endMs": 89760,
+    "timestampMs": 89540,
+    "confidence": 0.4782
+  },
+  {
+    "text": " survive",
+    "startMs": 89760,
+    "endMs": 89980,
+    "timestampMs": 89870,
+    "confidence": 0.9805
+  },
+  {
+    "text": " a",
+    "startMs": 89980,
+    "endMs": 90260,
+    "timestampMs": 90120,
+    "confidence": 0.9928
+  },
+  {
+    "text": " week",
+    "startMs": 90260,
+    "endMs": 90620,
+    "timestampMs": 90440,
+    "confidence": 0.8197
+  },
+  {
+    "text": " relying",
+    "startMs": 90620,
+    "endMs": 91160,
+    "timestampMs": 90890,
+    "confidence": 0.949
+  },
+  {
+    "text": " on",
+    "startMs": 91160,
+    "endMs": 91320,
+    "timestampMs": 91240,
+    "confidence": 0.9979
+  },
+  {
+    "text": " Arab",
+    "startMs": 91320,
+    "endMs": 91580,
+    "timestampMs": 91450,
+    "confidence": 0.9454
+  },
+  {
+    "text": " parties.",
+    "startMs": 91580,
+    "endMs": 91940,
+    "timestampMs": 91760,
+    "confidence": 0.9723
+  },
+  {
+    "text": " Now,",
+    "startMs": 93260,
+    "endMs": 93500,
+    "timestampMs": 93380,
+    "confidence": 0.9505
+  },
+  {
+    "text": " Gadi",
+    "startMs": 93920,
+    "endMs": 94040,
+    "timestampMs": 93980,
+    "confidence": 0.53
+  },
+  {
+    "text": " Eisenkot",
+    "startMs": 94040,
+    "endMs": 94540,
+    "timestampMs": 94290,
+    "confidence": 0.9766
+  },
+  {
+    "text": " is",
+    "startMs": 94540,
+    "endMs": 94720,
+    "timestampMs": 94630,
+    "confidence": 0.9929
+  },
+  {
+    "text": " Israel’s",
+    "startMs": 94720,
+    "endMs": 95240,
+    "timestampMs": 94980,
+    "confidence": 0.6334
+  },
+  {
+    "text": " 15th",
+    "startMs": 95240,
+    "endMs": 95820,
+    "timestampMs": 95530,
+    "confidence": 0.6931
+  },
+  {
+    "text": " Prime",
+    "startMs": 95820,
+    "endMs": 96000,
+    "timestampMs": 95910,
+    "confidence": 0.7317
+  },
+  {
+    "text": " Minister.",
+    "startMs": 96000,
+    "endMs": 96360,
+    "timestampMs": 96180,
+    "confidence": 0.9916
+  },
+  {
+    "text": " He",
+    "startMs": 97060,
+    "endMs": 97360,
+    "timestampMs": 97210,
+    "confidence": 0.9945
+  },
+  {
+    "text": " pulled",
+    "startMs": 97360,
+    "endMs": 97540,
+    "timestampMs": 97450,
+    "confidence": 0.995
+  },
+  {
+    "text": " off",
+    "startMs": 97540,
+    "endMs": 97720,
+    "timestampMs": 97630,
+    "confidence": 0.9859
+  },
+  {
+    "text": " a",
+    "startMs": 97720,
+    "endMs": 97840,
+    "timestampMs": 97780,
+    "confidence": 0.9833
+  },
+  {
+    "text": " minority",
+    "startMs": 97840,
+    "endMs": 98120,
+    "timestampMs": 97980,
+    "confidence": 0.9956
+  },
+  {
+    "text": " government",
+    "startMs": 98120,
+    "endMs": 98540,
+    "timestampMs": 98330,
+    "confidence": 0.9971
+  },
+  {
+    "text": " because",
+    "startMs": 98540,
+    "endMs": 98840,
+    "timestampMs": 98690,
+    "confidence": 0.9732
+  },
+  {
+    "text": " Israeli",
+    "startMs": 98840,
+    "endMs": 99240,
+    "timestampMs": 99040,
+    "confidence": 0.9806
+  },
+  {
+    "text": " law",
+    "startMs": 99240,
+    "endMs": 99620,
+    "timestampMs": 99430,
+    "confidence": 0.9686
+  },
+  {
+    "text": " only",
+    "startMs": 99620,
+    "endMs": 99940,
+    "timestampMs": 99780,
+    "confidence": 0.9847
+  },
+  {
+    "text": " requires",
+    "startMs": 99940,
+    "endMs": 100400,
+    "timestampMs": 100170,
+    "confidence": 0.989
+  },
+  {
+    "text": " more",
+    "startMs": 100400,
+    "endMs": 100660,
+    "timestampMs": 100530,
+    "confidence": 0.991
+  },
+  {
+    "text": " \"yes\"",
+    "startMs": 100660,
+    "endMs": 100980,
+    "timestampMs": 100820,
+    "confidence": 0.4785
+  },
+  {
+    "text": " votes",
+    "startMs": 100980,
+    "endMs": 101280,
+    "timestampMs": 101130,
+    "confidence": 0.646
+  },
+  {
+    "text": " than",
+    "startMs": 101280,
+    "endMs": 101680,
+    "timestampMs": 101480,
+    "confidence": 0.9379
+  },
+  {
+    "text": " \"no\"",
+    "startMs": 101680,
+    "endMs": 101960,
+    "timestampMs": 101820,
+    "confidence": 0.9743
+  },
+  {
+    "text": " votes—and",
+    "startMs": 101960,
+    "endMs": 102960,
+    "timestampMs": 102460,
+    "confidence": null
+  },
+  {
+    "text": " Arab",
+    "startMs": 102960,
+    "endMs": 103220,
+    "timestampMs": 103090,
+    "confidence": 0.9967
+  },
+  {
+    "text": " lawmakers",
+    "startMs": 103220,
+    "endMs": 103520,
+    "timestampMs": 103370,
+    "confidence": 0.9813
+  },
+  {
+    "text": " provided",
+    "startMs": 103520,
+    "endMs": 104100,
+    "timestampMs": 103810,
+    "confidence": 0.9761
+  },
+  {
+    "text": " the",
+    "startMs": 104100,
+    "endMs": 104300,
+    "timestampMs": 104200,
+    "confidence": 0.7399
+  },
+  {
+    "text": " swing,",
+    "startMs": 104300,
+    "endMs": 104620,
+    "timestampMs": 104460,
+    "confidence": 0.9057
+  },
+  {
+    "text": " with",
+    "startMs": 105040,
+    "endMs": 105200,
+    "timestampMs": 105120,
+    "confidence": 0.9939
+  },
+  {
+    "text": " Ra'am",
+    "startMs": 105200,
+    "endMs": 105440,
+    "timestampMs": 105320,
+    "confidence": null
+  },
+  {
+    "text": " voting",
+    "startMs": 105440,
+    "endMs": 105740,
+    "timestampMs": 105590,
+    "confidence": 0.9569
+  },
+  {
+    "text": " yes",
+    "startMs": 105740,
+    "endMs": 106080,
+    "timestampMs": 105910,
+    "confidence": 0.5728
+  },
+  {
+    "text": " and",
+    "startMs": 106080,
+    "endMs": 106560,
+    "timestampMs": 106320,
+    "confidence": 0.7499
+  },
+  {
+    "text": " the",
+    "startMs": 106560,
+    "endMs": 106660,
+    "timestampMs": 106610,
+    "confidence": 0.9709
+  },
+  {
+    "text": " Joint",
+    "startMs": 106660,
+    "endMs": 106860,
+    "timestampMs": 106760,
+    "confidence": 0.5398
+  },
+  {
+    "text": " List",
+    "startMs": 106860,
+    "endMs": 107120,
+    "timestampMs": 106990,
+    "confidence": 0.9523
+  },
+  {
+    "text": " abstaining.",
+    "startMs": 107120,
+    "endMs": 107600,
+    "timestampMs": 107360,
+    "confidence": 0.9811
+  },
+  {
+    "text": " Eisenkot’s",
+    "startMs": 108660,
+    "endMs": 109220,
+    "timestampMs": 108940,
+    "confidence": 0.3172
+  },
+  {
+    "text": " cabinet",
+    "startMs": 109220,
+    "endMs": 109440,
+    "timestampMs": 109330,
+    "confidence": 0.9279
+  },
+  {
+    "text": " brings",
+    "startMs": 109440,
+    "endMs": 109740,
+    "timestampMs": 109590,
+    "confidence": 0.9885
+  },
+  {
+    "text": " together",
+    "startMs": 109740,
+    "endMs": 110020,
+    "timestampMs": 109880,
+    "confidence": 0.9987
+  },
+  {
+    "text": " bitter",
+    "startMs": 110020,
+    "endMs": 110360,
+    "timestampMs": 110190,
+    "confidence": 0.9865
+  },
+  {
+    "text": " rivals",
+    "startMs": 110360,
+    "endMs": 110760,
+    "timestampMs": 110560,
+    "confidence": 0.9916
+  },
+  {
+    "text": " across",
+    "startMs": 110760,
+    "endMs": 111140,
+    "timestampMs": 110950,
+    "confidence": 0.9914
+  },
+  {
+    "text": " the",
+    "startMs": 111140,
+    "endMs": 111400,
+    "timestampMs": 111270,
+    "confidence": 0.995
+  },
+  {
+    "text": " political",
+    "startMs": 111400,
+    "endMs": 111720,
+    "timestampMs": 111560,
+    "confidence": 0.9963
+  },
+  {
+    "text": " map—naming",
+    "startMs": 111720,
+    "endMs": 112720,
+    "timestampMs": 112220,
+    "confidence": null
+  },
+  {
+    "text": " Avigdor",
+    "startMs": 112720,
+    "endMs": 113180,
+    "timestampMs": 112950,
+    "confidence": 0.8465
+  },
+  {
+    "text": " Liberman",
+    "startMs": 113180,
+    "endMs": 113580,
+    "timestampMs": 113380,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 113580,
+    "endMs": 113820,
+    "timestampMs": 113700,
+    "confidence": 0.9541
+  },
+  {
+    "text": " Defense",
+    "startMs": 113820,
+    "endMs": 114040,
+    "timestampMs": 113930,
+    "confidence": 0.661
+  },
+  {
+    "text": " Minister,",
+    "startMs": 114040,
+    "endMs": 114420,
+    "timestampMs": 114230,
+    "confidence": 0.9905
+  },
+  {
+    "text": " Yair",
+    "startMs": 114900,
+    "endMs": 115140,
+    "timestampMs": 115020,
+    "confidence": null
+  },
+  {
+    "text": " Lapid",
+    "startMs": 115140,
+    "endMs": 115520,
+    "timestampMs": 115330,
+    "confidence": 0.7686
+  },
+  {
+    "text": " as",
+    "startMs": 115520,
+    "endMs": 115820,
+    "timestampMs": 115670,
+    "confidence": 0.9926
+  },
+  {
+    "text": " Foreign",
+    "startMs": 115820,
+    "endMs": 116100,
+    "timestampMs": 115960,
+    "confidence": 0.9838
+  },
+  {
+    "text": " Minister,",
+    "startMs": 116100,
+    "endMs": 116440,
+    "timestampMs": 116270,
+    "confidence": 0.9981
+  },
+  {
+    "text": " 10",
+    "startMs": 117020,
+    "endMs": 117508,
+    "timestampMs": 117264,
+    "confidence": null
+  },
+  {
+    "text": " women—an",
+    "startMs": 117508,
+    "endMs": 117996,
+    "timestampMs": 117752,
+    "confidence": null
+  },
+  {
+    "text": " all-time",
+    "startMs": 117996,
+    "endMs": 118484,
+    "timestampMs": 118240,
+    "confidence": null
+  },
+  {
+    "text": " record—and",
+    "startMs": 118484,
+    "endMs": 118972,
+    "timestampMs": 118728,
+    "confidence": null
+  },
+  {
+    "text": " Liran",
+    "startMs": 118972,
+    "endMs": 119460,
+    "timestampMs": 119216,
+    "confidence": null
+  },
+  {
+    "text": " Avisar",
+    "startMs": 119460,
+    "endMs": 120080,
+    "timestampMs": 119770,
+    "confidence": 0.8218
+  },
+  {
+    "text": " Ben-Horin",
+    "startMs": 120080,
+    "endMs": 120860,
+    "timestampMs": 120470,
+    "confidence": null
+  },
+  {
+    "text": " as",
+    "startMs": 120860,
+    "endMs": 121040,
+    "timestampMs": 120950,
+    "confidence": 0.9911
+  },
+  {
+    "text": " Israel’s",
+    "startMs": 121040,
+    "endMs": 121580,
+    "timestampMs": 121310,
+    "confidence": 0.6083
+  },
+  {
+    "text": " first",
+    "startMs": 121580,
+    "endMs": 121800,
+    "timestampMs": 121690,
+    "confidence": 0.9846
+  },
+  {
+    "text": " female",
+    "startMs": 121800,
+    "endMs": 122340,
+    "timestampMs": 122070,
+    "confidence": 0.9951
+  },
+  {
+    "text": " Finance",
+    "startMs": 122340,
+    "endMs": 122720,
+    "timestampMs": 122530,
+    "confidence": 0.9834
+  },
+  {
+    "text": " Minister.",
+    "startMs": 122720,
+    "endMs": 123180,
+    "timestampMs": 122950,
+    "confidence": 0.9984
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 124100,
+    "endMs": 124640,
+    "timestampMs": 124370,
+    "confidence": 0.9964
+  },
+  {
+    "text": " is",
+    "startMs": 124640,
+    "endMs": 124940,
+    "timestampMs": 124790,
+    "confidence": 0.9183
+  },
+  {
+    "text": " now",
+    "startMs": 124940,
+    "endMs": 125160,
+    "timestampMs": 125050,
+    "confidence": 0.9884
+  },
+  {
+    "text": " in",
+    "startMs": 125160,
+    "endMs": 125340,
+    "timestampMs": 125250,
+    "confidence": 0.9972
+  },
+  {
+    "text": " the",
+    "startMs": 125340,
+    "endMs": 125420,
+    "timestampMs": 125380,
+    "confidence": 0.985
+  },
+  {
+    "text": " opposition—and",
+    "startMs": 125420,
+    "endMs": 126580,
+    "timestampMs": 126000,
+    "confidence": null
+  },
+  {
+    "text": " Eisenkot",
+    "startMs": 126580,
+    "endMs": 127020,
+    "timestampMs": 126800,
+    "confidence": 0.9931
+  },
+  {
+    "text": " moves",
+    "startMs": 127020,
+    "endMs": 127320,
+    "timestampMs": 127170,
+    "confidence": 0.8855
+  },
+  {
+    "text": " into",
+    "startMs": 127320,
+    "endMs": 127500,
+    "timestampMs": 127410,
+    "confidence": 0.9874
+  },
+  {
+    "text": " the",
+    "startMs": 127500,
+    "endMs": 127640,
+    "timestampMs": 127570,
+    "confidence": 0.9869
+  },
+  {
+    "text": " Prime",
+    "startMs": 127640,
+    "endMs": 127860,
+    "timestampMs": 127750,
+    "confidence": 0.7919
+  },
+  {
+    "text": " Minister’s",
+    "startMs": 127860,
+    "endMs": 128300,
+    "timestampMs": 128080,
+    "confidence": 0.7689
+  },
+  {
+    "text": " residence",
+    "startMs": 128300,
+    "endMs": 128600,
+    "timestampMs": 128450,
+    "confidence": 0.983
+  },
+  {
+    "text": " this",
+    "startMs": 128600,
+    "endMs": 129120,
+    "timestampMs": 128860,
+    "confidence": 0.9688
+  },
+  {
+    "text": " Sunday.",
+    "startMs": 129120,
+    "endMs": 129420,
+    "timestampMs": 129270,
+    "confidence": 0.9784
+  },
+  {
+    "text": " Send",
+    "startMs": 129900,
+    "endMs": 130160,
+    "timestampMs": 130030,
+    "confidence": 0.9594
+  },
+  {
+    "text": " this",
+    "startMs": 130160,
+    "endMs": 130340,
+    "timestampMs": 130250,
+    "confidence": 0.9923
+  },
+  {
+    "text": " to",
+    "startMs": 130340,
+    "endMs": 130480,
+    "timestampMs": 130410,
+    "confidence": 0.9932
+  },
+  {
+    "text": " someone",
+    "startMs": 130480,
+    "endMs": 130760,
+    "timestampMs": 130620,
+    "confidence": 0.9867
+  },
+  {
+    "text": " who",
+    "startMs": 130760,
+    "endMs": 130960,
+    "timestampMs": 130860,
+    "confidence": 0.9945
+  },
+  {
+    "text": " thought",
+    "startMs": 130960,
+    "endMs": 131140,
+    "timestampMs": 131050,
+    "confidence": 0.9911
+  },
+  {
+    "text": " Benjamin",
+    "startMs": 131140,
+    "endMs": 131460,
+    "timestampMs": 131300,
+    "confidence": 0.9911
+  },
+  {
+    "text": " Netanyahu",
+    "startMs": 131460,
+    "endMs": 132240,
+    "timestampMs": 131850,
+    "confidence": 0.998
+  },
+  {
+    "text": " would",
+    "startMs": 132240,
+    "endMs": 132660,
+    "timestampMs": 132450,
+    "confidence": 0.979
+  },
+  {
+    "text": " never",
+    "startMs": 132660,
+    "endMs": 133020,
+    "timestampMs": 132840,
+    "confidence": 0.9616
+  },
+  {
+    "text": " leave",
+    "startMs": 133020,
+    "endMs": 133280,
+    "timestampMs": 133150,
+    "confidence": 0.0427
+  },
+  {
+    "text": " power.",
+    "startMs": 133280,
+    "endMs": 133580,
+    "timestampMs": 133430,
+    "confidence": 0.99
+  }
+]

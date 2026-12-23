@@ -1,0 +1,21 @@
+Right now, Australia is under attack. Zero missiles. Zero soldiers. Yet at least 15 major companies and a government department have been hit—exposing the personal data of more than half the country. It’s the world’s first nationwide AI cyberattack wave. Here is the exact timeline of what happened—no spin.
+
+The first cracks appeared in November. Hackers hit Cabcharge, Airtasker, and Coles, then breached Flight Centre’s third-party booking system. On November 27, tech firm Kinatico confirmed external AI agents had breached one of its legacy platforms. Those were just the warning shots.
+
+Then came December—and the floodgates opened.
+
+December 4. A massive double strike. Supermarket giant Woolworths was breached—exposing 14 million customers, with 10 million records later listed on the dark web. The exact same day, Australia Post lost data on 5 million customers and 335,000 staff.
+
+Days later, Monash IVF was hit—with hackers threatening to leak fertility records of 18,000 patients by Sunday unless a ransom is paid.
+
+December 8. Woolworths suffered a second attack—forcing it to shut down online grocery shopping across Australia and New Zealand for days.
+
+December 9. Bot floods knocked National Australia Bank and Chemist Warehouse offline.
+
+December 10. Hardware giant Bunnings confirmed 70,000 customer and supplier records breached.
+
+How are hackers hitting this fast? Humans aren’t running this—autonomous AI swarms are. Microsoft and Australia’s cyber agency warn these AI agents scan for flaws and breach networks in just 31 minutes—before human teams can react. Airline giant Qantas is now blocking 2 billion cyber threats a month—up nearly 1,000x from last year.
+
+Today, Prime Minister Anthony Albanese held emergency crisis meetings, while intelligence officials briefed hundreds of banks on a "new era of constant cyberattacks."
+
+When AI bots can paralyze groceries, mail, and banking in a G20 nation in one week, no app is untouchable. Be honest in the comments: Do you still reuse the same password across multiple apps?
